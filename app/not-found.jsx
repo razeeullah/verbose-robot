@@ -1,0 +1,1 @@
+export default function NotFound(){return <main className="inner-page"><div className="inner-hero"><h1>We couldn’t find that page.</h1><p className="lead">Find your next ride or return to the All Comfort home page.</p><a className="button primary" href="/">Home</a></div></main>}

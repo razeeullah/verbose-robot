@@ -1,0 +1,21 @@
+{
+  "name": "all-comfort-limo-next",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "preview": "python3 -m http.server 3000 -d out",
+    "verify": "node scripts/verify-export.mjs"
+  },
+  "dependencies": {
+    "next": "16.5.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.170.0"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}

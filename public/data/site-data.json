@@ -1,0 +1,1210 @@
+{
+  "collected_on": "2026-12-31",
+  "business": {
+    "name": "All Comfort Limousine",
+    "legal_name_as_shown": "Allcomfort Limousine Inc",
+    "site": "https://allcomfortlimo.com/",
+    "founded": 2013,
+    "type": "Family-run chauffeured transportation",
+    "address": "130 Charles Street, Floral Park, NY 11001",
+    "phone": "+1 646 839 9790",
+    "email": "allcomfortlimo@gmail.com",
+    "advertised_dispatch_hours": "24/7",
+    "service_area": "NYC (all five boroughs), Long Island, NJ, CT, PA; additional domestic and international cities by confirmed quote.",
+    "booking_url": "https://allcomfortlimo.com/book-now/",
+    "reservations_url": "https://allcomfortlimo.com/reservations/",
+    "contact_url": "https://allcomfortlimo.com/contact-us/",
+    "about_url": "https://allcomfortlimo.com/who-we-are/",
+    "gallery_url": "https://allcomfortlimo.com/gallery/",
+    "city_url": "https://allcomfortlimo.com/cities-we-serve/",
+    "blog_url": "https://allcomfortlimo.com/category/blog/",
+    "fleet_url": "https://allcomfortlimo.com/cars/",
+    "website_review_widget": "279 Google reviews displayed on the site at collection; not independently validated",
+    "starlight": "2026 Cadillac Escalade ESV with starlight ceiling, available by request.",
+    "service_features": [
+      "Professional licensed and insured chauffeurs (site claim)",
+      "Live dispatch around the clock",
+      "Price before booking, standard routes advertised without surge",
+      "Flight tracking",
+      "Optional in-terminal meet and greet",
+      "Pet friendly advertised; confirm vehicle",
+      "Child seats listed at $25/seat on current dedicated page",
+      "Wi-Fi and bottled water advertised on regional/service pages; confirm fleet-wide"
+    ],
+    "pricing_notes": [
+      "Published USD hourly rates are reference amounts; validate with dispatch before quoting.",
+      "Tax and suggested 20% gratuity are shown in JFK examples, gratuity can be changed or removed. Tolls/congestion fees may apply.",
+      "Airport fares depend on trip/vehicle; no live availability or payment checked.",
+      "Conflicting older popup says free seats while dedicated seat page and booking page say $25; confirm with operator.",
+      "Airport and special-event copy contains some California locations even though the pages target NYC; avoid importing those errors."
+    ]
+  },
+  "services": [
+    {
+      "name": "Airport transfers & meet and greet",
+      "category": "Airports",
+      "description": "Commercial airport pickups and drop-offs, flight monitoring, optional arrivals-hall meeting, luggage assistance.",
+      "url": "https://allcomfortlimo.com/airport-travel-meet-greet/"
+    },
+    {
+      "name": "JFK airport car service",
+      "category": "Airports",
+      "description": "All JFK terminals; service to NYC, Long Island, Westchester, NJ and CT. Published trip examples vary by vehicle and destination.",
+      "url": "https://allcomfortlimo.com/limo-transportation-jfk/"
+    },
+    {
+      "name": "Long Island car & limo",
+      "category": "Regional",
+      "description": "Nassau and Suffolk communities; airport runs, local hourly rides, business and events.",
+      "url": "https://allcomfortlimo.com/limo-service-long-island-ny/"
+    },
+    {
+      "name": "Manhattan chauffeur service",
+      "category": "Regional",
+      "description": "Hourly and point-to-point black car service for Manhattan, including business and airport travel.",
+      "url": "https://allcomfortlimo.com/limo-service-manhattan-nyc/"
+    },
+    {
+      "name": "Bronx car & limo",
+      "category": "Regional",
+      "description": "Local trips, airport rides, events, and premium SUVs; request the starlight Escalade.",
+      "url": "https://allcomfortlimo.com/limo-service-bronx-ny/"
+    },
+    {
+      "name": "Broadway & theater district",
+      "category": "Events",
+      "description": "Dinner/show arrangements, matinee transport, hourly wait-and-return, or separate transfers.",
+      "url": "https://allcomfortlimo.com/broadway-theater-district-car-service/"
+    },
+    {
+      "name": "Brooklyn car & limo",
+      "category": "Regional",
+      "description": "Borough-wide pickup, airport transfers, weddings, events, and hourly rides.",
+      "url": "https://allcomfortlimo.com/limo-service-brooklyn-ny/"
+    },
+    {
+      "name": "Queens car & limo",
+      "category": "Regional",
+      "description": "Local car service including JFK and LGA, borough-wide and intercity rides.",
+      "url": "https://allcomfortlimo.com/limo-service-queens-ny/"
+    },
+    {
+      "name": "Private jet pickups",
+      "category": "Private aviation",
+      "description": "FBO meetups and private-flight pickup; share flight or aircraft details with dispatch.",
+      "url": "https://allcomfortlimo.com/pickup-from-private-jets/"
+    },
+    {
+      "name": "Corporate travel",
+      "category": "Business",
+      "description": "Executive rides, airport transfers, meetings, conferences, corporate schedules and teams.",
+      "url": "https://allcomfortlimo.com/corporate-travel/"
+    },
+    {
+      "name": "Business logistics",
+      "category": "Business",
+      "description": "Coordinated professional black-car transport for business clients; request exact requirements.",
+      "url": "https://allcomfortlimo.com/business-logistics/"
+    },
+    {
+      "name": "Proms & parties",
+      "category": "Events",
+      "description": "Proms, birthdays, graduations, anniversaries, event shuttles, stretch limos and party buses.",
+      "url": "https://allcomfortlimo.com/proms-parties/"
+    },
+    {
+      "name": "Special events",
+      "category": "Events",
+      "description": "Sports, weddings, film and TV production, and guest transport.",
+      "url": "https://allcomfortlimo.com/special-events/"
+    },
+    {
+      "name": "Teterboro Airport (TEB)",
+      "category": "Private aviation",
+      "description": "FBO pickups/drop-offs; supply FBO name and tail number. Service across the NY metro area.",
+      "url": "https://allcomfortlimo.com/teterboro-airport-car-service/"
+    },
+    {
+      "name": "Westchester Airport (HPN)",
+      "category": "Airports",
+      "description": "White Plains commercial and private flight pickups; service to Westchester and Fairfield County.",
+      "url": "https://allcomfortlimo.com/westchester-airport-hpn-car-service/"
+    },
+    {
+      "name": "Hamptons airports",
+      "category": "Private aviation",
+      "description": "East Hampton (HTO) and Gabreski (FOK) airport transfers, including South Fork destinations.",
+      "url": "https://allcomfortlimo.com/hamptons-airport-car-service/"
+    },
+    {
+      "name": "Newark private aviation",
+      "category": "Private aviation",
+      "description": "Signature Aviation FBO at EWR; use tail number or flight details to coordinate pickup.",
+      "url": "https://allcomfortlimo.com/newark-airport-private-jet-car-service/"
+    },
+    {
+      "name": "East Hampton car service",
+      "category": "Regional",
+      "description": "Door-to-door NYC/Hamptons travel, airport transfers, weekend and seasonal trips.",
+      "url": "https://allcomfortlimo.com/east-hampton-car-service/"
+    },
+    {
+      "name": "Cruise terminal transfers",
+      "category": "Airports",
+      "description": "Manhattan and Brooklyn cruise piers plus Bayonne; airport-to-pier and luggage-friendly transportation.",
+      "url": "https://allcomfortlimo.com/nyc-cruise-terminal-car-service/"
+    },
+    {
+      "name": "Holiday, concerts & weekends",
+      "category": "Events",
+      "description": "Christmas light tours, New Year's Eve, holiday airports, concerts, and group rides.",
+      "url": "https://allcomfortlimo.com/holiday-concert-long-weekend-limo/"
+    },
+    {
+      "name": "LaGuardia (LGA)",
+      "category": "Airports",
+      "description": "All passenger terminals, real-time flight updates, optional inside meet-and-greet.",
+      "url": "https://allcomfortlimo.com/laguardia-airport-car-service/"
+    },
+    {
+      "name": "Newark Liberty (EWR)",
+      "category": "Airports",
+      "description": "All terminals with flight tracking and optional inside pickup; NY, NJ and nearby states.",
+      "url": "https://allcomfortlimo.com/newark-airport-car-service/"
+    },
+    {
+      "name": "Weddings",
+      "category": "Events",
+      "description": "Wedding party transport, couples' cars, guest shuttles, family vehicles and event coordination.",
+      "url": "https://allcomfortlimo.com/wedding-limo-service-nyc/"
+    },
+    {
+      "name": "Sprinter van with driver",
+      "category": "Business",
+      "description": "Up to 12 guests, washroom, chauffeur; groups, corporate shuttles, weddings and productions.",
+      "url": "https://allcomfortlimo.com/sprinter-van-with-driver-nyc/"
+    },
+    {
+      "name": "Town car / black car",
+      "category": "Business",
+      "description": "Private executive cars and SUVs, airport runs, hourly business and leisure rides.",
+      "url": "https://allcomfortlimo.com/town-car-service-nyc/"
+    },
+    {
+      "name": "Miami chauffeur service",
+      "category": "Other cities",
+      "description": "Miami Beach, Brickell, Downtown, Coral Gables, MIA, FLL, OPF and PortMiami; confirm rate.",
+      "url": "https://allcomfortlimo.com/miami-car-service/"
+    },
+    {
+      "name": "Family car service / car seats",
+      "category": "Regional",
+      "description": "Rear-facing, forward-facing and booster seat options; listed $25 per seat. Confirm family needs.",
+      "url": "https://allcomfortlimo.com/baby-car-seat-limo-service/"
+    },
+    {
+      "name": "Chicago chauffeur service",
+      "category": "Other cities",
+      "description": "The Loop, River North, Gold Coast, suburbs, ORD, MDW and PWK; route-specific quote.",
+      "url": "https://allcomfortlimo.com/chicago-car-service/"
+    }
+  ],
+  "fleet": [
+    {
+      "name": "Cadillac Escalade SUV",
+      "hourly_usd": 135,
+      "passengers": 6,
+      "minimum_hours": null,
+      "category": "Executive SUV",
+      "notes": "Starlight 2026 ESV option is request-only; do not guarantee.",
+      "image_url": "https://allcomfortlimo.com/upload/2026/10/cadillac-escalade-suv-nyc.webp",
+      "source_url": "https://allcomfortlimo.com/cars/"
+    },
+    {
+      "name": "Chevrolet Suburban",
+      "hourly_usd": 95,
+      "passengers": 6,
+      "minimum_hours": null,
+      "category": "SUV",
+      "notes": "Airport and group travel",
+      "image_url": "https://allcomfortlimo.com/upload/2026/10/chevrolet-suburban-suv-nyc.webp",
+      "source_url": "https://allcomfortlimo.com/cars/"
+    },
+    {
+      "name": "GMC Denali",
+      "hourly_usd": 105,
+      "passengers": 6,
+      "minimum_hours": null,
+      "category": "SUV",
+      "notes": "Executive and events",
+      "image_url": "https://allcomfortlimo.com/upload/2026/10/gmc-denali-suv-nyc.webp",
+      "source_url": "https://allcomfortlimo.com/cars/"
+    },
+    {
+      "name": "Black stretch limousine",
+      "hourly_usd": 250,
+      "passengers": "8–9",
+      "minimum_hours": null,
+      "category": "Stretch limousine",
+      "notes": "Weddings, proms and occasions",
+      "image_url": "https://allcomfortlimo.com/upload/2026/10/black-stretch-limousine-nyc.webp",
+      "source_url": "https://allcomfortlimo.com/cars/"
+    },
+    {
+      "name": "White stretch limousine",
+      "hourly_usd": 250,
+      "passengers": null,
+      "minimum_hours": null,
+      "category": "Stretch limousine",
+      "notes": "Confirm capacity with dispatch",
+      "image_url": "https://allcomfortlimo.com/upload/2026/10/white-stretch-limousine-nyc.webp",
+      "source_url": "https://allcomfortlimo.com/cars/"
+    },
+    {
+      "name": "Escalade stretch limo",
+      "hourly_usd": 350,
+      "passengers": "20–22",
+      "minimum_hours": 4,
+      "category": "Stretch limousine",
+      "notes": "Larger celebrations",
+      "image_url": "https://allcomfortlimo.com/upload/2026/10/cadillac-escalade-stretch-limo-white-nyc.webp",
+      "source_url": "https://allcomfortlimo.com/cars/"
+    },
+    {
+      "name": "Rolls-Royce Ghost Series II",
+      "hourly_usd": 450,
+      "passengers": null,
+      "minimum_hours": 4,
+      "category": "Luxury sedan",
+      "notes": "Capacity by inquiry",
+      "image_url": "https://allcomfortlimo.com/upload/2026/10/rolls-royce-ghost-series-ii-chauffeur-nyc.webp",
+      "source_url": "https://allcomfortlimo.com/cars/"
+    },
+    {
+      "name": "Mercedes-Benz S-Class",
+      "hourly_usd": 160,
+      "passengers": 3,
+      "minimum_hours": null,
+      "category": "Luxury sedan",
+      "notes": "Executive travel",
+      "image_url": "https://allcomfortlimo.com/upload/2026/12/mercedes-benz-s-class-black-sedan.webp",
+      "source_url": "https://allcomfortlimo.com/cars/"
+    },
+    {
+      "name": "Mercedes Sprinter van with washroom",
+      "hourly_usd": 250,
+      "passengers": 12,
+      "minimum_hours": null,
+      "category": "Group van",
+      "notes": "Chauffeur included",
+      "image_url": "https://allcomfortlimo.com/upload/2026/10/mercedes-sprinter-van-with-washroom-nyc.webp",
+      "source_url": "https://allcomfortlimo.com/cars/"
+    },
+    {
+      "name": "Limo bus",
+      "hourly_usd": 450,
+      "passengers": "25–30",
+      "minimum_hours": 4,
+      "category": "Bus",
+      "notes": "Larger group events",
+      "image_url": "https://allcomfortlimo.com/upload/2023/02/limo-bus-25-30-passenger-nyc.webp",
+      "source_url": "https://allcomfortlimo.com/cars/"
+    },
+    {
+      "name": "Wedding cars",
+      "hourly_usd": 230,
+      "passengers": null,
+      "minimum_hours": null,
+      "category": "Specialty",
+      "notes": "Confirm model and capacity",
+      "image_url": "https://allcomfortlimo.com/upload/2026/10/wedding-car-rental-nyc.webp",
+      "source_url": "https://allcomfortlimo.com/cars/"
+    },
+    {
+      "name": "Lincoln Aviator",
+      "hourly_usd": 80,
+      "passengers": 3,
+      "minimum_hours": null,
+      "category": "SUV",
+      "notes": "Airport and urban trips",
+      "image_url": "https://allcomfortlimo.com/upload/2026/10/lincoln-aviator-suv-nyc.webp",
+      "source_url": "https://allcomfortlimo.com/cars/"
+    }
+  ],
+  "cities": [
+    {
+      "name": "New York area",
+      "coverage": "NYC, Long Island, NJ, CT; NYC airports JFK, LGA, EWR, TEB; HPN and ISP also referenced",
+      "source_url": "https://allcomfortlimo.com/cities-we-serve/",
+      "quote_required": false
+    },
+    {
+      "name": "Miami",
+      "coverage": "MIA, FLL, OPF, PortMiami",
+      "source_url": "https://allcomfortlimo.com/cities-we-serve/",
+      "quote_required": true
+    },
+    {
+      "name": "Chicago",
+      "coverage": "ORD, MDW, PWK",
+      "source_url": "https://allcomfortlimo.com/cities-we-serve/",
+      "quote_required": true
+    },
+    {
+      "name": "London",
+      "coverage": "Heathrow, Gatwick, London City",
+      "source_url": "https://allcomfortlimo.com/cities-we-serve/",
+      "quote_required": true
+    },
+    {
+      "name": "Toronto",
+      "coverage": "Pearson (YYZ)",
+      "source_url": "https://allcomfortlimo.com/cities-we-serve/",
+      "quote_required": true
+    },
+    {
+      "name": "Los Angeles",
+      "coverage": "LAX",
+      "source_url": "https://allcomfortlimo.com/cities-we-serve/",
+      "quote_required": true
+    },
+    {
+      "name": "San Francisco",
+      "coverage": "SFO",
+      "source_url": "https://allcomfortlimo.com/cities-we-serve/",
+      "quote_required": true
+    },
+    {
+      "name": "Dallas–Fort Worth",
+      "coverage": "DFW, Love Field",
+      "source_url": "https://allcomfortlimo.com/cities-we-serve/",
+      "quote_required": true
+    },
+    {
+      "name": "Austin",
+      "coverage": "AUS",
+      "source_url": "https://allcomfortlimo.com/cities-we-serve/",
+      "quote_required": true
+    },
+    {
+      "name": "Phoenix",
+      "coverage": "PHX",
+      "source_url": "https://allcomfortlimo.com/cities-we-serve/",
+      "quote_required": true
+    },
+    {
+      "name": "Seattle",
+      "coverage": "SEA",
+      "source_url": "https://allcomfortlimo.com/cities-we-serve/",
+      "quote_required": true
+    },
+    {
+      "name": "Cleveland",
+      "coverage": "CLE",
+      "source_url": "https://allcomfortlimo.com/cities-we-serve/",
+      "quote_required": true
+    }
+  ],
+  "booking": {
+    "standard": {
+      "url": "https://allcomfortlimo.com/book-now/",
+      "steps": [
+        "Trip details",
+        "Vehicle selection",
+        "Contact details",
+        "Booking summary"
+      ],
+      "modes": [
+        "Distance",
+        "Hourly"
+      ],
+      "fields": [
+        "Pickup date/time",
+        "Pickup/drop-off address",
+        "Waypoint",
+        "Extra time",
+        "Duration for hourly",
+        "Passenger count",
+        "Luggage count",
+        "Vehicle type",
+        "Contact information"
+      ],
+      "payment_options_visible": [
+        "PayPal",
+        "Stripe"
+      ],
+      "note": "No test booking or payment made."
+    },
+    "reservations": {
+      "url": "https://allcomfortlimo.com/reservations/",
+      "note": "Separate external Limo Anywhere / MyLimoBiz reservation portal; preserve this route."
+    },
+    "city_quote": {
+      "url": "https://allcomfortlimo.com/cities-we-serve/",
+      "fields": [
+        "Name",
+        "Phone",
+        "Email",
+        "Car",
+        "Pickup",
+        "Drop-off",
+        "Date",
+        "Pickup time",
+        "Optional flight, bags and stops"
+      ],
+      "note": "Quote request; no card required according to site."
+    },
+    "contact": {
+      "url": "https://allcomfortlimo.com/contact-us/",
+      "fields": [
+        "Name",
+        "Email",
+        "Subject",
+        "Message"
+      ],
+      "note": "Submission delivery not verified."
+    }
+  },
+  "gallery": {
+    "url": "https://allcomfortlimo.com/gallery/",
+    "notes": "Real vehicle gallery and client testimonial media. Three listings for starlight Escalade 2026; use client-approved gallery assets in production."
+  },
+  "jfk_sample_fares": [
+    {
+      "destination": "Manhattan",
+      "vehicle": "Lincoln Aviator",
+      "usd": 171,
+      "context": "December 2026 site examples with tax and suggested 20% gratuity; not a current quote",
+      "source_url": "https://allcomfortlimo.com/limo-transportation-jfk/"
+    },
+    {
+      "destination": "Brooklyn",
+      "vehicle": "Chevrolet Suburban",
+      "usd": 184,
+      "context": "December 2026 site examples with tax and suggested 20% gratuity; not a current quote",
+      "source_url": "https://allcomfortlimo.com/limo-transportation-jfk/"
+    },
+    {
+      "destination": "Upper Saddle River NJ",
+      "vehicle": "Cadillac Escalade",
+      "usd": 239,
+      "context": "December 2026 site examples with tax and suggested 20% gratuity; not a current quote",
+      "source_url": "https://allcomfortlimo.com/limo-transportation-jfk/"
+    },
+    {
+      "destination": "Stratford CT",
+      "vehicle": "Chevrolet Suburban",
+      "usd": 381,
+      "context": "December 2026 site examples with tax and suggested 20% gratuity; not a current quote",
+      "source_url": "https://allcomfortlimo.com/limo-transportation-jfk/"
+    },
+    {
+      "destination": "Vernon CT",
+      "vehicle": "Mercedes-Benz S-Class",
+      "usd": 598,
+      "context": "December 2026 site examples with tax and suggested 20% gratuity; not a current quote",
+      "source_url": "https://allcomfortlimo.com/limo-transportation-jfk/"
+    },
+    {
+      "destination": "West Babylon NY",
+      "vehicle": "Sprinter van",
+      "usd": 632,
+      "context": "December 2026 site examples with tax and suggested 20% gratuity; not a current quote",
+      "source_url": "https://allcomfortlimo.com/limo-transportation-jfk/"
+    }
+  ],
+  "scope_notes": [
+    "All 28 menu service pages were visited, plus the main business, car/fleet, gallery, contact, cities and booking pages. Blog archive inventory is separate.",
+    "Only public website facts and links; account data, bookings, backend, hidden/unindexed URLs and media rights are not accessible.",
+    "Prices, vehicle availability and review count may change. Contact dispatch for confirmation before publication.",
+    "98 posts listed across all 11 archive pages; 80 direct post URLs resolved, remaining 18 retain archive links. Article full text is not copied."
+  ],
+  "blog_inventory": [
+    {
+      "archive": 1,
+      "date": "December 6, 2026",
+      "title": "Corporate Account Setup Guide for NYC Travel",
+      "url": "https://allcomfortlimo.com/corporate-account-setup-guide-nyc-travel/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/"
+    },
+    {
+      "archive": 1,
+      "date": "December 5, 2026",
+      "title": "Airport Limousine Service for New York Travel",
+      "url": "https://allcomfortlimo.com/airport-limousine-service-new-york-travel/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/"
+    },
+    {
+      "archive": 1,
+      "date": "December 3, 2026",
+      "title": "North Fork Wine Tour Limo: Travel the East End",
+      "url": "https://allcomfortlimo.com/north-fork-wine-tour-limo/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/"
+    },
+    {
+      "archive": 1,
+      "date": "December 2, 2026",
+      "title": "Oheka Castle Wedding Limo: Plan a Flawless Arrival",
+      "url": "https://allcomfortlimo.com/oheka-castle-wedding-limo/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/"
+    },
+    {
+      "archive": 1,
+      "date": "December 1, 2026",
+      "title": "Garden City Hotel Car Service, Done Right",
+      "url": "https://allcomfortlimo.com/garden-city-hotel-car-service/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/"
+    },
+    {
+      "archive": 1,
+      "date": "November 30, 2026",
+      "title": "Holiday Shopping Limo Tour NYC Made Easy",
+      "url": "https://allcomfortlimo.com/holiday-shopping-limo-tour-nyc/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/"
+    },
+    {
+      "archive": 1,
+      "date": "November 29, 2026",
+      "title": "Long Island to JFK Car Service That Stays on Schedule",
+      "url": "https://allcomfortlimo.com/long-island-to-jfk-car-service/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/"
+    },
+    {
+      "archive": 1,
+      "date": "November 28, 2026",
+      "title": "Manhattan Hotel to JFK Car Service, Done Right",
+      "url": "https://allcomfortlimo.com/manhattan-hotel-to-jfk-car-service/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/"
+    },
+    {
+      "archive": 1,
+      "date": "November 28, 2026",
+      "title": "Christmas Eve Car Service NYC: Family Dinners, Church & Airports",
+      "url": "https://allcomfortlimo.com/christmas-eve-car-service-nyc/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/"
+    },
+    {
+      "archive": 2,
+      "date": "November 28, 2026",
+      "title": "JFK to Hamptons Car Service: Montauk, East Hampton & Southampton",
+      "url": "https://allcomfortlimo.com/jfk-to-hamptons-car-service/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/2/"
+    },
+    {
+      "archive": 2,
+      "date": "November 28, 2026",
+      "title": "Corporate Holiday Party Transportation NYC: Cars, Vans & Buses",
+      "url": "https://allcomfortlimo.com/corporate-holiday-party-transportation-nyc/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/2/"
+    },
+    {
+      "archive": 2,
+      "date": "November 28, 2026",
+      "title": "Holiday Car Service to JFK & LaGuardia from Long Island & NYC",
+      "url": "https://allcomfortlimo.com/holiday-airport-car-service-jfk/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/2/"
+    },
+    {
+      "archive": 2,
+      "date": "November 28, 2026",
+      "title": "New Year’s Eve Limo NYC: Car Service, Party Buses and Getting Home",
+      "url": "https://allcomfortlimo.com/new-years-eve-limo-nyc/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/2/"
+    },
+    {
+      "archive": 2,
+      "date": "November 28, 2026",
+      "title": "NYC Christmas Lights Limo Tour: Dyker Heights & Midtown",
+      "url": "https://allcomfortlimo.com/nyc-christmas-lights-limo-tour/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/2/"
+    },
+    {
+      "archive": 2,
+      "date": "November 26, 2026",
+      "title": "Sweet 16 Party Bus Rental for NYC Families",
+      "url": "https://allcomfortlimo.com/sweet-16-party-bus-rental-nyc/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/2/"
+    },
+    {
+      "archive": 2,
+      "date": "November 24, 2026",
+      "title": "How to Reserve Hourly Chauffeur Service in NYC",
+      "url": "https://allcomfortlimo.com/reserve-hourly-chauffeur-service-nyc/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/2/"
+    },
+    {
+      "archive": 2,
+      "date": "November 20, 2026",
+      "title": "How to Prepare Children for Chauffeured Travel",
+      "url": "https://allcomfortlimo.com/prepare-children-for-chauffeured-travel/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/2/"
+    },
+    {
+      "archive": 2,
+      "date": "November 20, 2026",
+      "title": "Thanksgiving 2026 in NYC: Busiest Airport Days and Parade Closures",
+      "url": "https://allcomfortlimo.com/thanksgiving-2026-nyc-airport-travel-parade-road-closures/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/2/"
+    },
+    {
+      "archive": 3,
+      "date": "November 16, 2026",
+      "title": "12 Best Airport Transfer Features to Look For",
+      "url": "https://allcomfortlimo.com/best-airport-transfer-features/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/3/"
+    },
+    {
+      "archive": 3,
+      "date": "November 14, 2026",
+      "title": "How to Manage Event Transportation Without Stress",
+      "url": "https://allcomfortlimo.com/manage-event-transportation/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/3/"
+    },
+    {
+      "archive": 3,
+      "date": "November 12, 2026",
+      "title": "Airport Transfer Versus Rental Car: Which Fits?",
+      "url": "https://allcomfortlimo.com/airport-transfer-versus-rental-car/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/3/"
+    },
+    {
+      "archive": 3,
+      "date": "November 10, 2026",
+      "title": "Wedding Transport Coordination That Runs on Time",
+      "url": "https://allcomfortlimo.com/wedding-transport-coordination/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/3/"
+    },
+    {
+      "archive": 3,
+      "date": "November 8, 2026",
+      "title": "Luxury SUV Versus Sedan: Which Ride Fits?",
+      "url": "https://allcomfortlimo.com/luxury-suv-versus-sedan/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/3/"
+    },
+    {
+      "archive": 3,
+      "date": "October 29, 2026",
+      "title": "How to Calculate Executive Travel Budgets",
+      "url": "https://allcomfortlimo.com/calculate-executive-travel-budgets/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/3/"
+    },
+    {
+      "archive": 3,
+      "date": "October 27, 2026",
+      "title": "Limo Luggage Capacity for Stress-Free Airport Trips",
+      "url": "https://allcomfortlimo.com/limo-luggage-capacity/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/3/"
+    },
+    {
+      "archive": 3,
+      "date": "October 25, 2026",
+      "title": "Best Cars for Executive Travel in New York",
+      "url": "https://allcomfortlimo.com/best-cars-for-executive-travel-new-york/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/3/"
+    },
+    {
+      "archive": 3,
+      "date": "October 23, 2026",
+      "title": "Executive Itinerary Management That Stays on Time",
+      "url": "https://allcomfortlimo.com/executive-itinerary-management/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/3/"
+    },
+    {
+      "archive": 4,
+      "date": "October 21, 2026",
+      "title": "Point to Point Versus Hourly: Which Fits?",
+      "url": "https://allcomfortlimo.com/point-to-point-versus-hourly/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/4/"
+    },
+    {
+      "archive": 4,
+      "date": "October 17, 2026",
+      "title": "What Happens After Delayed Flights? Next Steps",
+      "url": "https://allcomfortlimo.com/what-happens-after-delayed-flights/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/4/"
+    },
+    {
+      "archive": 4,
+      "date": "October 15, 2026",
+      "title": "Cadillac Escalade Airport Transfer in NYC: Rates and Benefits",
+      "url": "https://allcomfortlimo.com/cadillac-escalade-airport-transfer-benefits/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/4/"
+    },
+    {
+      "archive": 4,
+      "date": "October 13, 2026",
+      "title": "Airport Arrival Coordination Guide for NYC",
+      "url": "https://allcomfortlimo.com/airport-arrival-coordination-guide-nyc/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/4/"
+    },
+    {
+      "archive": 4,
+      "date": "October 11, 2026",
+      "title": "Wedding Guest Shuttles That Keep Arrivals Easy",
+      "url": "https://allcomfortlimo.com/wedding-guest-shuttles/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/4/"
+    },
+    {
+      "archive": 4,
+      "date": "October 9, 2026",
+      "title": "Conference Transportation Coordination That Works",
+      "url": "https://allcomfortlimo.com/conference-transportation-coordination/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/4/"
+    },
+    {
+      "archive": 4,
+      "date": "October 7, 2026",
+      "title": "How to Schedule Airport Pickup Buffers Right",
+      "url": "https://allcomfortlimo.com/schedule-airport-pickup-buffers/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/4/"
+    },
+    {
+      "archive": 4,
+      "date": "October 5, 2026",
+      "title": "What Is Chauffeur Meet-and-Greet Service?",
+      "url": "https://allcomfortlimo.com/what-is-chauffeur-meet-and-greet/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/4/"
+    },
+    {
+      "archive": 4,
+      "date": "September 29, 2026",
+      "title": "Airport Limo Versus Shuttle: Which Ride Fits?",
+      "url": "https://allcomfortlimo.com/airport-limo-versus-shuttle/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/4/"
+    },
+    {
+      "archive": 5,
+      "date": "September 27, 2026",
+      "title": "Airport Transportation Reviews That Matter",
+      "url": "https://allcomfortlimo.com/airport-transportation-reviews-that-matter/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/5/"
+    },
+    {
+      "archive": 5,
+      "date": "September 23, 2026",
+      "title": "How to Coordinate Executive Arrivals Without Delays",
+      "url": "https://allcomfortlimo.com/how-to-coordinate-executive-arrivals/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/5/"
+    },
+    {
+      "archive": 5,
+      "date": "September 21, 2026",
+      "title": "Chauffeur Service vs Black Car Differences",
+      "url": "https://allcomfortlimo.com/chauffeur-service-vs-black-car/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/5/"
+    },
+    {
+      "archive": 5,
+      "date": "September 19, 2026",
+      "title": "Pet Friendly Car Service NYC for Comfortable Travel",
+      "url": "https://allcomfortlimo.com/pet-friendly-car-service-nyc/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/5/"
+    },
+    {
+      "archive": 5,
+      "date": "September 17, 2026",
+      "title": "What Is Airport Concierge Service and Is It Worth It?",
+      "url": "https://allcomfortlimo.com/what-is-airport-concierge/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/5/"
+    },
+    {
+      "archive": 5,
+      "date": "September 13, 2026",
+      "title": "New York Chauffeur Guide for Polished Travel",
+      "url": "https://allcomfortlimo.com/new-york-chauffeur-guide/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/5/"
+    },
+    {
+      "archive": 5,
+      "date": "September 11, 2026",
+      "title": "Are Chauffeurs Background Checked? What to Ask",
+      "url": "https://allcomfortlimo.com/are-chauffeurs-background-checked/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/5/"
+    },
+    {
+      "archive": 5,
+      "date": "September 9, 2026",
+      "title": "Party Bus Rentals for New York Group Events",
+      "url": "https://allcomfortlimo.com/party-bus-rentals-new-york-group-events/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/5/"
+    },
+    {
+      "archive": 5,
+      "date": "September 7, 2026",
+      "title": "Best Family Airport Transport for NYC Trips",
+      "url": "https://allcomfortlimo.com/best-family-airport-transport/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/5/"
+    },
+    {
+      "archive": 6,
+      "date": "September 5, 2026",
+      "title": "Manhattan Roadshow Planning Guide for Executives",
+      "url": "https://allcomfortlimo.com/manhattan-roadshow-planning-guide/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/6/"
+    },
+    {
+      "archive": 6,
+      "date": "September 3, 2026",
+      "title": "Limousine Versus Uber: Which Ride Fits Your Day?",
+      "url": "https://allcomfortlimo.com/limousine-versus-uber/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/6/"
+    },
+    {
+      "archive": 6,
+      "date": "September 1, 2026",
+      "title": "How to Book Airport Chauffeur Service in NYC",
+      "url": "https://allcomfortlimo.com/how-to-book-airport-chauffeur-service-nyc/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/6/"
+    },
+    {
+      "archive": 6,
+      "date": "August 28, 2026",
+      "title": "Corporate Chauffeur Service That Keeps Business Moving",
+      "url": "https://allcomfortlimo.com/corporate-chauffeur-service/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/6/"
+    },
+    {
+      "archive": 6,
+      "date": "August 22, 2026",
+      "title": "How to Coordinate Private Jet Pickup in NYC",
+      "url": "https://allcomfortlimo.com/coordinate-private-jet-pickup-nyc/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/6/"
+    },
+    {
+      "archive": 6,
+      "date": "August 20, 2026",
+      "title": "Are Airport Rates Fixed? What Travelers Should Know",
+      "url": "https://allcomfortlimo.com/are-airport-rates-fixed/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/6/"
+    },
+    {
+      "archive": 6,
+      "date": "August 15, 2026",
+      "title": "Prom Limo Rental NYC: A Parent Booking Guide",
+      "url": "https://allcomfortlimo.com/prom-limo-rental-nyc-parent-booking-guide/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/6/"
+    },
+    {
+      "archive": 6,
+      "date": "August 13, 2026",
+      "title": "When to Book a Sprinter Van Rental With Driver",
+      "url": "https://allcomfortlimo.com/sprinter-van-rental-with-driver/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/6/"
+    },
+    {
+      "archive": 6,
+      "date": "July 26, 2026",
+      "title": "How to Get From JFK Airport to Brooklyn: The Complete 2026 Guide",
+      "url": "https://allcomfortlimo.com/how-to-get-from-jfk-to-brooklyn/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/6/"
+    },
+    {
+      "archive": 7,
+      "date": "July 25, 2026",
+      "title": "Things to Do in Hartford, CT: The Complete 2026 Local’s Guide",
+      "url": "https://allcomfortlimo.com/things-to-do-in-hartford-ct/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/7/"
+    },
+    {
+      "archive": 7,
+      "date": "July 24, 2026",
+      "title": "What to See in Greenwich Village: A Complete Visitor’s Guide",
+      "url": "https://allcomfortlimo.com/what-to-see-in-greenwich-village/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/7/"
+    },
+    {
+      "archive": 7,
+      "date": "July 23, 2026",
+      "title": "Things to Do Near the 9/11 Memorial: A Lower Manhattan Guide",
+      "url": "https://allcomfortlimo.com/things-to-do-near-9-11-memorial/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/7/"
+    },
+    {
+      "archive": 7,
+      "date": "July 23, 2026",
+      "title": "Things to Do Near Times Square: A Local’s Guide to Midtown",
+      "url": "https://allcomfortlimo.com/things-to-do-near-times-square/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/7/"
+    },
+    {
+      "archive": 7,
+      "date": "July 23, 2026",
+      "title": "Things to Do on Long Island: The Complete 2026 Guide",
+      "url": "https://allcomfortlimo.com/things-to-do-on-long-island/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/7/"
+    },
+    {
+      "archive": 7,
+      "date": "July 22, 2026",
+      "title": "Staten Island to JFK Car Service: Routes, Pricing and Booking",
+      "url": "https://allcomfortlimo.com/staten-island-to-jfk-car-service-guide/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/7/"
+    },
+    {
+      "archive": 7,
+      "date": "July 21, 2026",
+      "title": "Bronx to JFK Shuttle: How to Get There Without the Stress",
+      "url": null,
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/7/"
+    },
+    {
+      "archive": 7,
+      "date": "July 20, 2026",
+      "title": "Things to Do Near JFK Airport for Any Length of Layover",
+      "url": "https://allcomfortlimo.com/things-to-do-near-jfk-airport/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/7/"
+    },
+    {
+      "archive": 7,
+      "date": "July 19, 2026",
+      "title": "Who Won the FIFA World Cup 2026? Spain Are Champions Again",
+      "url": "https://allcomfortlimo.com/who-won-the-fifa-world-cup-2026/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/7/"
+    },
+    {
+      "archive": 8,
+      "date": "July 19, 2026",
+      "title": "Closest Airport to MetLife Stadium: A Complete Travel Guide",
+      "url": null,
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/8/"
+    },
+    {
+      "archive": 8,
+      "date": "July 19, 2026",
+      "title": "JFK to Queens: The Real Guide by Neighborhood",
+      "url": null,
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/8/"
+    },
+    {
+      "archive": 8,
+      "date": "July 14, 2026",
+      "title": "How to Get to MetLife Stadium from NYC: The Real 2026 Route Guide",
+      "url": "https://allcomfortlimo.com/how-to-get-to-metlife-stadium-from-nyc/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/8/"
+    },
+    {
+      "archive": 8,
+      "date": "July 13, 2026",
+      "title": "LaGuardia Airport to Times Square: The Complete 2026 Travel Guide",
+      "url": "https://allcomfortlimo.com/laguardia-to-times-square-guide/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/8/"
+    },
+    {
+      "archive": 8,
+      "date": "July 11, 2026",
+      "title": "Subway to Yankee Stadium: The Complete 2026 Guide",
+      "url": "https://allcomfortlimo.com/subway-to-yankee-stadium/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/8/"
+    },
+    {
+      "archive": 8,
+      "date": "July 11, 2026",
+      "title": "LIRR to Citi Field: The Complete 2026 Guide",
+      "url": "https://allcomfortlimo.com/lirr-to-citi-field/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/8/"
+    },
+    {
+      "archive": 8,
+      "date": "July 10, 2026",
+      "title": "Barclays Center Limo Service: Stress-Free Rides",
+      "url": null,
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/8/"
+    },
+    {
+      "archive": 8,
+      "date": "July 10, 2026",
+      "title": "Things to Do Near Madison Square Garden: The Real Local Guide (2026)",
+      "url": null,
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/8/"
+    },
+    {
+      "archive": 8,
+      "date": "July 7, 2026",
+      "title": "LaGuardia Airport Limo Service: LGA to the City Without the Stress",
+      "url": null,
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/8/"
+    },
+    {
+      "archive": 9,
+      "date": "July 5, 2026",
+      "title": "Renting a Car in the Hamptons: What to Know Before You Book",
+      "url": "https://allcomfortlimo.com/rent-a-car-in-the-hamptons/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/9/"
+    },
+    {
+      "archive": 9,
+      "date": "July 4, 2026",
+      "title": "Parking at Bayonne NJ Cruise Terminal: The Complete 2026 Guide",
+      "url": "https://allcomfortlimo.com/parking-at-the-bayonne-nj-cruise-terminal/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/9/"
+    },
+    {
+      "archive": 9,
+      "date": "July 2, 2026",
+      "title": "Brooklyn Cruise Terminal Parking: Rates, Location and Alternatives",
+      "url": "https://allcomfortlimo.com/brooklyn-cruise-terminal-parking-guide/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/9/"
+    },
+    {
+      "archive": 9,
+      "date": "June 30, 2026",
+      "title": "Car Service to Manhattan Cruise Terminal: The Complete 2026 Guide",
+      "url": null,
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/9/"
+    },
+    {
+      "archive": 9,
+      "date": "June 30, 2026",
+      "title": "2026 Cadillac Escalade Premium Luxury",
+      "url": null,
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/9/"
+    },
+    {
+      "archive": 9,
+      "date": "June 29, 2026",
+      "title": "Limo Service in Upstate New York: Albany, Buffalo & Hudson Valley",
+      "url": null,
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/9/"
+    },
+    {
+      "archive": 9,
+      "date": "June 28, 2026",
+      "title": "Limo Service in Connecticut: Hartford, Stamford, Greenwich & New Haven",
+      "url": null,
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/9/"
+    },
+    {
+      "archive": 9,
+      "date": "June 27, 2026",
+      "title": "How Many People Does a Limo Seat? 2026 Limo Capacity Guide",
+      "url": "https://allcomfortlimo.com/how-many-people-does-a-limo-seat/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/9/"
+    },
+    {
+      "archive": 9,
+      "date": "June 26, 2026",
+      "title": "Chauffeur Hire Cost in NYC: What You’ll Actually Pay in 2026",
+      "url": "https://allcomfortlimo.com/chauffeur-hire-cost/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/9/"
+    },
+    {
+      "archive": 10,
+      "date": "June 24, 2026",
+      "title": "Can You Drink in a Limo? What to Know Before Your NYC Ride",
+      "url": "https://allcomfortlimo.com/can-you-drink-in-a-limo/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/10/"
+    },
+    {
+      "archive": 10,
+      "date": "June 20, 2026",
+      "title": "How to Get From Newark Airport to NYC: Costs, Times & Options",
+      "url": "https://allcomfortlimo.com/how-to-get-from-newark-airport-to-nyc/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/10/"
+    },
+    {
+      "archive": 10,
+      "date": "June 20, 2026",
+      "title": "How Much Does It Cost to Park at JFK Airport? 2026 Rate Guide",
+      "url": "https://allcomfortlimo.com/how-much-does-it-cost-to-park-at-jfk-airport/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/10/"
+    },
+    {
+      "archive": 10,
+      "date": "June 19, 2026",
+      "title": "How Much Do You Tip a Driver to the Airport? 2026 Guide",
+      "url": "https://allcomfortlimo.com/how-much-do-you-tip-a-driver-to-the-airport/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/10/"
+    },
+    {
+      "archive": 10,
+      "date": "June 18, 2026",
+      "title": "When Is America’s Birthday? History, Meaning and 2026 Guide",
+      "url": "https://allcomfortlimo.com/when-is-americas-birthday/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/10/"
+    },
+    {
+      "archive": 10,
+      "date": "June 17, 2026",
+      "title": "How Much Is It to Rent a Limo? 2026 All-In Pricing Guide",
+      "url": "https://allcomfortlimo.com/how-much-is-it-to-rent-a-limo/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/10/"
+    },
+    {
+      "archive": 10,
+      "date": "June 13, 2026",
+      "title": "Car Service NYC to JFK Airport: What to Know Before You Book",
+      "url": null,
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/10/"
+    },
+    {
+      "archive": 10,
+      "date": "June 11, 2026",
+      "title": "JFK Airport Transportation to Manhattan: Complete 2026 Guide",
+      "url": "https://allcomfortlimo.com/jfk-airport-transportation-to-manhattan/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/10/"
+    },
+    {
+      "archive": 10,
+      "date": "June 9, 2026",
+      "title": "Celebrating 250 Years of Freedom: America’s 2026 Semiquincentennial",
+      "url": null,
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/10/"
+    },
+    {
+      "archive": 11,
+      "date": "June 1, 2026",
+      "title": "FIFA World Cup 2026 Limo Service NYC: JFK, LGA & MetLife Transfers",
+      "url": "https://allcomfortlimo.com/fifa-world-cup-2026-limo-servicenyc-metlife-stadium/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/11/"
+    },
+    {
+      "archive": 11,
+      "date": "May 1, 2026",
+      "title": "Mother’s Day Limo Service in NY, NJ & CT: Make Mom Feel Like a Queen",
+      "url": null,
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/11/"
+    },
+    {
+      "archive": 11,
+      "date": "April 23, 2026",
+      "title": "Memorial Day Black Car & Limo Service in NY, NJ & Connecticut",
+      "url": null,
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/11/"
+    },
+    {
+      "archive": 11,
+      "date": "April 10, 2026",
+      "title": "Why an NYC Limousine Service Is Cost-Effective for Group Travel",
+      "url": null,
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/11/"
+    },
+    {
+      "archive": 11,
+      "date": "January 10, 2025",
+      "title": "How Corporate Travel Services Enhance Employee Productivity",
+      "url": null,
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/11/"
+    },
+    {
+      "archive": 11,
+      "date": "January 10, 2025",
+      "title": "Cost-Saving Tips for Corporate Travel",
+      "url": "https://allcomfortlimo.com/cost-saving-tips-for-corporate-travel/",
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/11/"
+    },
+    {
+      "archive": 11,
+      "date": "January 10, 2025",
+      "title": "Making Business Travel Simple with Corporate Travel Services",
+      "url": null,
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/11/"
+    },
+    {
+      "archive": 11,
+      "date": "December 18, 2023",
+      "title": "Make Your Holiday Season Special With Luxury Transportation",
+      "url": null,
+      "archive_url": "https://allcomfortlimo.com/category/blog/page/11/"
+    }
+  ]
+}
