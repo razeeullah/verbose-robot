@@ -135,16 +135,20 @@ export function mountMotion(){
         autoplay();
         return;
       }
-      const shift=dir>0?3:-3;
+      const isMobile=window.innerWidth<=860;
+      const shift=dir>0?18:-18;
+      const base=isMobile?'translate(0, 0)':'translate(-50%, -50%)';
+      const outPos=isMobile?`translate(${-shift}%, 0)`:`translate(calc(-50% + ${-shift}%), -50%)`;
+      const inPos=isMobile?`translate(${shift}%, 0)`:`translate(calc(-50% + ${shift}%), -50%)`;
       back.classList.add('active');
       back.style.opacity='0';
       const outgoing=front.animate(
-        [{transform:'scale(1) translateX(0)',opacity:1},{transform:'scale(1.04) translateX('+(-shift)+'%)',opacity:0}],
-        {duration:760,easing:'cubic-bezier(.45,0,.15,1)',fill:'forwards'}
+        [{transform:base,opacity:1},{transform:outPos,opacity:0}],
+        {duration:620,easing:'cubic-bezier(.4,0,.2,1)',fill:'forwards'}
       );
       const incoming=back.animate(
-        [{transform:'scale(1.06) translateX('+shift+'%)',opacity:0},{transform:'scale(1) translateX(0)',opacity:1}],
-        {duration:880,easing:'cubic-bezier(.22,1,.36,1)',fill:'forwards'}
+        [{transform:inPos,opacity:0},{transform:base,opacity:1}],
+        {duration:680,easing:'cubic-bezier(.22,1,.36,1)',fill:'forwards'}
       );
       type.animate(
         [{opacity:0.22,transform:'translate(-50%,14px)'},{opacity:0.96,transform:'translate(-50%,0)'}],

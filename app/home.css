@@ -941,6 +941,14 @@ body:has(.acl-home) {
   object-fit: contain;
   mix-blend-mode: multiply;
   filter: contrast(1.04);
+  opacity: 0;
+  animation: none !important;
+  will-change: transform, opacity;
+}
+
+.acl-home .north-car-deck .hero-car.active {
+  opacity: 1;
+  animation: none !important;
 }
 
 .acl-home .north-slide-nav {
@@ -1134,9 +1142,10 @@ body:has(.acl-home) {
     margin: 4px 0 12px;
   }
   .acl-home .north-car-deck .hero-car {
-    position: relative;
-    left: auto;
-    top: auto;
+    position: absolute;
+    inset: 0;
+    left: 0;
+    top: 0;
     transform: none;
     width: 100%;
     height: 100%;
