@@ -54,7 +54,6 @@ export default function SiteFooter(){
             <p className="eyebrow">Company</p>
             <a href="/who-we-are/">About us</a>
             <a href="/cities-we-serve/">Service areas</a>
-            <a href="/category/blog/">Travel guides</a>
             <a href="/faq/">FAQ</a>
             <a href="/contact-us/">Contact</a>
           </div>
@@ -66,6 +65,8 @@ export default function SiteFooter(){
             <a href="https://www.instagram.com/allcomfortlimo_/reels/" target="_blank" rel="noreferrer">Instagram</a>
           </div>
         </div>
+
+        <div className="footer-wordmark" aria-hidden="true">ALL COMFORT</div>
 
         <div className="footer-base">
           <span>© 2027 All Comfort Limousine · Floral Park, NY</span>

@@ -686,31 +686,40 @@ export default function HomeMarkup(){
         </div>
 
         {/* ============================================================
-            BEYOND NEW YORK — DESTINATIONS ATLAS
+            NEW YORK & LONG ISLAND COVERAGE + AIRPORT CODE GRID
            ============================================================ */}
         <section id="cities" className="destinations" data-surface="light">
           <div className="section-intro" data-reveal="">
             <div>
-              <p className="eyebrow">Beyond New York</p>
-              <h2>Your journey has no <em>boundaries</em>.</h2>
+              <p className="eyebrow">Service area</p>
+              <h2>New York, Long Island &amp; <em>private aviation</em>.</h2>
             </div>
-            <p>Based in Floral Park, New York. Explore advertised destinations and request a confirmed quote for trips outside the New York area.</p>
+            <p>Based at 130 Charles Street, Floral Park, NY. Serving all five NYC boroughs, Long Island, Westchester, New Jersey, Connecticut, and six regional airports.</p>
           </div>
+
+          <div className="airport-code-grid" aria-label="Airports served">
+            {[
+              ['JFK','John F. Kennedy International','/limo-transportation-jfk/'],
+              ['LGA','LaGuardia Airport','/laguardia-airport-car-service/'],
+              ['EWR','Newark Liberty & FBO','/newark-airport-car-service/'],
+              ['TEB','Teterboro Private Aviation','/teterboro-airport-car-service/'],
+              ['HPN','Westchester County Airport','/westchester-airport-hpn-car-service/'],
+              ['ISP','Long Island MacArthur','/limo-service-long-island-ny/']
+            ].map(([code,name,href],i)=>(
+              <a className="airport-code-card beam-card" href={href} key={code} data-reveal="" data-reveal-delay={String(Math.min(i,4))}>
+                <strong>{code}</strong>
+                <span>{name}</span>
+              </a>
+            ))}
+          </div>
+
           <div className="cities-grid" data-reveal="">
-            <a className="city beam-card" href="/cities-we-serve/"><b>New York area</b><p>NYC, Long Island, NJ, CT · JFK, LGA, EWR, TEB, HPN &amp; ISP</p></a>
-            <a className="city beam-card" href="/cities-we-serve/"><b>Miami</b><p>MIA, FLL, OPF, PortMiami</p></a>
-            <a className="city beam-card" href="/cities-we-serve/"><b>Chicago</b><p>ORD, MDW, PWK</p></a>
-            <a className="city beam-card" href="/cities-we-serve/"><b>London</b><p>Heathrow, Gatwick, London City</p></a>
-            <a className="city beam-card" href="/cities-we-serve/"><b>Toronto</b><p>Pearson (YYZ)</p></a>
-            <a className="city beam-card" href="/cities-we-serve/"><b>Los Angeles</b><p>LAX</p></a>
-            <a className="city beam-card" href="/cities-we-serve/"><b>San Francisco</b><p>SFO</p></a>
-            <a className="city beam-card" href="/cities-we-serve/"><b>Dallas–Fort Worth</b><p>DFW, Love Field</p></a>
-            <a className="city beam-card" href="/cities-we-serve/"><b>Austin</b><p>AUS</p></a>
-            <a className="city beam-card" href="/cities-we-serve/"><b>Phoenix</b><p>PHX</p></a>
-            <a className="city beam-card" href="/cities-we-serve/"><b>Seattle</b><p>SEA</p></a>
-            <a className="city beam-card" href="/cities-we-serve/"><b>Cleveland</b><p>CLE</p></a>
+            <a className="city beam-card" href="/limo-service-manhattan-nyc/"><b>Manhattan</b><p>Financial District, Midtown, Upper East &amp; West Side</p></a>
+            <a className="city beam-card" href="/limo-service-long-island-ny/"><b>Long Island</b><p>Nassau &amp; Suffolk County, Floral Park base</p></a>
+            <a className="city beam-card" href="/limo-service-brooklyn-ny/"><b>Brooklyn &amp; Queens</b><p>Borough-wide pickups, JFK &amp; LGA connections</p></a>
+            <a className="city beam-card" href="/east-hampton-car-service/"><b>The Hamptons</b><p>East Hampton (HTO), Gabreski (FOK) &amp; South Fork</p></a>
           </div>
-          <a className="button outline" href="/cities-we-serve/">Get a destination quote <span className="btn-arrow" aria-hidden="true">→</span></a>
+          <a className="button outline" href="tel:+16468399790">Confirm your route: (646) 839-9790</a>
         </section>
 
         <section className="home-faq-wrap" data-surface="light">

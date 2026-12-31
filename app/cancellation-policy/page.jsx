@@ -2,7 +2,7 @@ import InnerLayout from '../../components/InnerLayout.jsx';
 import {pageMetadata} from '../../lib/seo.js';
 import {dispatchEmail,dispatchPhone,reservationsURL} from '../../lib/vehicles.js';
 
-export const metadata=pageMetadata('Cancellation Policy | All Comfort Limousine','How to change or cancel a reservation with All Comfort Limousine dispatch.','/cancellation-policy/');
+export const metadata=pageMetadata('Cancellation Policy','How to change or cancel a reservation with All Comfort Limousine dispatch.','/cancellation-policy/');
 
 export default function CancellationPolicy(){
   return (

@@ -2,7 +2,7 @@ import InnerLayout from '../../components/InnerLayout.jsx';
 import {pageMetadata} from '../../lib/seo.js';
 import {bookingURL,dispatchEmail,dispatchPhone} from '../../lib/vehicles.js';
 
-export const metadata=pageMetadata('Terms of Service | All Comfort Limousine','Booking terms, pricing inclusions, child seat fee, and flight coordination details for All Comfort Limousine.','/terms/');
+export const metadata=pageMetadata('Terms of Service','Booking terms, pricing inclusions, child seat fee, and flight coordination details for All Comfort Limousine.','/terms/');
 
 export default function Terms(){
   return (

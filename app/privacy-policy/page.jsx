@@ -2,7 +2,7 @@ import InnerLayout from '../../components/InnerLayout.jsx';
 import {pageMetadata} from '../../lib/seo.js';
 import {dispatchEmail,dispatchPhone} from '../../lib/vehicles.js';
 
-export const metadata=pageMetadata('Privacy Policy | All Comfort Limousine','How All Comfort Limousine handles trip inquiries, booking details, and device preferences.','/privacy-policy/');
+export const metadata=pageMetadata('Privacy Policy','How All Comfort Limousine handles trip inquiries, booking details, and device preferences.','/privacy-policy/');
 
 export default function PrivacyPolicy(){
   return (

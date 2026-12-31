@@ -46,8 +46,8 @@
   --line-light: rgba(13, 29, 23, 0.11);
   --pad: max(4.8vw, 22px);
   --header-h: 76px;
-  --font-display: Helvetica, 'Helvetica Neue', 'Arimo', Arial, sans-serif;
-  --font-sans: Helvetica, 'Helvetica Neue', 'Arimo', Arial, sans-serif;
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Arimo', 'Helvetica Neue', Helvetica, Arial, sans-serif;
   --ease-luxe: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-in: cubic-bezier(0.4, 0, 1, 1);
@@ -103,8 +103,8 @@ body {
 }
 
 h1 em, h2 em, h3 em {
-  font-style: normal;
-  font-weight: 700;
+  font-style: italic;
+  font-weight: 500;
   color: var(--bronze);
 }
 
@@ -2334,7 +2334,181 @@ body:not(.past-hero) .floating-call {
   transform: translateY(-5px);
 }
 
+/* Quiet-luxury Preloader curtain reveal */
+.acl-preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: var(--obs-950);
+  display: grid;
+  place-items: center;
+  transition: transform 0.56s cubic-bezier(0.76, 0, 0.24, 1), opacity 0.42s ease;
+}
+
+.acl-preloader.is-exiting {
+  transform: translateY(-100%);
+  pointer-events: none;
+}
+
+.acl-preloader-mark {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.acl-preloader-monogram {
+  font-family: var(--font-display);
+  font-size: 64px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  color: var(--gold-bright);
+  line-height: 1;
+}
+
+@keyframes rule-expand {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+.acl-preloader-rule {
+  width: 92px;
+  height: 1px;
+  background: var(--gold);
+  transform-origin: center;
+  animation: rule-expand 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.acl-preloader-sub {
+  font-size: 11px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: rgba(250, 249, 245, 0.72);
+}
+
+/* Desktop custom cursor ring (pointer: fine only) */
+.acl-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 28px;
+  height: 28px;
+  margin: -14px 0 0 -14px;
+  border-radius: 50%;
+  border: 1px solid rgba(200, 164, 93, 0.65);
+  pointer-events: none;
+  z-index: 950;
+  transition: width 0.24s ease, height 0.24s ease, margin 0.24s ease, background-color 0.24s ease, border-color 0.24s ease;
+  will-change: transform;
+}
+
+.acl-cursor.is-active {
+  width: 52px;
+  height: 52px;
+  margin: -26px 0 0 -26px;
+  background: rgba(200, 164, 93, 0.1);
+  border-color: var(--gold-bright);
+}
+
+/* Expanding gold eyebrow rule */
+.eyebrow::before {
+  content: '';
+  width: 24px;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.75;
+  flex-shrink: 0;
+  transform-origin: left center;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html.motion-ready .eyebrow:not(.is-visible)::before {
+  transform: scaleX(0);
+}
+
+html.motion-ready .eyebrow.is-visible::before {
+  transform: scaleX(1);
+}
+
+/* Sticky header scroll blur & underline draw */
+.site-header.sticky-header {
+  transition: background-color 0.28s ease, box-shadow 0.28s ease, backdrop-filter 0.28s ease;
+}
+
+.site-header.sticky-header.is-scrolled {
+  background: rgba(8, 21, 17, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.22);
+}
+
+.desktop-nav-link::after {
+  content: '';
+  position: absolute;
+  left: 13px;
+  right: 13px;
+  bottom: 7px;
+  height: 1.5px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.desktop-nav-link:hover::after,
+.desktop-nav-link.is-active::after {
+  transform: scaleX(1);
+}
+
+/* Grand outlined footer wordmark with slow gold shimmer */
+@keyframes wordmark-shimmer {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+
+.footer-wordmark {
+  font-family: var(--font-display);
+  font-size: clamp(48px, 11vw, 168px);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  line-height: 0.92;
+  text-align: center;
+  text-transform: uppercase;
+  padding: 28px 0 12px;
+  margin-top: 12px;
+  border-top: 1px solid rgba(200, 164, 93, 0.16);
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(200, 164, 93, 0.36);
+  background: linear-gradient(90deg, rgba(200, 164, 93, 0.06) 0%, rgba(227, 200, 139, 0.22) 50%, rgba(200, 164, 93, 0.06) 100%);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: wordmark-shimmer 12s linear infinite;
+  user-select: none;
+  pointer-events: none;
+}
+
+/* FAQ smooth icon rotation */
+.faq-list summary span {
+  display: inline-block;
+  font-size: 22px;
+  line-height: 1;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.faq-list details[open] summary span {
+  transform: rotate(45deg);
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .acl-preloader,
+  .acl-cursor {
+    display: none !important;
+  }
+  .footer-wordmark,
+  .flight-marquee-track {
+    animation: none !important;
+  }
   .button.primary::after,
   .acl-home .hero-type,
   .acl-home .hero-bottom,
