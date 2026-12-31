@@ -51,8 +51,8 @@ export default function HomeMarkup(){
           </div>
 
           <div className="car-deck north-car-deck" aria-hidden="true">
-            <img className="hero-car active" id="carA" src="/images/fleet-originals/photo-6.webp" width="1344" height="756" alt="" decoding="async" fetchPriority="high"/>
-            <img className="hero-car" id="carB" src="/images/fleet-originals/photo-7.webp" width="1344" height="756" alt="" decoding="async"/>
+            <img className="hero-car active" id="carA" src="/images/fleet-assets/photo-6.webp" width="1344" height="756" alt="" decoding="async" fetchPriority="high"/>
+            <img className="hero-car" id="carB" src="/images/fleet-assets/photo-7.webp" width="1344" height="756" alt="" decoding="async"/>
           </div>
 
           <div className="slide-nav north-slide-nav">

@@ -15,7 +15,7 @@ export function mountMotion(){
   const btns=[...document.querySelectorAll('.indicator')];
   const hero=$('.motion-hero'),type=$('.hero-type');
   const heroFav=$('#heroFav');
-  const url=i=>'/images/fleet-originals/photo-'+i+'.webp';
+  const url=i=>'/images/fleet-assets/photo-'+i+'.webp';
 
   // Signature Northlane cipher/glyph micro-scramble on eyebrow text
   const glyphs='ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
