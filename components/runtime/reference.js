@@ -15,7 +15,7 @@ export function mountMotion(){
   const btns=[...document.querySelectorAll('.indicator')];
   const hero=$('.motion-hero'),type=$('.hero-type');
   const heroFav=$('#heroFav');
-  const url=i=>window.ACL_ASSETS?.['fleet-assets/photo-'+i+'.webp']||'/images/fleet-assets/photo-'+i+'.webp';
+  const url=i=>'/images/fleet-originals/photo-'+i+'.webp';
 
   // Signature Northlane cipher/glyph micro-scramble on eyebrow text
   const glyphs='ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
@@ -85,7 +85,7 @@ export function mountMotion(){
     else $('#slideType').textContent=a.type;
     $('#slideTitle').textContent=a.title;
     $('#slideSub').textContent=a.sub;
-    $('#slideRate').innerHTML='From $'+a.rate+' <span>/ hour</span>';
+    $('#slideRate').innerHTML='from $'+a.rate+' <span>/hr</span>';
     $('#heroMaker').textContent=a.maker;
     $('#heroModel').textContent=a.model;
     $('#heroFind').href=vehicleURL(vehicles[a.idx]);

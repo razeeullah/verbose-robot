@@ -11,20 +11,19 @@ export default function HomeMarkup(){
 
       <main id="main">
         {/* ============================================================
-            HERO: NORTHLANE 4-CORNER SHOWROOM (Emerald & Brass Edition)
+            HERO: NORTHLANE LIGHT SHOWROOM
            ============================================================ */}
         <section
-          className="hero north motion-hero grain-surface"
+          className="hero north motion-hero north-light-hero"
           id="home"
-          data-surface="dark"
+          data-surface="light"
           role="region"
           aria-roledescription="carousel"
           aria-label="Featured chauffeur vehicles"
         >
-          <div className="motion-scene" aria-hidden="true"/>
-          <div className="hero-floor" aria-hidden="true"/>
+          <div className="north-hero-bg" aria-hidden="true"/>
 
-          <div className="hero-index">
+          <div className="hero-index north-index">
             <div className="odometer-row">
               <span className="odometer-window" aria-live="polite" aria-atomic="true">
                 <span id="slideNum">01</span>
@@ -40,45 +39,49 @@ export default function HomeMarkup(){
             </div>
           </div>
 
-          <div className="hero-tag">
-            <span className="pill" id="slideTag">Flagship</span>
-            <span id="slideKicker">NYC &amp; LONG ISLAND · 24/7 DISPATCH</span>
+          <div className="hero-tag north-tag">
+            <span className="north-pill" id="slideTag">Flagship</span>
+            <strong id="slideSub">NYC &amp; Long Island · 24/7 dispatch</strong>
+            <span id="slideKicker">FAMILY-RUN SINCE 2013</span>
           </div>
 
-          <div className="runway-sweep" aria-hidden="true"/>
-
-          <div className="hero-type" aria-hidden="true">
+          <div className="hero-type north-type" aria-hidden="true">
             <span id="heroMaker">ROLLS-ROYCE</span>
             <strong id="heroModel">GHOST</strong>
           </div>
 
-          <div className="car-deck" aria-hidden="true">
-            <img className="hero-car active" id="carA" src="/images/fleet-assets/photo-6.webp" width="1344" height="756" alt="" decoding="async" fetchPriority="high"/>
-            <img className="hero-car" id="carB" src="/images/fleet-assets/photo-7.webp" width="1344" height="756" alt="" decoding="async"/>
+          <div className="car-deck north-car-deck" aria-hidden="true">
+            <img className="hero-car active" id="carA" src="/images/fleet-originals/photo-6.webp" width="1344" height="756" alt="" decoding="async" fetchPriority="high"/>
+            <img className="hero-car" id="carB" src="/images/fleet-originals/photo-7.webp" width="1344" height="756" alt="" decoding="async"/>
           </div>
 
-          <div className="slide-nav">
+          <div className="slide-nav north-slide-nav">
             <button type="button" id="prevSlide" aria-label="Previous vehicle">‹</button>
             <button type="button" id="nextSlide" aria-label="Next vehicle">›</button>
           </div>
 
-          <div className="hero-bottom hero-northlane-bar">
-            <div className="slide-details" aria-live="polite">
-              <p className="eyebrow" id="slideType">FROM $80/HR · 12 VEHICLES</p>
-              <h1 id="slideTitle" className="vehicle-slide-title">Private chauffeur service across NYC and Long Island.</h1>
-              <p id="slideSub">Family-run since 2013. JFK, LGA, EWR and private FBO pickups. 24/7 live dispatch.</p>
-              <div className="hero-rate" id="slideRate">Flagship from $450 <span>/ hour</span></div>
+          <h1 className="sr-only">Private chauffeur service across NYC and Long Island. Family-run since 2013. 12 vehicles from $80/hr.</h1>
+          <span id="slideType" className="sr-only">Flagship</span>
+          <span id="slideTitle" className="sr-only">Rolls-Royce Ghost</span>
+
+          <div className="north-bottom">
+            <div className="north-price-block">
+              <div className="north-price-meta">
+                <div><span>Fleet from</span><b>$80 /hr</b></div>
+                <div><span>GMC Denali</span><b>$105 /hr</b></div>
+              </div>
+              <div className="north-price-main" id="slideRate">from $450 <span>/hr</span></div>
             </div>
 
-            <div className="hero-center-cta">
-              <a className="button primary" id="heroCta" href="https://allcomfortlimo.com/book-now/">
-                Book a ride <span className="btn-arrow" aria-hidden="true">→</span>
+            <div className="north-center-cta">
+              <a className="north-btn-dark" id="heroCta" href="https://allcomfortlimo.com/book-now/">
+                Book a ride <span aria-hidden="true">→</span>
               </a>
             </div>
 
-            <div className="hero-actions">
-              <a className="button glass" id="heroFind" href="/cars/">See fleet and rates</a>
-              <button type="button" className="hero-fav-btn" id="heroFav" aria-pressed="false" aria-label="Save Rolls-Royce Ghost">
+            <div className="north-right-cta">
+              <a className="north-btn-light" id="heroFind" href="/cars/">See fleet &amp; rates</a>
+              <button type="button" className="north-heart-btn" id="heroFav" aria-pressed="false" aria-label="Save Rolls-Royce Ghost">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 20.5s-7.5-4.7-9.5-9.5a5.5 5.5 0 0 1 9.5-4.2 5.5 5.5 0 0 1 9.5 4.2c-2 4.8-9.5 9.5-9.5 9.5z"/></svg>
               </button>
             </div>

@@ -1,10 +1,10 @@
 'use client';
 import {useState,useEffect,useRef} from 'react';
 import {usePathname} from 'next/navigation';
-import {bookingURL} from '../lib/vehicles.js';
+import {bookingURL,readFavorites} from '../lib/vehicles.js';
 
 const navLinks=[
-  ['Fleet & Rates','/cars/'],
+  ['Fleet','/cars/'],
   ['Services','/services/'],
   ['Airport','/airport-travel-meet-greet/'],
   ['Corporate','/corporate-travel/'],
@@ -12,9 +12,12 @@ const navLinks=[
   ['Contact','/contact-us/']
 ];
 
+const whatsappURL='https://wa.me/16468399790';
+
 export default function SiteHeader(){
   const pathname=usePathname()||'/';
   const [open,setOpen]=useState(false);
+  const [count,setCount]=useState(0);
   const headerRef=useRef(null);
 
   useEffect(()=>{
@@ -22,11 +25,17 @@ export default function SiteHeader(){
   },[pathname]);
 
   useEffect(()=>{
+    const refresh=()=>setCount(readFavorites().length);
+    refresh();
     const key=e=>{if(e.key==='Escape')setOpen(false)};
     const outside=e=>{if(headerRef.current&&!headerRef.current.contains(e.target))setOpen(false)};
+    window.addEventListener('storage',refresh);
+    window.addEventListener('acl:favorites',refresh);
     document.addEventListener('keydown',key);
     document.addEventListener('pointerdown',outside);
     return()=>{
+      window.removeEventListener('storage',refresh);
+      window.removeEventListener('acl:favorites',refresh);
       document.removeEventListener('keydown',key);
       document.removeEventListener('pointerdown',outside);
     };
@@ -37,13 +46,13 @@ export default function SiteHeader(){
     :pathname.startsWith(href);
 
   return (
-    <header ref={headerRef} className="site-header sticky-header">
+    <header ref={headerRef} className="site-header sticky-header north-header">
       <div className="scroll-progress-track" aria-hidden="true"><div className="scroll-progress-bar"/></div>
       <div className="sticky-header-inner">
         <a href="/" className="brand brand--official" onClick={()=>setOpen(false)} aria-label="All Comfort Limousine home">
           <img
             className="brand-logo"
-            src="/images/brand/logo-ivory.png"
+            src="/images/brand/logo-obsidian.png"
             width="1087"
             height="211"
             alt="All Comfort Limousine"
@@ -68,11 +77,17 @@ export default function SiteHeader(){
         </nav>
 
         <div className="header-actions">
-          <a className="header-phone" href="tel:+16468399790">(646) 839-9790</a>
-          <a className="header-call-icon" href="tel:+16468399790" aria-label="Call dispatch at (646) 839-9790">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M6 3H3C2 13 11 22 21 21V16L16 14L13 16Q9 14 8 11L10 8L8 3Z"/></svg>
+          <a className="header-icon-btn" href="tel:+16468399790" aria-label="Call dispatch at (646) 839-9790">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M6 3H3C2 13 11 22 21 21V16L16 14L13 16Q9 14 8 11L10 8L8 3Z"/></svg>
           </a>
-          <a className="header-book" href={bookingURL}>Book a ride</a>
+          <a className="header-icon-btn header-fav-btn" href="/cars/?saved=1" aria-label={count+' saved vehicles'}>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 20.5s-7.5-4.7-9.5-9.5a5.5 5.5 0 0 1 9.5-4.2 5.5 5.5 0 0 1 9.5 4.2c-2 4.8-9.5 9.5-9.5 9.5z"/></svg>
+            <span className="header-fav-badge" aria-hidden="true">{count}</span>
+          </a>
+          <a className="header-whatsapp" href={whatsappURL} target="_blank" rel="noreferrer">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            <span>WhatsApp</span>
+          </a>
           <button
             type="button"
             className="header-menu-btn"
@@ -108,6 +123,7 @@ export default function SiteHeader(){
             );
           })}
           <a className="mobile-drawer-phone" href="tel:+16468399790">Call (646) 839-9790</a>
+          <a className="mobile-drawer-book" href={bookingURL}>Book a ride</a>
         </nav>
       )}
     </header>
