@@ -2468,13 +2468,13 @@ html.motion-ready .eyebrow.is-visible::before {
 
 .footer-wordmark {
   font-family: var(--font-display);
-  font-size: clamp(48px, 11vw, 168px);
+  font-size: clamp(30px, 5.8vw, 94px);
   font-weight: 500;
   letter-spacing: 0.08em;
-  line-height: 0.92;
+  line-height: 0.98;
   text-align: center;
   text-transform: uppercase;
-  padding: 28px 0 12px;
+  padding: 28px 0 18px;
   margin-top: 12px;
   border-top: 1px solid rgba(200, 164, 93, 0.16);
   color: transparent;
@@ -2486,6 +2486,21 @@ html.motion-ready .eyebrow.is-visible::before {
   animation: wordmark-shimmer 12s linear infinite;
   user-select: none;
   pointer-events: none;
+}
+
+.footer-wordmark span {
+  display: inline;
+  font-weight: 400;
+  letter-spacing: 0.11em;
+}
+
+@media (max-width: 760px) {
+  .footer-wordmark span {
+    display: block;
+    margin-top: 6px;
+    font-size: 0.72em;
+    letter-spacing: 0.18em;
+  }
 }
 
 /* FAQ smooth icon rotation */

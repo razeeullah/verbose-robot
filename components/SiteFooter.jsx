@@ -66,7 +66,7 @@ export default function SiteFooter(){
           </div>
         </div>
 
-        <div className="footer-wordmark" aria-hidden="true">ALL COMFORT</div>
+        <div className="footer-wordmark" aria-hidden="true">ALL COMFORT <span>LIMOUSINE</span></div>
 
         <div className="footer-base">
           <span>© 2027 All Comfort Limousine · Floral Park, NY</span>
