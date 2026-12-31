@@ -71,7 +71,7 @@ Run `npm run build` first to create the `out/` static export, then `npm run prev
 
 ## Premium system (locked)
 
-- One token set in `app/system.css`: obsidian, ivory, stone, deep green and muted champagne gold (`#c9a45c`). Do not add new colours section by section.
+- One token set in `app/system.css`: monochrome obsidian charcoal, ivory, stone, and white/platinum accents. Do not add new colours section by section.
 - Fonts load through `next/font` in `app/layout.jsx`: Montserrat (sans-serif) for display headings, body and controls. No external Google Fonts stylesheet.
 - Motion stays in every section (reveals, parallax, card tilt, marquee) with reduced-motion support. No preloader and no custom cursor: premium means fast first paint and calm interaction.
 - Analytics is prepared but off. Set `NEXT_PUBLIC_GA_ID` only when the owner supplies a GA4 measurement ID.

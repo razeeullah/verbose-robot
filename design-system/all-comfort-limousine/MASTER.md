@@ -26,7 +26,7 @@ Token files are master-level only; `--page` overrides do not emit tokens.
 | On Primary | `#FFFFFF` | `--color-on-primary` |
 | Secondary | `#44403C` | `--color-secondary` |
 | On Secondary | `#FFFFFF` | `--color-on-secondary` |
-| Accent/CTA | `#A16207` | `--color-accent` |
+| Accent/CTA | `#111315` | `--color-accent` |
 | On Accent/CTA | `#FFFFFF` | `--color-on-accent` |
 | Background | `#FAFAF9` | `--color-background` |
 | Foreground | `#0C0A09` | `--color-foreground` |
@@ -39,7 +39,7 @@ Token files are master-level only; `--page` overrides do not emit tokens.
 | On Destructive | `#FFFFFF` | `--color-on-destructive` |
 | Ring | `#1C1917` | `--color-ring` |
 
-**Color Notes:** Premium dark + gold accent [Accent adjusted from #CA8A04]
+**Color Notes:** Monochrome obsidian charcoal, ivory, and platinum palette
 
 ### Typography
 
@@ -85,7 +85,7 @@ Token files are master-level only; `--page` overrides do not emit tokens.
 ```css
 /* Primary Button */
 .btn-primary {
-  background: #A16207;
+  background: #111315;
   color: #FFFFFF;
   padding: 12px 24px;
   border-radius: 8px;
