@@ -6,7 +6,7 @@ import MotionEngine from '../components/MotionEngine.jsx';
 import Preloader from '../components/Preloader.jsx';
 
 export const metadata={metadataBase:new URL(site),title:{default:'Private Chauffeur Service NYC & Long Island | All Comfort Limousine',template:'%s | All Comfort Limousine'},description:'Private chauffeur service in New York City and Long Island. Family-run since 2013. 12 vehicles from $80/hr with 24/7 live dispatch.',robots:{index:indexable,follow:indexable},applicationName:'All Comfort Limousine'};
-export const viewport={width:'device-width',initialScale:1,themeColor:'#0d221b'};
+export const viewport={width:'device-width',initialScale:1,themeColor:'#111315'};
 
 export default function RootLayout({children}){
   return (

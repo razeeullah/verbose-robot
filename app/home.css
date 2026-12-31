@@ -50,9 +50,9 @@ body:has(.acl-home) {
   inset: 0;
   z-index: -3;
   background:
-    radial-gradient(ellipse 68% 48% at 50% 59%, rgba(244, 239, 230, 0.96) 0%, rgba(210, 202, 188, 0.72) 34%, rgba(76, 74, 70, 0.28) 62%, rgba(8, 21, 17, 0) 90%),
-    radial-gradient(ellipse 100% 50% at 50% 0%, rgba(201, 169, 110, 0.12) 0%, rgba(8, 21, 17, 0) 60%),
-    linear-gradient(180deg, #081511 0%, #15181e 34%, #2b2c2f 56%, #131518 76%, #081511 100%);
+    radial-gradient(ellipse 68% 48% at 50% 59%, rgba(244, 239, 230, 0.96) 0%, rgba(210, 202, 188, 0.72) 34%, rgba(76, 74, 70, 0.28) 62%, rgba(10, 11, 12, 0) 90%),
+    radial-gradient(ellipse 100% 50% at 50% 0%, rgba(201, 169, 110, 0.12) 0%, rgba(10, 11, 12, 0) 60%),
+    linear-gradient(180deg, #0a0b0c 0%, #15181e 34%, #2b2c2f 56%, #131518 76%, #0a0b0c 100%);
 }
 
 .acl-home .motion-hero .motion-scene::before {
@@ -80,7 +80,7 @@ body:has(.acl-home) {
   inset: 58% 0 0;
   background:
     radial-gradient(ellipse 58% 30% at 50% 18%, rgba(244, 239, 230, 0.56) 0%, rgba(196, 188, 174, 0.22) 48%, transparent 78%),
-    linear-gradient(180deg, rgba(20, 22, 25, 0) 0%, rgba(11, 12, 15, 0.88) 52%, #081511 100%);
+    linear-gradient(180deg, rgba(20, 22, 25, 0) 0%, rgba(11, 12, 15, 0.88) 52%, #0a0b0c 100%);
   border-top: 0;
   pointer-events: none;
 }
@@ -286,8 +286,8 @@ body:has(.acl-home) {
   inset: 0;
   z-index: 2;
   background:
-    linear-gradient(180deg, rgba(8, 21, 17, 0.78) 0%, rgba(8, 21, 17, 0.46) 18%, rgba(8, 21, 17, 0.04) 36%, rgba(8, 21, 17, 0) 62%, rgba(8, 21, 17, 0.78) 84%, #081511 100%),
-    linear-gradient(90deg, rgba(8, 21, 17, 0.36) 0%, transparent 18%, transparent 82%, rgba(8, 21, 17, 0.36) 100%);
+    linear-gradient(180deg, rgba(10, 11, 12, 0.78) 0%, rgba(10, 11, 12, 0.46) 18%, rgba(10, 11, 12, 0.04) 36%, rgba(10, 11, 12, 0) 62%, rgba(10, 11, 12, 0.78) 84%, #0a0b0c 100%),
+    linear-gradient(90deg, rgba(10, 11, 12, 0.36) 0%, transparent 18%, transparent 82%, rgba(10, 11, 12, 0.36) 100%);
   pointer-events: none;
 }
 
@@ -582,8 +582,8 @@ body:has(.acl-home) {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, rgba(8, 21, 17, 0.92) 0%, rgba(8, 21, 17, 0.74) 48%, rgba(8, 21, 17, 0.28) 100%),
-    linear-gradient(180deg, rgba(8, 21, 17, 0.42) 0%, rgba(8, 21, 17, 0.14) 45%, rgba(8, 21, 17, 0.9) 100%);
+    linear-gradient(90deg, rgba(10, 11, 12, 0.92) 0%, rgba(10, 11, 12, 0.74) 48%, rgba(10, 11, 12, 0.28) 100%),
+    linear-gradient(180deg, rgba(10, 11, 12, 0.42) 0%, rgba(10, 11, 12, 0.14) 45%, rgba(10, 11, 12, 0.9) 100%);
 }
 
 .acl-home .hero-clean-inner {
@@ -662,7 +662,7 @@ body:has(.acl-home) {
   font-size: 12.5px;
   font-weight: 500;
   color: rgba(250, 249, 245, 0.86);
-  background: rgba(8, 21, 17, 0.72);
+  background: rgba(10, 11, 12, 0.72);
   border: 1px solid rgba(200, 164, 93, 0.35);
 }
 
@@ -1537,7 +1537,7 @@ body:has(.acl-home) {
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(8, 21, 17, 0.04) 0%, rgba(8, 21, 17, 0.1) 40%, rgba(8, 21, 17, 0.56) 64%, rgba(8, 21, 17, 0.92) 84%, rgba(8, 21, 17, 0.96) 100%);
+  background: linear-gradient(180deg, rgba(10, 11, 12, 0.04) 0%, rgba(10, 11, 12, 0.1) 40%, rgba(10, 11, 12, 0.56) 64%, rgba(10, 11, 12, 0.92) 84%, rgba(10, 11, 12, 0.96) 100%);
 }
 
 .acl-home .flagship-card--studio {
@@ -1977,7 +1977,7 @@ body:has(.acl-home) {
 .acl-home .action-tile.action-dark {
   background:
     radial-gradient(circle at 88% 12%, rgba(201, 169, 110, 0.18) 0%, transparent 50%),
-    linear-gradient(155deg, #13161c 0%, #081511 100%);
+    linear-gradient(155deg, #13161c 0%, #0a0b0c 100%);
   border-color: rgba(201, 169, 110, 0.24);
   color: var(--light-ink);
 }
@@ -2042,8 +2042,8 @@ body:has(.acl-home) {
   inset: 0;
   z-index: -1;
   background:
-    radial-gradient(ellipse 68% 58% at 50% 66%, rgba(8, 21, 17, 0.84) 0%, rgba(8, 21, 17, 0.34) 55%, rgba(8, 21, 17, 0.1) 100%),
-    linear-gradient(180deg, rgba(8, 21, 17, 0.42) 0%, rgba(8, 21, 17, 0.28) 32%, rgba(8, 21, 17, 0.9) 72%, #081511 100%),
+    radial-gradient(ellipse 68% 58% at 50% 66%, rgba(10, 11, 12, 0.84) 0%, rgba(10, 11, 12, 0.34) 55%, rgba(10, 11, 12, 0.1) 100%),
+    linear-gradient(180deg, rgba(10, 11, 12, 0.42) 0%, rgba(10, 11, 12, 0.28) 32%, rgba(10, 11, 12, 0.9) 72%, #0a0b0c 100%),
     url(/images/nyc.webp) center 44% / cover no-repeat;
 }
 
@@ -2402,7 +2402,7 @@ body:has(.acl-home) {
   position: absolute;
   left: 16px;
   bottom: 16px;
-  background: rgba(8, 21, 17, 0.8);
+  background: rgba(10, 11, 12, 0.8);
   border: 1px solid rgba(201, 169, 110, 0.32);
   color: var(--gold-bright);
   backdrop-filter: blur(12px);
@@ -2443,7 +2443,7 @@ body:has(.acl-home) {
 
 .acl-home #stage.inside::after {
   background:
-    linear-gradient(180deg, rgba(8, 21, 17, 0.68) 0%, rgba(8, 21, 17, 0) 28%, rgba(8, 21, 17, 0) 64%, rgba(8, 21, 17, 0.78) 100%);
+    linear-gradient(180deg, rgba(10, 11, 12, 0.68) 0%, rgba(10, 11, 12, 0) 28%, rgba(10, 11, 12, 0) 64%, rgba(10, 11, 12, 0.78) 100%);
 }
 
 .acl-home #stage .tourTitle {
@@ -2762,7 +2762,7 @@ body:has(.acl-home) {
   }
 
   .acl-home .motion-hero .motion-scene {
-    background: radial-gradient(ellipse 90% 42% at 50% 18%, rgba(201, 169, 110, 0.1) 0%, transparent 72%), #081511;
+    background: radial-gradient(ellipse 90% 42% at 50% 18%, rgba(201, 169, 110, 0.1) 0%, transparent 72%), #0a0b0c;
   }
 
   .acl-home .hero-floor {
@@ -2824,7 +2824,7 @@ body:has(.acl-home) {
 
   .acl-home .car-deck::after {
     background:
-      linear-gradient(180deg, rgba(8, 21, 17, 0.45) 0%, rgba(8, 21, 17, 0) 18%, rgba(8, 21, 17, 0) 80%, #081511 100%);
+      linear-gradient(180deg, rgba(10, 11, 12, 0.45) 0%, rgba(10, 11, 12, 0) 18%, rgba(10, 11, 12, 0) 80%, #0a0b0c 100%);
   }
 
   .acl-home .hero-car {
@@ -3006,7 +3006,7 @@ body:has(.acl-home) {
 
   .acl-home .corporate-visual {
     background:
-      linear-gradient(180deg, rgba(8, 21, 17, 0.34) 0%, rgba(8, 21, 17, 0.58) 34%, rgba(8, 21, 17, 0.92) 64%, #081511 100%),
+      linear-gradient(180deg, rgba(10, 11, 12, 0.34) 0%, rgba(10, 11, 12, 0.58) 34%, rgba(10, 11, 12, 0.92) 64%, #0a0b0c 100%),
       url(/images/nyc.webp) 64% 24% / cover no-repeat;
   }
 

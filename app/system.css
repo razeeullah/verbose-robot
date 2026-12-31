@@ -20,16 +20,16 @@
 }
 
 :root {
-  /* British Racing Emerald & Warm Ivory — Bespoke Rolls-Royce Heritage Palette */
-  --obs-950: #081511;
-  --obs-900: #0d221b;
-  --obs-850: #133027;
-  --obs-800: #1d4035;
-  --stone: #f3f1eb;
-  --stone-deep: #e6e2d8;
-  --pedestal-a: #eae7df;
-  --pedestal-b: #d9d4c7;
-  --ivory: #faf9f5;
+  /* Minimalist Charcoal Noir & Warm Ivory (whisper-light green restraint) */
+  --obs-950: #0a0b0c;
+  --obs-900: #111315;
+  --obs-850: #191c1f;
+  --obs-800: #24282c;
+  --stone: #f4f3ef;
+  --stone-deep: #e7e5df;
+  --pedestal-a: #eceae5;
+  --pedestal-b: #dad7cf;
+  --ivory: #faf9f6;
   --white: #ffffff;
   --gold: #c8a45d;
   --gold-bright: #e3c88b;
@@ -38,12 +38,12 @@
   --bronze: #7f5f22;
   --bronze-hover: #644918;
   --destructive: #c82e2e;
-  --ink: #0d1d17;
-  --ink-muted: #3e4c46;
-  --light-ink: #faf9f5;
-  --light-muted: #c2cbc6;
-  --line-dark: rgba(250, 249, 245, 0.12);
-  --line-light: rgba(13, 29, 23, 0.11);
+  --ink: #111315;
+  --ink-muted: #4b504f;
+  --light-ink: #faf9f6;
+  --light-muted: #c2c5c4;
+  --line-dark: rgba(250, 249, 246, 0.12);
+  --line-light: rgba(17, 19, 21, 0.1);
   --pad: max(4.8vw, 22px);
   --header-h: 76px;
   --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
@@ -80,10 +80,10 @@ html {
   --gold: #c8a45d;
   --green: #7f5f22;
   --accent: #7f5f22;
-  --surface: #f3f1eb;
+  --surface: #f4f3ef;
   --card: #ffffff;
-  --ink: #0d1d17;
-  --muted: #3e4c46;
+  --ink: #111315;
+  --muted: #4b504f;
 }
 
 body {
@@ -1675,7 +1675,7 @@ body:not(.past-hero) .floating-call {
     gap: 8px;
     padding: 8px;
     border-radius: 999px;
-    background: rgba(8, 21, 17, 0.92);
+    background: rgba(10, 11, 12, 0.92);
     border: 1px solid rgba(255, 255, 255, 0.14);
     box-shadow: 0 18px 44px rgba(0, 0, 0, 0.48);
     backdrop-filter: blur(18px);
@@ -1731,7 +1731,7 @@ body:not(.past-hero) .floating-call {
 }
 
 .map-info {
-  background: rgba(8, 21, 17, 0.88);
+  background: rgba(10, 11, 12, 0.88);
   color: #f6f3ed;
   border: 1px solid rgba(255, 255, 255, 0.14);
   border-radius: 20px;
@@ -2436,7 +2436,7 @@ html.motion-ready .eyebrow.is-visible::before {
 }
 
 .site-header.sticky-header.is-scrolled {
-  background: rgba(8, 21, 17, 0.92);
+  background: rgba(10, 11, 12, 0.92);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.22);
