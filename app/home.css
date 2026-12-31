@@ -906,9 +906,9 @@ body:has(.acl-home) {
 
 .acl-home .north-type strong {
   display: block;
-  font-size: clamp(46px, 8.2vw, 122px);
+  font-size: clamp(42px, 6.8vw, 96px);
   font-weight: 800;
-  line-height: 0.9;
+  line-height: 0.92;
   letter-spacing: -0.03em;
   text-transform: uppercase;
   color: rgba(17, 19, 21, 0.88);
@@ -931,14 +931,14 @@ body:has(.acl-home) {
 .acl-home .north-car-deck .hero-car {
   position: absolute;
   left: 50%;
-  top: 56%;
+  top: 58%;
   right: auto;
   bottom: auto;
   transform: translate(-50%, -50%);
-  width: min(82vw, 940px);
+  width: min(80vw, 900px);
   height: auto;
   aspect-ratio: 16 / 9;
-  max-height: 58%;
+  max-height: 52%;
   object-fit: cover;
   object-position: center 56%;
   border-radius: 22px;
