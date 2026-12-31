@@ -1,5 +1,5 @@
 import InnerLayout from '../../components/InnerLayout.jsx';
 import TripPlanner from '../../components/TripPlanner.jsx';
 import {pageMetadata} from '../../lib/seo.js';
-export const metadata=pageMetadata('Plan Your Chauffeur Ride','Prepare a private chauffeur trip request in four steps, then review your draft or use the official reservation flow.','/trip-planner/');
-export default function Page(){return <InnerLayout name="Journey planner"><div className="inner-hero"><p className="eyebrow">Your next journey</p><h1>Make the ride yours.</h1><p className="lead">Plan your trip, choose a vehicle and review your request. Dispatch confirms the actual fare and availability.</p></div><TripPlanner/></InnerLayout>}
+export const metadata=pageMetadata('Plan Your Chauffeur Ride','Share your pickup time, route, and vehicle preference in four quick steps. Call (646) 839-9790 anytime.','/trip-planner/');
+export default function Page(){return <InnerLayout name="Trip planner"><div className="inner-hero"><p className="eyebrow">Trip request</p><h1>Plan your ride.</h1><p className="lead">Enter your route, passenger count, and vehicle choice. Dispatch confirms your exact rate and availability.</p></div><TripPlanner/></InnerLayout>}

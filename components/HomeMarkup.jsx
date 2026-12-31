@@ -140,7 +140,7 @@ export default function HomeMarkup(){
           <div className="private-class-head" data-reveal="">
             <div>
               <p className="eyebrow">Private class · Tarmac to destination</p>
-              <h2>First-class ground <em>aviation</em>.</h2>
+              <h2>Airport to <em>curbside</em>.</h2>
             </div>
             <p className="private-class-lead">From Teterboro FBO tail-number coordination to ceremonial arrivals in Rolls-Royce, Mercedes-Benz and stretch limousines.</p>
           </div>
@@ -341,7 +341,7 @@ export default function HomeMarkup(){
           <div className="featured-head" data-reveal="">
             <div>
               <p className="eyebrow">The collection</p>
-              <h2>Curated for every <em>arrival</em>.</h2>
+              <h2>Our 12-vehicle <em>fleet</em>.</h2>
             </div>
             <a className="text-link" href="/cars/">View all 12 vehicles</a>
           </div>
@@ -476,7 +476,7 @@ export default function HomeMarkup(){
           <div className="featured-head" data-reveal="">
             <div>
               <p className="eyebrow">Concierge tools</p>
-              <h2>Everything around your <em>journey</em>.</h2>
+              <h2>Plan, compare &amp; <em>reserve</em>.</h2>
             </div>
             <a className="text-link" href="/services/">Explore all services</a>
           </div>
@@ -502,7 +502,7 @@ export default function HomeMarkup(){
               </ul>
               <div className="bento-footer">
                 <a href="/trip-planner/" className="button outline">Start planner</a>
-                <a href="/trip-planner/" className="bento-circle-btn" aria-label="Start journey planner">→</a>
+                <a href="/trip-planner/" className="bento-circle-btn" aria-label="Start trip planner">→</a>
               </div>
             </article>
 
@@ -595,8 +595,8 @@ export default function HomeMarkup(){
         <section className="services" id="services" data-surface="light">
           <div className="section-intro" data-reveal="">
             <div>
-              <p className="eyebrow">Tailored to you</p>
-              <h2>One service.<br/>Every kind of <em>journey</em>.</h2>
+              <p className="eyebrow">Where we drive</p>
+              <h2>One fleet.<br/>Every New York <em>trip</em>.</h2>
             </div>
             <p>From early-morning departures to evenings worth remembering, find your exact ride, with a chauffeur who takes care of the details.</p>
           </div>
@@ -675,7 +675,7 @@ export default function HomeMarkup(){
            ============================================================ */}
         <section className="tour-intro grain-surface" data-surface="dark">
           <div data-reveal="">
-            <p className="eyebrow">The signature experience</p>
+            <p className="eyebrow">On request</p>
             <h2>Meet the<br/><em>starlight</em> Escalade.</h2>
             <p>Step inside our starlight Escalade cabin view. Available upon request through live dispatch.</p>
             <a className="button primary" href="tel:+16468399790">Ask dispatch for this Escalade <span className="btn-arrow" aria-hidden="true">→</span></a>

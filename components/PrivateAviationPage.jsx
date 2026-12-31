@@ -9,7 +9,7 @@ const routeConfig={
     headline:'Private jet pickups.',
     routeStops:[['AIRCRAFT','Tail Number'],['FBO RAMP','Chauffeur Standby'],['DESTINATION','NYC · NJ · CT']],
     heroPhoto:'/images/private-jet-tarmac.webp',
-    heroAlt:'Private jet parked on an obsidian twilight FBO tarmac with a black luxury chauffeur SUV waiting beside the airstair',
+    heroAlt:'Private jet parked on an FBO tarmac at dusk with a black Escalade SUV waiting beside the airstair',
     checklist:[
       'Share tail number, flight number or estimated wheels-down time with dispatch.',
       'Specify the FBO name and whether ramp access or terminal lobby pickup is preferred.',

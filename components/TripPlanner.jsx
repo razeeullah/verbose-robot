@@ -78,12 +78,12 @@ export default function TripPlanner(){
   const draft='mailto:'+dispatchEmail+'?subject='+encodeURIComponent('All Comfort ride quote request')+'&body='+encodeURIComponent('Hello All Comfort dispatch,\n\nCould you please confirm vehicle availability and the final quote for this trip?\n\n'+summary+'\n\nThank you.');
   return <div className="planner-shell">
     <ol className="stepper" aria-label="Trip planning progress">
-      {['Journey','Vehicle','Contact','Review'].map((label,i)=><li key={label} className={step===i?'current':step>i?'done':''} aria-current={step===i?'step':undefined}><span>{step>i?'✓':i+1}</span><b>{label}</b></li>)}
+      {['Trip','Vehicle','Contact','Review'].map((label,i)=><li key={label} className={step===i?'current':step>i?'done':''} aria-current={step===i?'step':undefined}><span>{step>i?'✓':i+1}</span><b>{label}</b></li>)}
     </ol>
     <div className="planner-card beam-card">
       <div className="planner-intro">
         <p className="eyebrow">Step {step+1} of 4</p>
-        <h2 id="plannerHeading" tabIndex={-1}>{['Tell us about your journey','Choose your vehicle','How can dispatch reach you?','Review your trip request'][step]}</h2>
+        <h2 id="plannerHeading" tabIndex={-1}>{['Tell us about your trip','Choose your vehicle','How can dispatch reach you?','Review your trip request'][step]}</h2>
         <p>{['Select your travel details. All pickup times use New York local time.','See published capacity and rates. Actual availability will be confirmed separately.','Your details stay within this form until you explicitly choose to open an email draft.','Review the trip before opening a draft, or continue to the existing online booking flow.'][step]}</p>
       </div>
       {step<3?<form onSubmit={advance} noValidate>
@@ -197,7 +197,7 @@ export default function TripPlanner(){
       </form>:<div className="planner-review">
         <div className="review-grid">
           <div>
-            <h3>Journey details</h3>
+            <h3>Trip details</h3>
             <dl>
               <div><dt>Ride type</dt><dd>{typeName}</dd></div>
               <div><dt>Pickup</dt><dd>{d.pickup}</dd></div>

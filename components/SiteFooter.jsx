@@ -7,7 +7,7 @@ export default function SiteFooter(){
         <section className="footer-hero">
           <div className="footer-hero-copy">
             <p className="eyebrow">All Comfort Limousine · Floral Park, NY</p>
-            <h2>Make the journey<br/>part of the <em>occasion</em>.</h2>
+            <h2>Ready when<br/>your plane <em>lands</em>.</h2>
             <p>Private chauffeured travel across New York City, Long Island, private aviation FBOs and select partner cities.</p>
             <div className="footer-cta-row">
               <a className="button primary" href={bookingURL}>Book a ride</a>
