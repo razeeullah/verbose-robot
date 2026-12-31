@@ -2427,7 +2427,7 @@ body:has(.acl-home) {
     height: auto;
     min-height: 0;
     max-height: none;
-    padding: 16px var(--pad) 24px;
+    padding: calc(var(--header-h) + 12px) var(--pad) 24px;
     background: var(--obs-950);
   }
 
@@ -2450,7 +2450,7 @@ body:has(.acl-home) {
 
   .acl-home .hero-tag {
     position: absolute;
-    top: 16px;
+    top: calc(var(--header-h) + 12px);
     right: var(--pad);
     order: 1;
   }
@@ -2537,7 +2537,13 @@ body:has(.acl-home) {
   .acl-home .hero-bottom .hero-actions {
     width: 100%;
     justify-content: flex-start;
+    flex-wrap: wrap;
     gap: 8px;
+  }
+
+  .acl-home .motion-hero .vehicle-slide-title {
+    font-size: clamp(24px, 6.4vw, 34px);
+    line-height: 1.08;
   }
 
   .acl-home .hero-bottom .button {
@@ -3545,7 +3551,7 @@ body:not(.past-hero) .holiday-launcher {
 
   .holiday-launcher {
     left: 14px;
-    bottom: 14px;
+    bottom: 84px;
     padding: 10px 14px;
     font-size: 10px;
   }
