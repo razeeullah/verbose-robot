@@ -18,7 +18,7 @@ const routeConfig={
     faqs:[
       ['What details should I share for a private jet pickup?','Provide the airport, FBO name, tail number or flight number, passenger count, luggage details and estimated arrival time so dispatch can coordinate the handoff.'],
       ['Which vehicles are best for private aviation transfers?','The Rolls-Royce Ghost Series II, Mercedes-Benz S-Class, Cadillac Escalade SUV and Mercedes Sprinter van with washroom are popular options. Confirm availability directly with dispatch.'],
-      ['Is 24/7 dispatch available for schedule changes?','Yes. All Comfort advertises 24/7 live dispatch at (646) 839-9790 to accommodate early arrivals or flight delays.']
+      ['Is 24/7 dispatch available for schedule changes?','Yes. Our live dispatch team is available 24/7 at (646) 839-9790 to accommodate early arrivals or flight delays.']
     ]
   },
   'teterboro-airport-car-service':{

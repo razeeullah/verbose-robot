@@ -434,7 +434,7 @@ html.motion-ready [data-reveal-delay='4'] { transition-delay: 0.24s; }
 .site-header.unified-header .nav-shell {
   pointer-events: auto;
   position: relative;
-  width: min(640px, calc(100vw - 24px));
+  width: min(740px, calc(100vw - 24px));
   border-radius: 32px;
   background: rgba(8, 21, 17, 0.88);
   border: 1px solid rgba(255, 255, 255, 0.1);
@@ -484,8 +484,23 @@ html.motion-ready [data-reveal-delay='4'] { transition-delay: 0.24s; }
 .site-header.unified-header .nav-bar-right {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
   flex-shrink: 0;
+}
+
+.site-header.unified-header .nav-phone {
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: rgba(250, 249, 245, 0.88);
+  white-space: nowrap;
+  padding: 0 6px;
+  transition: color 0.2s ease;
+}
+
+.site-header.unified-header .nav-phone:hover {
+  color: var(--gold-bright);
 }
 
 .site-header.unified-header .nav-book {
@@ -1792,6 +1807,9 @@ body:not(.past-hero) .floating-call {
   }
   .site-header.unified-header .brand-logo {
     height: 21px;
+  }
+  .site-header.unified-header .nav-phone {
+    display: none;
   }
   .site-header.unified-header .nav-book {
     min-height: 36px;

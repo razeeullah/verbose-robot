@@ -8,7 +8,7 @@ export default function SiteFooter(){
           <div className="footer-hero-copy" data-reveal="">
             <p className="eyebrow">All Comfort Limousine · Floral Park, NY</p>
             <h2>Make the journey<br/>part of the <em>occasion</em>.</h2>
-            <p>Private chauffeured travel across New York City, Long Island, private aviation FBOs and advertised markets beyond.</p>
+            <p>Private chauffeured travel across New York City, Long Island, private aviation FBOs and select partner cities.</p>
             <div className="footer-cta-row">
               <a className="button primary" href={bookingURL}>Reserve your ride <span className="btn-arrow" aria-hidden="true">→</span></a>
               <a className="button glass" href="tel:+16468399790">(646) 839-9790</a>
@@ -68,7 +68,7 @@ export default function SiteFooter(){
         </div>
 
         <div className="footer-base">
-          <span>All Comfort Limousine · Private Chauffeur Service</span>
+          <span>© 2027 All Comfort Limousine · Floral Park, NY</span>
           <span>Vehicle availability and final rates confirmed by dispatch.</span>
         </div>
       </footer>

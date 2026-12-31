@@ -63,11 +63,11 @@ export default function HomeMarkup(){
 
           <div className="hero-bottom">
             <div className="slide-details" aria-live="polite">
-              <p className="eyebrow" id="slideType">THE CEREMONIAL FLAGSHIP</p>
-              <h1 className="sr-only">Luxury limousine, Rolls-Royce, Mercedes-Benz and private chauffeur service in New York City and Long Island</h1>
-              <h2 id="slideTitle" className="vehicle-slide-title">Rolls-Royce Ghost.</h2>
-              <p id="slideSub">Chauffeur included · 4-hour minimum · inquiry</p>
-              <div className="hero-rate" id="slideRate">From $450 <span>/ hour</span></div>
+              <p className="eyebrow" id="slideType">NYC &amp; LONG ISLAND · FROM $80/HR</p>
+              <h1 className="sr-only">All Comfort Limousine — Luxury limousine, Rolls-Royce, Mercedes-Benz and private chauffeur service in New York City and Long Island</h1>
+              <h2 id="slideTitle" className="vehicle-slide-title">Private chauffeur service across NYC &amp; Long Island.</h2>
+              <p id="slideSub">Family-run since 2013 · JFK, LGA, EWR &amp; private FBO pickups · 24/7 live dispatch</p>
+              <div className="hero-rate" id="slideRate">Rolls-Royce Ghost from $450 <span>/ hour</span></div>
               <p className="hero-trust">
                 <span className="hero-trust-stars" role="img" aria-label="5 out of 5 stars">
                   <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5z"/></svg>
@@ -418,7 +418,7 @@ export default function HomeMarkup(){
                   <span>6 passengers</span>
                   <span>Executive SUV</span>
                 </div>
-                <strong>$95 <small>/ hour</small></strong>
+                <strong>$105 <small>/ hour</small></strong>
                 <a className="featured-view" href="/cars/gmc-denali/">View vehicle</a>
               </div>
             </article>

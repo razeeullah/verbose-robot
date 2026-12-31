@@ -9,6 +9,7 @@ const navLinks=[
   ['Private Aviation','/pickup-from-private-jets/'],
   ['Corporate','/corporate-travel/'],
   ['Plan a Ride','/trip-planner/'],
+  ['FAQ','/faq/'],
   ['Contact','/contact-us/']
 ];
 
@@ -48,6 +49,7 @@ export default function SiteHeader({variant='default'}){
             />
           </a>
           <div className="nav-bar-right">
+            <a className="nav-phone" href="tel:+16468399790">(646) 839-9790</a>
             <a className="nav-book" href={bookingURL}>Book a ride</a>
             <button
               type="button"
