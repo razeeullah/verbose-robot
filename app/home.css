@@ -395,6 +395,7 @@ body:has(.acl-home) {
     opacity: 0;
     transform: translate3d(0, 22px, 0);
   }
+
   to {
     opacity: 1;
     transform: translate3d(0, 0, 0);
@@ -406,6 +407,7 @@ body:has(.acl-home) {
     opacity: 0;
     transform: translate3d(-50%, 26px, 0);
   }
+
   to {
     opacity: 0.96;
     transform: translate3d(-50%, 0, 0);
@@ -417,6 +419,7 @@ body:has(.acl-home) {
     opacity: 0;
     transform: translateY(10px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -539,6 +542,7 @@ body:has(.acl-home) {
   .acl-home .hero-bottom.hero-northlane-bar {
     grid-template-columns: 1fr auto;
   }
+
   .acl-home .hero-center-cta {
     justify-content: flex-start;
   }
@@ -679,110 +683,115 @@ body:has(.acl-home) {
 
 @media (max-width: 760px) {
   .acl-home .flight-marquee:hover .flight-marquee-track {
-  animation-play-state: paused;
-}
+    animation-play-state: paused;
+  }
 
-.acl-home .airport-code-grid {
-  display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 12px;
-  margin: 0 0 22px;
-}
-
-.acl-home .airport-code-card {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  padding: 22px 18px;
-  border-radius: 16px;
-  background: var(--white);
-  border: 1px solid var(--line-light);
-  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease, box-shadow 0.32s ease;
-}
-
-.acl-home .airport-code-card:hover {
-  transform: translateY(-4px);
-  border-color: rgba(17, 19, 21, 0.48);
-  box-shadow: 0 18px 36px rgba(13, 29, 23, 0.08);
-}
-
-.acl-home .airport-code-card strong {
-  font-family: var(--font-display);
-  font-size: 36px;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-  line-height: 1;
-  color: var(--obs-900);
-}
-
-.acl-home .airport-code-card span {
-  font-size: 13px;
-  line-height: 1.35;
-  color: var(--ink-muted);
-}
-
-@media (max-width: 1024px) {
   .acl-home .airport-code-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 12px;
+    margin: 0 0 22px;
   }
-}
 
-@media (max-width: 560px) {
-  .acl-home .airport-code-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-.acl-home .hero-bottom.hero-northlane-bar {
-  display: grid;
-  grid-template-columns: 1.25fr auto 1fr;
-  gap: 24px;
-  align-items: end;
-}
-
-.acl-home .hero-center-cta {
-  display: flex;
-  justify-content: center;
-  margin-bottom: 4px;
-}
-
-.acl-home .hero-bottom.hero-northlane-bar .vehicle-slide-title {
-  font-size: clamp(22px, 2.2vw, 34px);
-  line-height: 1.08;
-}
-
-@media (max-width: 1024px) {
-  .acl-home .hero-bottom.hero-northlane-bar {
-    grid-template-columns: 1fr auto;
-  }
-  .acl-home .hero-center-cta {
-    justify-content: flex-start;
-  }
-}
-
-@media (max-width: 860px) {
-  .acl-home .hero-bottom.hero-northlane-bar {
+  .acl-home .airport-code-card {
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
-    gap: 12px;
+    gap: 6px;
+    padding: 22px 18px;
+    border-radius: 16px;
+    background: var(--white);
+    border: 1px solid var(--line-light);
+    transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease, box-shadow 0.32s ease;
   }
-}
 
-.acl-home .hero-clean {
+  .acl-home .airport-code-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(17, 19, 21, 0.48);
+    box-shadow: 0 18px 36px rgba(13, 29, 23, 0.08);
+  }
+
+  .acl-home .airport-code-card strong {
+    font-family: var(--font-display);
+    font-size: 36px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    line-height: 1;
+    color: var(--obs-900);
+  }
+
+  .acl-home .airport-code-card span {
+    font-size: 13px;
+    line-height: 1.35;
+    color: var(--ink-muted);
+  }
+
+  @media (max-width: 1024px) {
+    .acl-home .airport-code-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 560px) {
+    .acl-home .airport-code-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  .acl-home .hero-bottom.hero-northlane-bar {
+    display: grid;
+    grid-template-columns: 1.25fr auto 1fr;
+    gap: 24px;
+    align-items: end;
+  }
+
+  .acl-home .hero-center-cta {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 4px;
+  }
+
+  .acl-home .hero-bottom.hero-northlane-bar .vehicle-slide-title {
+    font-size: clamp(22px, 2.2vw, 34px);
+    line-height: 1.08;
+  }
+
+  @media (max-width: 1024px) {
+    .acl-home .hero-bottom.hero-northlane-bar {
+      grid-template-columns: 1fr auto;
+    }
+
+    .acl-home .hero-center-cta {
+      justify-content: flex-start;
+    }
+  }
+
+  @media (max-width: 860px) {
+    .acl-home .hero-bottom.hero-northlane-bar {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+    }
+  }
+
+  .acl-home .hero-clean {
     min-height: 0;
     align-items: stretch;
   }
+
   .acl-home .hero-clean-inner {
     padding: 36px 20px 32px;
   }
+
   .acl-home .hero-clean-actions {
     flex-direction: column;
     align-items: stretch;
   }
+
   .acl-home .hero-clean-actions .button {
     width: 100%;
   }
+
   .acl-home .hero-clean-call {
     justify-content: center;
     border-bottom: 0;
@@ -811,8 +820,8 @@ body:has(.acl-home) {
   inset: 0;
   z-index: -2;
   background:
-    radial-gradient(ellipse 72% 48% at 50% 42%, rgba(255, 255, 255, 0.72) 0%, rgba(232, 230, 224, 0.25) 60%, transparent 100%),
-    linear-gradient(180deg, #f4f3ee 0%, #eae8e2 56%, #dedcd5 72%, #e6e5e0 100%);
+    radial-gradient(ellipse 74% 52% at 50% 44%, rgba(255, 255, 255, 0.58) 0%, rgba(235, 233, 227, 0.24) 58%, transparent 100%),
+    linear-gradient(180deg, #f3f2ed 0%, #eae8e1 52%, #dad7cf 74%, #e6e5e0 100%);
 }
 
 .acl-home .north-index {
@@ -836,7 +845,7 @@ body:has(.acl-home) {
   background: rgba(17, 19, 21, 0.18);
 }
 
-.acl-home .north-index .indicator > span {
+.acl-home .north-index .indicator>span {
   background: #111315;
 }
 
@@ -876,7 +885,7 @@ body:has(.acl-home) {
   color: #111315;
 }
 
-.acl-home .north-tag > span:last-child {
+.acl-home .north-tag>span:last-child {
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 0.2em;
@@ -885,33 +894,34 @@ body:has(.acl-home) {
 
 .acl-home .north-type {
   position: absolute;
-  top: 4.5%;
+  top: 7.5%;
   left: 50%;
-  width: 92%;
+  width: 94%;
   transform: translateX(-50%);
   text-align: center;
-  z-index: 3;
+  z-index: 1;
   pointer-events: none;
 }
 
 .acl-home .north-type span {
   display: block;
-  font-size: clamp(12px, 1.3vw, 17px);
+  font-size: clamp(14px, 1.8vw, 24px);
   font-weight: 600;
-  letter-spacing: 0.34em;
-  color: rgba(17, 19, 21, 0.56);
+  letter-spacing: 0.22em;
+  text-indent: 0.22em;
+  color: rgba(17, 19, 21, 0.44);
   margin-bottom: 4px;
   text-shadow: none;
 }
 
 .acl-home .north-type strong {
   display: block;
-  font-size: clamp(42px, 6.8vw, 96px);
+  font-size: clamp(62px, 11.2vw, 156px);
   font-weight: 800;
-  line-height: 0.92;
-  letter-spacing: -0.03em;
+  line-height: 0.88;
+  letter-spacing: -0.025em;
   text-transform: uppercase;
-  color: rgba(17, 19, 21, 0.88);
+  color: rgba(92, 89, 80, 0.44);
   text-shadow: none;
 }
 
@@ -935,14 +945,13 @@ body:has(.acl-home) {
   right: auto;
   bottom: auto;
   transform: translate(-50%, -50%);
-  width: min(80vw, 900px);
+  width: min(86vw, 1080px);
   height: auto;
-  aspect-ratio: 16 / 9;
-  max-height: 52%;
-  object-fit: cover;
-  object-position: center 56%;
-  border-radius: 22px;
-  box-shadow: 0 28px 64px rgba(17, 19, 21, 0.16);
+  max-height: 56%;
+  object-fit: contain;
+  object-position: center bottom;
+  border-radius: 0;
+  box-shadow: none;
   mix-blend-mode: normal;
   filter: none;
   opacity: 0;
@@ -1006,7 +1015,7 @@ body:has(.acl-home) {
   margin-bottom: 6px;
 }
 
-.acl-home .north-price-meta > div {
+.acl-home .north-price-meta>div {
   display: flex;
   flex-direction: column;
   gap: 2px;
@@ -1117,6 +1126,7 @@ body:has(.acl-home) {
     max-height: none;
     padding: 20px 18px 28px;
   }
+
   .acl-home .north-index,
   .acl-home .north-tag {
     position: relative;
@@ -1124,11 +1134,13 @@ body:has(.acl-home) {
     left: auto;
     right: auto;
   }
+
   .acl-home .north-tag {
     align-items: flex-start;
     text-align: left;
     margin-top: 12px;
   }
+
   .acl-home .north-type {
     position: relative;
     top: auto;
@@ -1136,15 +1148,19 @@ body:has(.acl-home) {
     transform: none;
     margin: 18px 0 6px;
   }
+
   .acl-home .north-type strong {
     font-size: clamp(44px, 14vw, 72px);
   }
+
   .acl-home .north-car-deck {
     position: relative;
     inset: auto;
-    aspect-ratio: 16 / 9;
-    margin: 4px 0 12px;
+    aspect-ratio: 16 / 7;
+    margin: -18px 0 12px;
+    z-index: 2;
   }
+
   .acl-home .north-car-deck .hero-car {
     position: absolute;
     inset: 0;
@@ -1154,7 +1170,10 @@ body:has(.acl-home) {
     width: 100%;
     height: 100%;
     max-height: none;
+    object-fit: contain;
+    object-position: center center;
   }
+
   .acl-home .north-slide-nav {
     position: relative;
     top: auto;
@@ -1165,10 +1184,12 @@ body:has(.acl-home) {
     gap: 8px;
     margin-bottom: 14px;
   }
+
   .acl-home .north-bottom {
     grid-template-columns: 1fr;
     gap: 14px;
   }
+
   .acl-home .north-center-cta,
   .acl-home .north-right-cta {
     justify-content: flex-start;
@@ -3557,22 +3578,22 @@ body:has(.acl-home) {
   }
 
   .acl-home .hero-index .motion-toggle {
-  display: inline-flex;
-  margin-top: 12px;
-  padding: 5px 11px;
-  font-size: 9.5px;
-  letter-spacing: 0.14em;
-}
+    display: inline-flex;
+    margin-top: 12px;
+    padding: 5px 11px;
+    font-size: 9.5px;
+    letter-spacing: 0.14em;
+  }
 
-.acl-home .flight-marquee-track svg {
-  display: inline-block;
-  vertical-align: -2px;
-  margin: 0 7px;
-  color: var(--gold);
-  opacity: 0.9;
-}
+  .acl-home .flight-marquee-track svg {
+    display: inline-block;
+    vertical-align: -2px;
+    margin: 0 7px;
+    color: var(--gold);
+    opacity: 0.9;
+  }
 
-.acl-home .bento-bars>div {
+  .acl-home .bento-bars>div {
     grid-template-columns: 110px 1fr 42px;
   }
 }
@@ -4249,6 +4270,7 @@ body:not(.past-hero) .holiday-launcher {
 }
 
 @media (max-width: 520px) {
+
   .acl-home .featured-grid,
   .acl-home .fields {
     grid-template-columns: 1fr;
