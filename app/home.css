@@ -819,9 +819,26 @@ body:has(.acl-home) {
   position: absolute;
   inset: 0;
   z-index: -2;
-  background:
-    radial-gradient(ellipse 74% 52% at 50% 44%, rgba(255, 255, 255, 0.58) 0%, rgba(235, 233, 227, 0.24) 58%, transparent 100%),
-    linear-gradient(180deg, #f3f2ed 0%, #eae8e1 52%, #dad7cf 74%, #e6e5e0 100%);
+  background-color: #ebe9e3;
+  overflow: hidden;
+}
+
+.acl-home .north-hero-bg::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url('/images/hero-cutouts/nyc-horizon-bg.webp') center 52% / cover no-repeat;
+  transform: scale(1.42) translateY(2%);
+  transform-origin: center 54%;
+  pointer-events: none;
+}
+
+.acl-home .north-hero-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(244, 243, 238, 0.34) 0%, rgba(244, 243, 238, 0.06) 38%, rgba(235, 233, 227, 0.06) 76%, rgba(226, 224, 217, 0.34) 100%);
+  pointer-events: none;
 }
 
 .acl-home .north-index {
@@ -941,11 +958,11 @@ body:has(.acl-home) {
 .acl-home .north-car-deck .hero-car {
   position: absolute;
   left: 50%;
-  top: 58%;
+  top: 60%;
   right: auto;
   bottom: auto;
   transform: translate(-50%, -50%);
-  width: min(86vw, 1080px);
+  width: min(84vw, 1040px);
   height: auto;
   max-height: 56%;
   object-fit: contain;
