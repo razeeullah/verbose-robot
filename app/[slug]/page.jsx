@@ -9,10 +9,10 @@ import {notFound} from 'next/navigation';
 export const dynamicParams=false;
 export function generateStaticParams(){return [...serviceSlugs,...coreSlugs].map(slug=>({slug}));}
 const coreMeta={
- 'who-we-are':['About All Comfort Limousine','Family-run luxury chauffeur service based in Floral Park, New York, in business since 2013.'],
+ 'who-we-are':['About Us','Family-run luxury chauffeur service based in Floral Park, New York, in business since 2013.'],
  'cars':['Luxury Limousine Fleet & Hourly Rates','Compare the twelve published All Comfort vehicles, capacity and hourly rates.'],
- 'gallery':['All Comfort Limousine Fleet Gallery','Explore official fleet photos and the signature starlight Escalade experience.'],
- 'contact-us':['Contact All Comfort Limousine','Reach the All Comfort dispatch team for rides, vehicle requests and quotes.'],
+ 'gallery':['Fleet Gallery','Explore fleet photos and the signature starlight Escalade cabin.'],
+ 'contact-us':['Contact Dispatch','Reach the All Comfort dispatch team 24/7 for rides, vehicle requests and quotes.'],
  'cities-we-serve':['Chauffeur Service Destinations','Explore the twelve advertised All Comfort service markets and request a confirmed quote.']
 };
 export async function generateMetadata({params}){const {slug}=await params,s=services.find(x=>slugOf(x.url)===slug);const c=coreMeta[slug];return s?pageMetadata(s.name,s.description,'/'+slug+'/'):c?pageMetadata(c[0],c[1],'/'+slug+'/'):{}}
