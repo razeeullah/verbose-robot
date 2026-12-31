@@ -119,8 +119,8 @@ export default function PrivateAviationPage({service}){
         <svg className="aviation-arc-svg" viewBox="0 0 360 56" fill="none">
           <path id="aviArc1" className="aviation-arc-base" d="M 10 46 Q 180 -18 350 46"/>
           <path className="aviation-arc-pulse" d="M 10 46 Q 180 -18 350 46"/>
-          <circle cx="10" cy="46" r="3.5" fill="#c9a96e"/>
-          <circle cx="350" cy="46" r="3.5" fill="#e4cb9a"/>
+          <circle cx="10" cy="46" r="3.5" fill="#ffffff"/>
+          <circle cx="350" cy="46" r="3.5" fill="#e5e7eb"/>
           <g className="aviation-jet-dot">
             <path d="M-7 0 L2 0 L6 -5 L8 -5 L5 0 L10 0 L12 -2.5 L13.5 -2.5 L12 0 L13.5 2.5 L12 2.5 L10 0 L5 0 L8 5 L6 5 L2 0 Z" fill="#fcfaf6"/>
             <animateMotion dur="4.2s" repeatCount="indefinite" rotate="auto">
@@ -132,10 +132,10 @@ export default function PrivateAviationPage({service}){
         <svg className="aviation-arc-svg" viewBox="0 0 360 56" fill="none">
           <path id="aviArc2" className="aviation-arc-base" d="M 10 46 Q 180 -18 350 46"/>
           <path className="aviation-arc-pulse aviation-arc-pulse--delay" d="M 10 46 Q 180 -18 350 46"/>
-          <circle cx="10" cy="46" r="3.5" fill="#c9a96e"/>
-          <circle cx="350" cy="46" r="3.5" fill="#e4cb9a"/>
+          <circle cx="10" cy="46" r="3.5" fill="#ffffff"/>
+          <circle cx="350" cy="46" r="3.5" fill="#e5e7eb"/>
           <g className="aviation-jet-dot">
-            <path d="M-7 0 L2 0 L6 -5 L8 -5 L5 0 L10 0 L12 -2.5 L13.5 -2.5 L12 0 L13.5 2.5 L12 2.5 L10 0 L5 0 L8 5 L6 5 L2 0 Z" fill="#e4cb9a"/>
+            <path d="M-7 0 L2 0 L6 -5 L8 -5 L5 0 L10 0 L12 -2.5 L13.5 -2.5 L12 0 L13.5 2.5 L12 2.5 L10 0 L5 0 L8 5 L6 5 L2 0 Z" fill="#e5e7eb"/>
             <animateMotion dur="4.2s" begin="2.1s" repeatCount="indefinite" rotate="auto">
               <mpath href="#aviArc2"/>
             </animateMotion>

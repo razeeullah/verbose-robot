@@ -150,15 +150,15 @@ export default function HomeMarkup(){
             <svg className="flight-arc-svg" viewBox="0 0 360 56" fill="none">
               <path className="arc-base" d="M 10 46 Q 180 -18 350 46"/>
               <path className="arc-pulse" d="M 10 46 Q 180 -18 350 46"/>
-              <circle cx="10" cy="46" r="4" fill="#c9a96e"/>
-              <circle cx="350" cy="46" r="4" fill="#e4cb9a"/>
+              <circle cx="10" cy="46" r="4" fill="#ffffff"/>
+              <circle cx="350" cy="46" r="4" fill="#e5e7eb"/>
             </svg>
             <div className="arc-stop arc-stop--center"><b>JFK · LGA · EWR</b><span>Direct Terminal Meet</span></div>
             <svg className="flight-arc-svg" viewBox="0 0 360 56" fill="none">
               <path className="arc-base" d="M 10 46 Q 180 -18 350 46"/>
               <path className="arc-pulse arc-pulse--delay" d="M 10 46 Q 180 -18 350 46"/>
-              <circle cx="10" cy="46" r="4" fill="#c9a96e"/>
-              <circle cx="350" cy="46" r="4" fill="#e4cb9a"/>
+              <circle cx="10" cy="46" r="4" fill="#ffffff"/>
+              <circle cx="350" cy="46" r="4" fill="#e5e7eb"/>
             </svg>
             <div className="arc-stop arc-stop--right"><b>NYC · LI</b><span>Private Arrival</span></div>
           </div>

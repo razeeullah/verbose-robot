@@ -3,10 +3,10 @@ import {vehicles,vehicleURL,readFavorites,writeFavorites} from '../../lib/vehicl
 export function mountMotion(){
   const $=s=>document.querySelector(s);
   const slides=[
-    {idx:6,maker:'ROLLS-ROYCE',model:'GHOST',title:'Rolls-Royce Ghost.',tag:'First Class',type:'THE CEREMONIAL FLAGSHIP',sub:'Chauffeur included · 4-hour minimum · inquiry',rate:450,accent:'#e4cb9a'},
-    {idx:7,maker:'MERCEDES-BENZ',model:'S-CLASS',title:'Mercedes-Benz S-Class.',tag:'Executive Sedan',type:'QUIET FIRST-CLASS CABIN',sub:'Chauffeur included · up to 3 passengers',rate:160,accent:'#c9a96e'},
-    {idx:0,maker:'CADILLAC',model:'ESCALADE',title:'Cadillac Escalade.',tag:'Executive SUV',type:'THE SIGNATURE SUV',sub:'Chauffeur included · up to 6 passengers',rate:135,accent:'#c9a96e'},
-    {idx:3,maker:'ALL COMFORT',model:'STRETCH LIMO',title:'Black stretch limousine.',tag:'Special occasions',type:'MAKE AN ENTRANCE',sub:'Chauffeur included · 8–9 passengers',rate:250,accent:'#cbb793'},
+    {idx:6,maker:'ROLLS-ROYCE',model:'GHOST',title:'Rolls-Royce Ghost.',tag:'First Class',type:'THE CEREMONIAL FLAGSHIP',sub:'Chauffeur included · 4-hour minimum · inquiry',rate:450,accent:'#e5e7eb'},
+    {idx:7,maker:'MERCEDES-BENZ',model:'S-CLASS',title:'Mercedes-Benz S-Class.',tag:'Executive Sedan',type:'QUIET FIRST-CLASS CABIN',sub:'Chauffeur included · up to 3 passengers',rate:160,accent:'#ffffff'},
+    {idx:0,maker:'CADILLAC',model:'ESCALADE',title:'Cadillac Escalade.',tag:'Executive SUV',type:'THE SIGNATURE SUV',sub:'Chauffeur included · up to 6 passengers',rate:135,accent:'#ffffff'},
+    {idx:3,maker:'ALL COMFORT',model:'STRETCH LIMO',title:'Black stretch limousine.',tag:'Special occasions',type:'MAKE AN ENTRANCE',sub:'Chauffeur included · 8–9 passengers',rate:250,accent:'#d1d5db'},
     {idx:8,maker:'MERCEDES-BENZ',model:'SPRINTER',title:'Mercedes Sprinter van.',tag:'Private Aviation',type:'TARMAC TO DESTINATION',sub:'Chauffeur included · up to 12 passengers',rate:250,accent:'#b9c0ba'}
   ];
 
