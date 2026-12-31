@@ -24,8 +24,8 @@
   --color-destructive: #DC2626;
   --color-on-destructive: #FFFFFF;
   --color-ring: #1C1917;
-  --font-heading: 'Cormorant Garamond', Georgia, serif;
-  --font-body: Montserrat, Helvetica, sans-serif;
+  --font-heading: Montserrat, 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-body: Montserrat, 'Helvetica Neue', Helvetica, Arial, sans-serif;
   --space-xs: 4px;
   --space-sm: 8px;
   --space-md: 24px;

@@ -43,14 +43,14 @@ Token files are master-level only; `--page` overrides do not emit tokens.
 
 ### Typography
 
-- **Heading Font:** Cormorant
+- **Heading Font:** Montserrat
 - **Body Font:** Montserrat
 - **Mood:** luxury, high-end, fashion, elegant, refined, premium
-- **Google Fonts:** [Cormorant + Montserrat](https://fonts.googleapis.com/css2?family=Cormorant:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap)
+- **Google Fonts:** [Montserrat](https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap)
 
 **CSS Import:**
 ```css
-@import url('https://fonts.googleapis.com/css2?family=Cormorant:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
 ```
 
 ### Spacing Variables
