@@ -24,7 +24,7 @@ npm run verify
 npm run preview
 ```
 
-The included `out/` directory is already built. To preview it without installing dependencies, run `npm run preview` (requires Python 3) in the same folder. Open http://localhost:3000. The `out/` directory is a static export. The preview defaults to **noindex, nofollow** and robots disallows crawling, to prevent a prototype from competing with the existing business website.
+Run `npm run build` first to create the `out/` static export, then `npm run preview` (requires Python 3). Open http://localhost:3000. The preview defaults to **noindex, nofollow** and robots disallows crawling, to prevent a prototype from competing with the existing business website.
 
 ## What is included
 - Five real fleet-photo slides with individual car and headline transitions, keyboard/swipe controls and motion pause.
@@ -67,3 +67,21 @@ The included `out/` directory is already built. To preview it without installing
 - `public/images/`: optimized local imagery
 - `app/sitemap.js`, `app/robots.js`, `lib/seo.js`: SEO and indexing
 - `scripts/verify-export.mjs`: offline verification of generated main routes
+
+
+## Premium system (locked)
+
+- One token set in `app/system.css`: obsidian, ivory, stone, deep green and muted champagne gold (`#c9a45c`). Do not add new colours section by section.
+- Fonts load through `next/font` in `app/layout.jsx`: Cormorant Garamond for display headings, Montserrat for body and controls. No external Google Fonts stylesheet.
+- Motion stays in every section (reveals, parallax, card tilt, marquee) with reduced-motion support. No preloader and no custom cursor: premium means fast first paint and calm interaction.
+- Analytics is prepared but off. Set `NEXT_PUBLIC_GA_ID` only when the owner supplies a GA4 measurement ID.
+
+## Owner inputs still required before launch
+
+- Real fleet and chauffeur photos, plus interior photos per vehicle, with usage rights confirmed.
+- Google Business Profile link, numeric rating and named reviews before any review count is shown again.
+- Licence and insurance detail for the trust section and schema.
+- Passenger capacity for white stretch limousine, Rolls-Royce Ghost and wedding cars.
+- Minimum hours for the nine vehicles that do not list one, plus taxes, tolls, gratuity and cancellation terms in final wording.
+- Confirmation for Miami, Chicago and other listed cities, or removal of those markets.
+- Production hostname approval, blog URL migration or routing, and the indexable build flag only after those checks.

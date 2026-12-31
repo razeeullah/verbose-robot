@@ -8,13 +8,13 @@
 
 /* === SEMANTIC === */
 :root {
-  --color-primary: #1C1917;
+  --color-primary: #111315;
   --color-on-primary: #FFFFFF;
   --color-secondary: #44403C;
   --color-on-secondary: #FFFFFF;
-  --color-accent: #A16207;
+  --color-accent: #C9A45C;
   --color-on-accent: #FFFFFF;
-  --color-background: #FAFAF9;
+  --color-background: #FAF9F6;
   --color-foreground: #0C0A09;
   --color-card: #FFFFFF;
   --color-card-foreground: #0C0A09;
@@ -24,8 +24,8 @@
   --color-destructive: #DC2626;
   --color-on-destructive: #FFFFFF;
   --color-ring: #1C1917;
-  --font-heading: Cormorant, serif;
-  --font-body: Montserrat, sans-serif;
+  --font-heading: 'Cormorant Garamond', Georgia, serif;
+  --font-body: Montserrat, Helvetica, sans-serif;
   --space-xs: 4px;
   --space-sm: 8px;
   --space-md: 24px;

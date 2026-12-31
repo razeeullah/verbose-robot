@@ -456,8 +456,8 @@ export default function HomeMarkup(){
 
           <div className="reviews-grid">
             <article className="review-card beam-card" data-reveal="">
-              <h3>279 Google reviews</h3>
-              <p>Family-run private chauffeur service operating in New York since 2013. Ask dispatch directly for references or recent feedback on your trip type.</p>
+              <h3>Family-run since 2013</h3>
+              <p>Private chauffeur service based in Floral Park, New York. Ask dispatch directly for references or recent feedback on your trip type.</p>
             </article>
 
             <article className="review-card beam-card" data-reveal="" data-reveal-delay="1">

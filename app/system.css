@@ -31,12 +31,12 @@
   --pedestal-b: #dad7cf;
   --ivory: #faf9f6;
   --white: #ffffff;
-  --gold: #ffffff;
-  --gold-bright: #e5e7eb;
-  --gold-soft: rgba(255, 255, 255, 0.14);
-  --gold-line: rgba(255, 255, 255, 0.36);
-  --bronze: #111315;
-  --bronze-hover: #2c3036;
+  --gold: #c9a45c;
+  --gold-bright: #e6cf9a;
+  --gold-soft: rgba(201, 164, 92, 0.14);
+  --gold-line: rgba(201, 164, 92, 0.4);
+  --bronze: #8c6f35;
+  --bronze-hover: #755c2a;
   --destructive: #c82e2e;
   --ink: #111315;
   --ink-muted: #4b504f;
@@ -46,8 +46,7 @@
   --line-light: rgba(17, 19, 21, 0.1);
   --pad: max(4.8vw, 22px);
   --header-h: 76px;
-  --font-display: Helvetica, 'Helvetica Neue', 'Arimo', Arial, sans-serif;
-  --font-sans: Helvetica, 'Helvetica Neue', 'Arimo', Arial, sans-serif;
+  /* Font variables come from next/font in app/layout.jsx: Cormorant Garamond display, Montserrat body. */
   --ease-luxe: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-in: cubic-bezier(0.4, 0, 1, 1);
@@ -77,8 +76,8 @@ html {
   scroll-padding-top: calc(var(--header-h) + 24px);
   scroll-padding-bottom: 92px;
   background: var(--ivory);
-  --gold: #ffffff;
-  --green: #111315;
+  --gold: #c9a45c;
+  --green: #164c3e;
   --accent: #111315;
   --surface: #f4f3ef;
   --card: #ffffff;
@@ -96,15 +95,15 @@ body {
 }
 
 :is(h1, h2, h3, h4) {
-  font-family: var(--font-display);
-  font-weight: 700;
-  letter-spacing: -0.03em;
-  line-height: 1.03;
+  font-family: var(--font-display), Georgia, serif;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.05;
 }
 
 h1 em, h2 em, h3 em {
-  font-style: normal;
-  font-weight: 700;
+  font-style: italic;
+  font-weight: 600;
   color: var(--bronze);
 }
 
@@ -300,7 +299,7 @@ html.motion-ready [data-reveal-delay='4'] { transition-delay: 0.24s; }
   background: var(--gold);
   color: #110f0b;
   border-color: var(--gold);
-  box-shadow: 0 10px 26px rgba(255, 255, 255, 0.22);
+  box-shadow: 0 10px 26px rgba(201, 164, 92, 0.28);
 }
 
 .button.primary::after {
@@ -321,7 +320,7 @@ html.motion-ready [data-reveal-delay='4'] { transition-delay: 0.24s; }
 .fields .primary:hover {
   background: var(--gold-bright);
   border-color: var(--gold-bright);
-  box-shadow: 0 14px 32px rgba(255, 255, 255, 0.3);
+  box-shadow: 0 14px 32px rgba(201, 164, 92, 0.36);
 }
 
 .button.ink {
@@ -2463,82 +2462,6 @@ body:not(.past-hero) .floating-call {
   transform: translateY(-5px);
 }
 
-/* Quiet-luxury Preloader curtain reveal */
-.acl-preloader {
-  position: fixed;
-  inset: 0;
-  z-index: 9999;
-  background: var(--obs-950);
-  display: grid;
-  place-items: center;
-  transition: transform 0.56s cubic-bezier(0.76, 0, 0.24, 1), opacity 0.42s ease;
-}
-
-.acl-preloader.is-exiting {
-  transform: translateY(-100%);
-  pointer-events: none;
-}
-
-.acl-preloader-mark {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 14px;
-}
-
-.acl-preloader-monogram {
-  font-family: var(--font-display);
-  font-size: 64px;
-  font-weight: 500;
-  letter-spacing: 0.16em;
-  color: var(--gold-bright);
-  line-height: 1;
-}
-
-@keyframes rule-expand {
-  from { transform: scaleX(0); }
-  to { transform: scaleX(1); }
-}
-
-.acl-preloader-rule {
-  width: 92px;
-  height: 1px;
-  background: var(--gold);
-  transform-origin: center;
-  animation: rule-expand 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-}
-
-.acl-preloader-sub {
-  font-size: 11px;
-  letter-spacing: 0.28em;
-  text-transform: uppercase;
-  color: rgba(250, 249, 245, 0.72);
-}
-
-/* Desktop custom cursor ring (pointer: fine only) */
-.acl-cursor {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 28px;
-  height: 28px;
-  margin: -14px 0 0 -14px;
-  border-radius: 50%;
-  border: 1px solid rgba(255, 255, 255, 0.65);
-  pointer-events: none;
-  z-index: 950;
-  transition: width 0.24s ease, height 0.24s ease, margin 0.24s ease, background-color 0.24s ease, border-color 0.24s ease;
-  will-change: transform;
-}
-
-.acl-cursor.is-active {
-  width: 52px;
-  height: 52px;
-  margin: -26px 0 0 -26px;
-  background: rgba(255, 255, 255, 0.1);
-  border-color: var(--gold-bright);
-}
-
 /* Expanding gold eyebrow rule */
 .eyebrow::before {
   content: '';
@@ -2645,10 +2568,6 @@ html.motion-ready .eyebrow.is-visible::before {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .acl-preloader,
-  .acl-cursor {
-    display: none !important;
-  }
   .footer-wordmark,
   .flight-marquee-track {
     animation: none !important;

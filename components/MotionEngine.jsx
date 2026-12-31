@@ -106,11 +106,8 @@ export default function MotionEngine(){
       });
     }
 
-    // 3. Desktop pointer glow + subtle 3D tilt on fleet cards + custom cursor ring
-    let cursorEl=null,cx=0,cy=0,tx=0,ty=0,curRaf=0;
+    // 3. Desktop pointer glow + subtle 3D tilt on fleet cards
     const onMove=e=>{
-      tx=e.clientX;
-      ty=e.clientY;
       const card=e.target.closest?.('.beam-card, .featured-card, .pc-card, .airport-code-card');
       if(card){
         const r=card.getBoundingClientRect();
@@ -124,40 +121,24 @@ export default function MotionEngine(){
           card.style.transform=`perspective(900px) translateY(-5px) rotateX(${rx}deg) rotateY(${ry}deg)`;
         }
       }
-      if(cursorEl){
-        const interactive=!!e.target.closest?.('a, button, summary, input, select, .featured-card, .pc-card, .airport-code-card');
-        cursorEl.classList.toggle('is-active',interactive);
-      }
     };
     const onLeave=e=>{
       const card=e.target.closest?.('.featured-card, .pc-card');
       if(card)card.style.transform='';
     };
+
     if(!reduced&&canHover){
-      cursorEl=document.createElement('div');
-      cursorEl.className='acl-cursor';
-      cursorEl.setAttribute('aria-hidden','true');
-      document.body.appendChild(cursorEl);
-      const tick=()=>{
-        cx+=(tx-cx)*0.18;
-        cy+=(ty-cy)*0.18;
-        cursorEl.style.transform=`translate3d(${cx.toFixed(1)}px,${cy.toFixed(1)}px,0)`;
-        curRaf=window.requestAnimationFrame(tick);
-      };
-      curRaf=window.requestAnimationFrame(tick);
       document.addEventListener('pointermove',onMove,{passive:true});
       document.addEventListener('pointerout',onLeave,{passive:true});
     }
 
     return()=>{
       if(raf)window.cancelAnimationFrame(raf);
-      if(curRaf)window.cancelAnimationFrame(curRaf);
       window.removeEventListener('scroll',onScroll);
       window.removeEventListener('resize',onScroll);
       io?.disconnect();
       document.removeEventListener('pointermove',onMove);
       document.removeEventListener('pointerout',onLeave);
-      cursorEl?.remove();
     };
   },[]);
   return null;
