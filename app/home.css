@@ -459,6 +459,154 @@ body:has(.acl-home) {
   transform: translateX(5px);
 }
 
+/* ==========================================================================
+   CLEAN 5-SECOND HERO (Readable Deep Emerald Overlay + Above-the-Fold CTAs)
+   ========================================================================== */
+.acl-home .hero-clean {
+  position: relative;
+  min-height: clamp(540px, 78svh, 760px);
+  display: flex;
+  align-items: flex-end;
+  background: var(--obs-950);
+  color: var(--light-ink);
+  overflow: hidden;
+}
+
+.acl-home .hero-clean-media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.acl-home .hero-clean-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 54%;
+}
+
+.acl-home .hero-clean-media::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(8, 21, 17, 0.92) 0%, rgba(8, 21, 17, 0.74) 48%, rgba(8, 21, 17, 0.28) 100%),
+    linear-gradient(180deg, rgba(8, 21, 17, 0.42) 0%, rgba(8, 21, 17, 0.14) 45%, rgba(8, 21, 17, 0.9) 100%);
+}
+
+.acl-home .hero-clean-inner {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: clamp(44px, 6vw, 84px) var(--pad);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.acl-home .hero-clean-copy {
+  max-width: 720px;
+}
+
+.acl-home .hero-clean-copy .eyebrow {
+  color: var(--gold-bright);
+  margin-bottom: 14px;
+}
+
+.acl-home .hero-clean-copy h1 {
+  margin: 0 0 18px;
+  font-family: var(--font-display);
+  font-size: clamp(34px, 5vw, 68px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.03;
+  color: var(--light-ink);
+}
+
+.acl-home .hero-clean-sub {
+  margin: 0 0 28px;
+  font-size: clamp(16px, 1.5vw, 19px);
+  line-height: 1.6;
+  color: rgba(250, 249, 245, 0.88);
+  max-width: 600px;
+}
+
+.acl-home .hero-clean-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 16px;
+}
+
+.acl-home .hero-clean-actions .button {
+  min-height: 48px;
+}
+
+.acl-home .hero-clean-call {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 4px;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--gold-bright);
+  border-bottom: 1px solid rgba(227, 200, 139, 0.55);
+}
+
+.acl-home .hero-clean-call:hover {
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+.acl-home .hero-flagship-note {
+  margin: 0;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: rgba(250, 249, 245, 0.86);
+  background: rgba(8, 21, 17, 0.72);
+  border: 1px solid rgba(200, 164, 93, 0.35);
+}
+
+.acl-home .home-faq-wrap {
+  background: var(--ivory);
+  color: var(--ink);
+  padding: clamp(56px, 6vw, 88px) var(--pad);
+}
+
+.acl-home .home-faq-wrap .faq-section {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+@media (max-width: 760px) {
+  .acl-home .hero-clean {
+    min-height: 0;
+    align-items: stretch;
+  }
+  .acl-home .hero-clean-inner {
+    padding: 36px 20px 32px;
+  }
+  .acl-home .hero-clean-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .acl-home .hero-clean-actions .button {
+    width: 100%;
+  }
+  .acl-home .hero-clean-call {
+    justify-content: center;
+    border-bottom: 0;
+  }
+}
+
 /* Performance: defer rendering of off-screen home bands */
 .acl-home .reviews-section,
 .acl-home .services,

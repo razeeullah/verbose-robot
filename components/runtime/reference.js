@@ -166,26 +166,28 @@ export function mountMotion(){
     else{back.onload=run;back.onerror=()=>{busy=false;autoplay()}}
   }
 
-  $('#prevSlide').onclick=()=>show(current-1,-1);
-  $('#nextSlide').onclick=()=>show(current+1,1);
-  btns.forEach((b,i)=>b.onclick=()=>show(i,i>=current?1:-1));
-  const mt=$('#motionToggle');if(mt)mt.onclick=()=>setPause(!paused);
-  if(reduced.matches)setPause(true);
-  reduced.addEventListener?.('change',()=>{if(reduced.matches)setPause(true);else autoplay()});
-  document.addEventListener('visibilitychange',autoplay);
-  new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;autoplay()},{threshold:.25}).observe(hero);
+  if(hero&&$('#prevSlide')&&$('#nextSlide')){
+    $('#prevSlide').onclick=()=>show(current-1,-1);
+    $('#nextSlide').onclick=()=>show(current+1,1);
+    btns.forEach((b,i)=>b.onclick=()=>show(i,i>=current?1:-1));
+    const mt=$('#motionToggle');if(mt)mt.onclick=()=>setPause(!paused);
+    if(reduced.matches)setPause(true);
+    reduced.addEventListener?.('change',()=>{if(reduced.matches)setPause(true);else autoplay()});
+    document.addEventListener('visibilitychange',autoplay);
+    new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;autoplay()},{threshold:.25}).observe(hero);
 
-  hero.addEventListener('keydown',e=>{
-    if(e.key==='ArrowLeft'){e.preventDefault();show(current-1,-1)}
-    if(e.key==='ArrowRight'){e.preventDefault();show(current+1,1)}
-  });
-  let sx=null;
-  hero.addEventListener('touchstart',e=>sx=e.changedTouches[0].clientX,{passive:true});
-  hero.addEventListener('touchend',e=>{
-    if(sx===null)return;
-    const dx=e.changedTouches[0].clientX-sx;sx=null;
-    if(Math.abs(dx)>55)show(current+(dx<0?1:-1),dx<0?1:-1);
-  },{passive:true});
+    hero.addEventListener('keydown',e=>{
+      if(e.key==='ArrowLeft'){e.preventDefault();show(current-1,-1)}
+      if(e.key==='ArrowRight'){e.preventDefault();show(current+1,1)}
+    });
+    let sx=null;
+    hero.addEventListener('touchstart',e=>sx=e.changedTouches[0].clientX,{passive:true});
+    hero.addEventListener('touchend',e=>{
+      if(sx===null)return;
+      const dx=e.changedTouches[0].clientX-sx;sx=null;
+      if(Math.abs(dx)>55)show(current+(dx<0?1:-1),dx<0?1:-1);
+    },{passive:true});
+  }
 
   // Favorites wiring on hero + featured cards
   const toggleFavIdx=k=>{
@@ -201,8 +203,12 @@ export function mountMotion(){
 
   front.src=url(slides[0].idx);
   back.src=url(slides[1].idx);
-  textFor(0,false);
-  autoplay();
+  if(hero){
+    textFor(0,false);
+    autoplay();
+  }else{
+    syncFavUI();
+  }
 
   // Quick Finder synced segmented pills
   const segBtns=[...document.querySelectorAll('.finder-seg')];

@@ -1,5 +1,6 @@
 import SiteHeader from './SiteHeader.jsx';
 import SiteFooter from './SiteFooter.jsx';
+import FAQ from './FAQ.jsx';
 
 export default function HomeMarkup(){
   return (
@@ -10,85 +11,49 @@ export default function HomeMarkup(){
 
       <main id="main">
         {/* ============================================================
-            HERO — NORTHLANE 4-CORNER HUD SHOWROOM + ODOMETER + SCRAMBLE
+            HERO: 5-SECOND CLARITY (Deep Emerald Overlay + Clear CTAs)
            ============================================================ */}
         <section
-          className="hero north motion-hero grain-surface"
+          className="hero hero-clean"
           id="home"
           data-surface="dark"
-          role="region"
-          aria-roledescription="carousel"
-          aria-label="Featured chauffeur vehicles"
+          aria-label="All Comfort Limousine private chauffeur service"
         >
-          <div className="motion-scene" aria-hidden="true"/>
-          <div className="hero-floor" aria-hidden="true"/>
-
-          <div className="hero-index">
-            <div className="odometer-row">
-              <span className="odometer-window" aria-live="polite" aria-atomic="true">
-                <span id="slideNum">01</span>
-              </span>
-              <span className="faint"> / 05</span>
-            </div>
-            <div className="indicators" aria-label="Choose featured vehicle">
-              <button type="button" className="indicator active" data-slide="0" aria-label="Rolls-Royce Ghost"><span/></button>
-              <button type="button" className="indicator" data-slide="1" aria-label="Mercedes-Benz S-Class"><span/></button>
-              <button type="button" className="indicator" data-slide="2" aria-label="Cadillac Escalade"><span/></button>
-              <button type="button" className="indicator" data-slide="3" aria-label="Black stretch limousine"><span/></button>
-              <button type="button" className="indicator" data-slide="4" aria-label="Mercedes Sprinter"><span/></button>
-            </div>
+          <div className="hero-clean-media">
+            <img
+              src="/images/fleet-assets/photo-6.webp"
+              width="1344"
+              height="756"
+              alt="Rolls-Royce Ghost flagship sedan in New York"
+              decoding="async"
+              fetchPriority="high"
+            />
           </div>
 
-          <div className="hero-tag">
-            <span className="pill" id="slideTag">First Class</span>
-            <span id="slideKicker">PRIVATE AVIATION &amp; CHAUFFEUR · NYC</span>
-          </div>
-
-          <div className="runway-sweep" aria-hidden="true"/>
-
-          <div className="hero-type" aria-hidden="true">
-            <span id="heroMaker">ROLLS-ROYCE</span>
-            <strong id="heroModel">GHOST</strong>
-          </div>
-
-          <div className="car-deck" aria-hidden="true">
-            <img className="hero-car active" id="carA" src="/images/fleet-assets/photo-6.webp" width="1344" height="756" alt="" decoding="async" fetchPriority="high"/>
-            <img className="hero-car" id="carB" src="/images/fleet-assets/photo-7.webp" width="1344" height="756" alt="" decoding="async"/>
-          </div>
-
-          <div className="slide-nav">
-            <button type="button" id="prevSlide" aria-label="Previous vehicle">‹</button>
-            <button type="button" id="nextSlide" aria-label="Next vehicle">›</button>
-          </div>
-
-          <div className="hero-bottom">
-            <div className="slide-details" aria-live="polite">
-              <p className="eyebrow" id="slideType">NYC &amp; LONG ISLAND · FROM $80/HR</p>
-              <h1 className="sr-only">All Comfort Limousine — Luxury limousine, Rolls-Royce, Mercedes-Benz and private chauffeur service in New York City and Long Island</h1>
-              <h2 id="slideTitle" className="vehicle-slide-title">Private chauffeur service across NYC &amp; Long Island.</h2>
-              <p id="slideSub">Family-run since 2013 · JFK, LGA, EWR &amp; private FBO pickups · 24/7 live dispatch</p>
-              <div className="hero-rate" id="slideRate">Rolls-Royce Ghost from $450 <span>/ hour</span></div>
+          <div className="hero-clean-inner">
+            <div className="hero-clean-copy">
+              <p className="eyebrow">All Comfort Limousine · Floral Park, NY</p>
+              <h1>Private chauffeur service across NYC and Long Island.</h1>
+              <p className="hero-clean-sub">
+                Family-run since 2013. 12 vehicles from $80/hr. JFK, LGA, EWR and private FBO pickups. 24/7 live dispatch.
+              </p>
+              <div className="hero-clean-actions">
+                <a className="button primary" href="https://allcomfortlimo.com/book-now/">Book a ride</a>
+                <a className="button glass" href="/cars/">See fleet and rates</a>
+                <a className="hero-clean-call" href="tel:+16468399790">Call (646) 839-9790</a>
+              </div>
               <p className="hero-trust">
                 <span className="hero-trust-stars" role="img" aria-label="5 out of 5 stars">
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5z"/></svg>
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5z"/></svg>
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5z"/></svg>
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5z"/></svg>
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5z"/></svg>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5z"/></svg>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5z"/></svg>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5z"/></svg>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5z"/></svg>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5z"/></svg>
                 </span>
                 <span>279 Google reviews · Family-run since 2013</span>
               </p>
             </div>
-
-            <div className="hero-actions">
-              <a className="button primary" id="heroCta" href="https://allcomfortlimo.com/book-now/">
-                Reserve your ride <span className="btn-arrow" aria-hidden="true">→</span>
-              </a>
-              <a className="button glass" id="heroFind" href="/cars/rolls-royce-ghost-series-ii/">View vehicle</a>
-              <button type="button" className="hero-fav-btn" id="heroFav" aria-pressed="false" aria-label="Save Rolls-Royce Ghost">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 20.5s-7.5-4.7-9.5-9.5a5.5 5.5 0 0 1 9.5-4.2 5.5 5.5 0 0 1 9.5 4.2c-2 4.8-9.5 9.5-9.5 9.5z"/></svg>
-              </button>
-            </div>
+            <p className="hero-flagship-note">Flagship: Rolls-Royce Ghost from $450/hr</p>
           </div>
         </section>
 
@@ -232,7 +197,7 @@ export default function HomeMarkup(){
                 <h2>Where are we <em>going</em>?</h2>
               </div>
               <div className="console-tabs" role="tablist" aria-label="Booking and fleet search">
-                <button type="button" role="tab" id="tabQuote" className="console-tab is-active" aria-selected="true" aria-controls="panelQuote" data-console-tab="quote">Request quote</button>
+                <button type="button" role="tab" id="tabQuote" className="console-tab is-active" aria-selected="true" aria-controls="panelQuote" data-console-tab="quote">Request a confirmed quote</button>
                 <button type="button" role="tab" id="tabFleet" className="console-tab" aria-selected="false" aria-controls="panelFleet" data-console-tab="fleet">Browse fleet</button>
               </div>
             </div>
@@ -767,6 +732,10 @@ export default function HomeMarkup(){
             <a className="city beam-card" href="/cities-we-serve/"><b>Cleveland</b><p>CLE</p></a>
           </div>
           <a className="button outline" href="/cities-we-serve/">Get a destination quote <span className="btn-arrow" aria-hidden="true">→</span></a>
+        </section>
+
+        <section className="home-faq-wrap" data-surface="light">
+          <FAQ title="Frequently asked questions"/>
         </section>
 
         <dialog>

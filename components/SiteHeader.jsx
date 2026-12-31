@@ -4,92 +4,112 @@ import {usePathname} from 'next/navigation';
 import {bookingURL} from '../lib/vehicles.js';
 
 const navLinks=[
-  ['Fleet','/cars/'],
+  ['Fleet & Rates','/cars/'],
   ['Services','/services/'],
-  ['Private Aviation','/pickup-from-private-jets/'],
+  ['Airport','/airport-travel-meet-greet/'],
   ['Corporate','/corporate-travel/'],
-  ['Plan a Ride','/trip-planner/'],
   ['FAQ','/faq/'],
   ['Contact','/contact-us/']
 ];
 
-export default function SiteHeader({variant='default'}){
+export default function SiteHeader(){
   const pathname=usePathname()||'/';
   const [open,setOpen]=useState(false);
-  const shellRef=useRef(null);
+  const headerRef=useRef(null);
 
   useEffect(()=>{
     setOpen(false);
   },[pathname]);
 
   useEffect(()=>{
-    const outside=e=>{if(shellRef.current&&!shellRef.current.contains(e.target))setOpen(false)};
     const key=e=>{if(e.key==='Escape')setOpen(false)};
-    document.addEventListener('pointerdown',outside);
+    const outside=e=>{if(headerRef.current&&!headerRef.current.contains(e.target))setOpen(false)};
     document.addEventListener('keydown',key);
+    document.addEventListener('pointerdown',outside);
     return()=>{
-      document.removeEventListener('pointerdown',outside);
       document.removeEventListener('keydown',key);
+      document.removeEventListener('pointerdown',outside);
     };
   },[]);
 
-  return (
-    <header className={'topbar site-header unified-header'+(variant==='luxe'?' luxe-header':'')}>
-      <div className="scroll-progress-track" aria-hidden="true"><div className="scroll-progress-bar"/></div>
-      <div ref={shellRef} className={'nav-shell'+(open?' is-open':'')}>
-        <div className="nav-bar">
-          <a href="/" className="brand brand--official" onClick={()=>setOpen(false)}>
-            <img
-              className="brand-logo"
-              src="/images/brand/logo-ivory.png"
-              width="1087"
-              height="211"
-              alt="All Comfort Limousine"
-              decoding="async"
-            />
-          </a>
-          <div className="nav-bar-right">
-            <a className="nav-phone" href="tel:+16468399790">(646) 839-9790</a>
-            <a className="nav-book" href={bookingURL}>Book a ride</a>
-            <button
-              type="button"
-              className="nav-toggle"
-              aria-expanded={open}
-              aria-controls="siteNavigation"
-              aria-label={open?'Close menu':'Open menu'}
-              onClick={()=>setOpen(v=>!v)}
-            >
-              <span className="nav-toggle-lines" aria-hidden="true"><span/><span/></span>
-              <span className="nav-toggle-label">{open?'Close':'Menu'}</span>
-            </button>
-          </div>
-        </div>
+  const isActive=href=>href==='/cars/'
+    ?pathname.startsWith('/cars')||pathname.startsWith('/compare')||pathname.startsWith('/ride-estimator')
+    :pathname.startsWith(href);
 
-        <div className="nav-panel-collapse" id="siteNavigation" aria-hidden={!open}>
-          <div className="nav-panel-inner">
-            <nav className="nav-panel-pad" aria-label="Primary navigation">
-              <ul className="nav-links-list">
-                {navLinks.map(([label,href],i)=>{
-                  const active=href!=='/'&&pathname.startsWith(href);
-                  return (
-                    <li key={href} style={{'--i':i}}>
-                      <a
-                        href={href}
-                        className={active?'is-active':undefined}
-                        aria-current={active?'page':undefined}
-                        tabIndex={open?0:-1}
-                        onClick={()=>setOpen(false)}
-                      >
-                        {label}
-                      </a>
-                    </li>
-                  );
-                })}
-              </ul>
-            </nav>
-          </div>
+  return (
+    <header ref={headerRef} className="site-header sticky-header">
+      <div className="scroll-progress-track" aria-hidden="true"><div className="scroll-progress-bar"/></div>
+      <div className="sticky-header-inner">
+        <a href="/" className="brand brand--official" onClick={()=>setOpen(false)} aria-label="All Comfort Limousine home">
+          <img
+            className="brand-logo"
+            src="/images/brand/logo-ivory.png"
+            width="1087"
+            height="211"
+            alt="All Comfort Limousine"
+            decoding="async"
+          />
+        </a>
+
+        <nav className="desktop-nav" aria-label="Primary navigation">
+          {navLinks.map(([label,href])=>{
+            const active=isActive(href);
+            return (
+              <a
+                key={href}
+                href={href}
+                className={active?'desktop-nav-link is-active':'desktop-nav-link'}
+                aria-current={active?'page':undefined}
+              >
+                {label}
+              </a>
+            );
+          })}
+        </nav>
+
+        <div className="header-actions">
+          <a className="header-phone" href="tel:+16468399790">(646) 839-9790</a>
+          <a className="header-call-icon" href="tel:+16468399790" aria-label="Call dispatch at (646) 839-9790">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M6 3H3C2 13 11 22 21 21V16L16 14L13 16Q9 14 8 11L10 8L8 3Z"/></svg>
+          </a>
+          <a className="header-book" href={bookingURL}>Book a ride</a>
+          <button
+            type="button"
+            className="header-menu-btn"
+            aria-expanded={open}
+            aria-controls="mobileNavigation"
+            aria-label={open?'Close menu':'Open menu'}
+            onClick={()=>setOpen(v=>!v)}
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true">
+              {open
+                ?<><path d="M6 6l12 12"/><path d="M18 6L6 18"/></>
+                :<><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></>
+              }
+            </svg>
+          </button>
         </div>
       </div>
+
+      {open&&(
+        <nav id="mobileNavigation" className="mobile-drawer" aria-label="Mobile navigation">
+          {navLinks.map(([label,href])=>{
+            const active=isActive(href);
+            return (
+              <a
+                key={href}
+                href={href}
+                className={active?'mobile-drawer-link is-active':'mobile-drawer-link'}
+                aria-current={active?'page':undefined}
+                onClick={()=>setOpen(false)}
+              >
+                {label}
+              </a>
+            );
+          })}
+          <a className="mobile-drawer-phone" href="tel:+16468399790">Call (646) 839-9790</a>
+        </nav>
+      )}
     </header>
   );
 }
