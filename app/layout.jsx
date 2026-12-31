@@ -16,7 +16,7 @@ export default function RootLayout({children}){
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous"/>
         <link rel="dns-prefetch" href="https://maps.google.com"/>
         <link rel="dns-prefetch" href="https://allcomfortlimo.com"/>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap"/>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;500;600;700&display=swap"/>
       </head>
       <body>
         <JsonLd data={businessSchema}/>
