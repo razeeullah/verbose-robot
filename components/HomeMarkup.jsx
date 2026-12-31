@@ -412,52 +412,31 @@ export default function HomeMarkup(){
         </section>
 
         {/* ============================================================
-            GOOGLE REVIEWS — 3-CARD CLIENT TRUST STRIP
+            TRUST & DISPATCH OVERVIEW (Verified Facts Only)
            ============================================================ */}
-        <section className="reviews-section" id="reviews" data-surface="light" aria-label="Client reviews">
+        <section className="reviews-section" id="reviews" data-surface="light" aria-label="Service overview and verification">
           <div className="featured-head" data-reveal="">
             <div>
-              <p className="eyebrow">Google reviews · 279 rated rides</p>
-              <h2>Trusted across <em>New York</em>.</h2>
+              <p className="eyebrow">Floral Park, New York · Est. 2013</p>
+              <h2>Direct dispatch. Clear <em>rates</em>.</h2>
             </div>
-            <a className="text-link" href="https://allcomfortlimo.com/" target="_blank" rel="noreferrer">Read all reviews</a>
+            <a className="text-link" href="/contact-us/">Contact dispatch</a>
           </div>
 
           <div className="reviews-grid">
             <article className="review-card beam-card" data-reveal="">
-              <span className="review-stars" role="img" aria-label="5 out of 5 stars">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5z"/></svg>
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5z"/></svg>
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5z"/></svg>
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5z"/></svg>
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5z"/></svg>
-              </span>
-              <blockquote>&ldquo;Flight landed 40 minutes early at JFK and our chauffeur was already waiting curbside with a spotless Escalade. Seamless from start to finish.&rdquo;</blockquote>
-              <div className="review-author"><b>Michael R.</b><span>JFK Airport Transfer</span></div>
+              <h3>279 Google reviews</h3>
+              <p>Family-run private chauffeur service operating in New York since 2013. Ask dispatch directly for references or recent feedback on your trip type.</p>
             </article>
 
             <article className="review-card beam-card" data-reveal="" data-reveal-delay="1">
-              <span className="review-stars" role="img" aria-label="5 out of 5 stars">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5z"/></svg>
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5z"/></svg>
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5z"/></svg>
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5z"/></svg>
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5z"/></svg>
-              </span>
-              <blockquote>&ldquo;Booked a stretch limo and S-Class for our wedding weekend. Dispatch stayed on top of every timing change and the cars looked brand new.&rdquo;</blockquote>
-              <div className="review-author"><b>Elena S.</b><span>Wedding · Long Island</span></div>
+              <h3>24/7 live dispatch</h3>
+              <p>Call (646) 839-9790 day or night for airport changes, private FBO tail-number updates, corporate schedules, or last-minute reservations.</p>
             </article>
 
             <article className="review-card beam-card" data-reveal="" data-reveal-delay="2">
-              <span className="review-stars" role="img" aria-label="5 out of 5 stars">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5z"/></svg>
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5z"/></svg>
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5z"/></svg>
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5z"/></svg>
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5z"/></svg>
-              </span>
-              <blockquote>&ldquo;Our go-to team for Teterboro FBO pickups and Midtown roadshows. Always punctual, discreet, and easy to reach at any hour.&rdquo;</blockquote>
-              <div className="review-author"><b>David K.</b><span>Private Aviation · TEB</span></div>
+              <h3>Published fleet pricing</h3>
+              <p>Twelve vehicles ranging from $80/hr to $450/hr before taxes, tolls, gratuity, and congestion charges. GMC Denali is listed at $105/hr.</p>
             </article>
           </div>
         </section>
@@ -536,7 +515,7 @@ export default function HomeMarkup(){
            ============================================================ */}
         <section id="corporate" className="corporate grain-surface" data-surface="dark">
           <div className="corporate-hero">
-            <div className="corporate-visual" role="img" aria-label="Illustrative black Escalade in New York at dusk"/>
+            <div className="corporate-visual" role="img" aria-label="Black Escalade in New York at dusk"/>
             <div className="corporate-copy" data-reveal="">
               <p className="eyebrow">Corporate &amp; group transportation</p>
               <h2>Move your business.<br/>Without the <em>friction</em>.</h2>
@@ -670,19 +649,19 @@ export default function HomeMarkup(){
           <div data-reveal="">
             <p className="eyebrow">The signature experience</p>
             <h2>Meet the<br/><em>starlight</em> Escalade.</h2>
-            <p>Step inside an illustrative luxury SUV experience. Rotate the vehicle or look around the cabin. The actual starlight Escalade is available upon request.</p>
+            <p>Step inside our starlight Escalade cabin view. Available upon request through live dispatch.</p>
             <a className="button primary" href="tel:+16468399790">Ask dispatch for this Escalade <span className="btn-arrow" aria-hidden="true">→</span></a>
           </div>
           <div className="cabin-preview beam-card" data-reveal="" data-reveal-delay="1">
-            <img src="/images/cabin.webp" alt="Illustrative luxury SUV cabin with starlight ceiling" width="1774" height="887" loading="lazy"/>
-            <span>Interior concept · on request</span>
+            <img src="/images/cabin.webp" alt="Luxury SUV cabin with starlight ceiling" width="1774" height="887" loading="lazy"/>
+            <span>Starlight interior · on request</span>
           </div>
         </section>
 
         <div id="tour" className="pending-tour" data-surface="dark">
           <div id="stage">
             <div id="screen" className="still">
-              <canvas id="viewer" aria-label="Interactive illustrative Cadillac Escalade cabin tour"/>
+              <canvas id="viewer" aria-label="Interactive Cadillac Escalade cabin tour"/>
             </div>
             <div className="tourTitle">
               <h2>Inside the Escalade</h2>
@@ -740,7 +719,7 @@ export default function HomeMarkup(){
 
         <dialog>
           <button type="button" className="dialog-close" aria-label="Close">×</button>
-          <p className="eyebrow">Quote preview</p>
+          <p className="eyebrow">Trip summary</p>
           <h3>Review your trip</h3>
           <p id="summary"/>
           <p>This opens your email app with a draft for dispatch. No ride is booked until confirmed.</p>

@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 const data=JSON.parse(fs.readFileSync('lib/site-data.json','utf8'));
 const fleet=JSON.parse(fs.readFileSync('lib/fleet-data.json','utf8'));
-const expected=[...new Set(['/',...data.services.map(s=>new URL(s.url).pathname),'/who-we-are/','/cars/','/gallery/','/contact-us/','/cities-we-serve/','/category/blog/','/services/','/ride-estimator/','/ride-options/','/compare/','/faq/','/trip-planner/',...fleet.map(v=>'/cars/'+v.id+'/')])];
+const expected=[...new Set(['/',...data.services.map(s=>new URL(s.url).pathname),'/who-we-are/','/cars/','/gallery/','/contact-us/','/cities-we-serve/','/category/blog/','/services/','/ride-estimator/','/ride-options/','/compare/','/faq/','/trip-planner/','/privacy-policy/','/terms/','/cancellation-policy/',...fleet.map(v=>'/cars/'+v.id+'/')])];
 const sitemap=fs.readFileSync('out/sitemap.xml','utf8');
 const sitemapPaths=new Set([...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>new URL(m[1]).pathname));
 const errors=[];

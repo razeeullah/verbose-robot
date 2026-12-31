@@ -61,7 +61,7 @@ export default function SiteFooter(){
           <div className="footer-dispatch-col">
             <p className="eyebrow">Dispatch</p>
             <a href="tel:+16468399790">(646) 839-9790</a>
-            <a href="mailto:allcomfortlimo@gmail.com">allcomfortlimo@gmail.com</a>
+            <a href="mailto:info@allcomfortlimo.com">info@allcomfortlimo.com</a>
             <a href="/contact-us/">Location and directions</a>
             <a href="https://www.instagram.com/allcomfortlimo_/reels/" target="_blank" rel="noreferrer">Instagram</a>
           </div>
@@ -70,8 +70,9 @@ export default function SiteFooter(){
         <div className="footer-base">
           <span>© 2027 All Comfort Limousine · Floral Park, NY</span>
           <span className="footer-policy-links">
-            <a href="/faq/">Booking terms and FAQ</a>
-            <a href="/contact-us/">Privacy and cancellation inquiries</a>
+            <a href="/privacy-policy/">Privacy Policy</a>
+            <a href="/terms/">Terms of Service</a>
+            <a href="/cancellation-policy/">Cancellation Policy</a>
           </span>
         </div>
       </footer>

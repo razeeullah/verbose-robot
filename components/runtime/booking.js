@@ -21,7 +21,7 @@ e.preventDefault()
 if(dayField.value+' '+timeField.value<=now()){timeField.setCustomValidity('Choose a future time in New York.');timeField.reportValidity();return}
 const info=[hourly?'Hourly':'One way','Pick-up: '+$('#pickup').value,(hourly?'Duration: ':'Drop-off: ')+endField.lastElementChild.value,dayField.value+' at '+timeField.value+' ET'].join('\n')
 $('#summary').textContent=info
-$('#email').href='mailto:allcomfortlimo@gmail.com?subject=Ride%20quote&body='+encodeURIComponent('Please quote this trip.\n\n'+info)
+$('#email').href='mailto:info@allcomfortlimo.com?subject=Ride%20quote&body='+encodeURIComponent('Please quote this trip.\n\n'+info)
 $('dialog').showModal()
 }
 if($('.scene')&&matchMedia('(pointer:fine) and (min-width:1100px) and (prefers-reduced-motion:no-preference)').matches){
