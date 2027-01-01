@@ -764,6 +764,7 @@ export default function HomeMarkup(){
           <p id="summary"/>
           <p>This opens your email app with a draft for dispatch. No ride is booked until confirmed.</p>
           <a className="button primary" id="email">Open email draft</a>
+          <a className="button outline" id="whatsappQuote" target="_blank" rel="noopener noreferrer">Send via WhatsApp</a>
           <a className="text-link" href="https://allcomfortlimo.com/book-now/">Use live booking instead</a>
         </dialog>
       </main>

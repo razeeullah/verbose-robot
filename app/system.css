@@ -9,15 +9,6 @@
   initial-value: 0deg;
 }
 
-@view-transition {
-  navigation: auto;
-}
-
-::view-transition-old(root), ::view-transition-new(root) {
-  animation-duration: 0.28s;
-  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
-}
-
 :root {
   /* Minimalist Charcoal Noir & Warm Ivory (whisper-light green restraint) */
   --obs-950: #0a0b0c;
@@ -1512,8 +1503,14 @@ html.motion-ready [data-reveal-delay='4'] { transition-delay: 0.24s; }
   border-radius: 22px;
 }
 
+.detail-cabin .eyebrow {
+  color: var(--gold);
+}
+
 .detail-cabin .text-link {
   color: var(--gold-bright);
+  display: inline-block;
+  width: auto;
 }
 
 /* Pills & Tactile Cards */
@@ -1588,6 +1585,9 @@ html.motion-ready [data-reveal-delay='4'] { transition-delay: 0.24s; }
 
 .calculator-controls input {
   accent-color: var(--bronze);
+  border: 0;
+  padding: 0;
+  background: transparent;
 }
 
 .calculator-breakdown .breakdown-total {
@@ -1856,6 +1856,24 @@ html.motion-ready [data-reveal-delay='4'] { transition-delay: 0.24s; }
   color: var(--gold-bright);
 }
 
+.corp-list {
+  list-style: none;
+  padding: 0;
+  margin: 14px 0 22px;
+  display: grid;
+  gap: 9px;
+}
+
+.corp-list li {
+  padding-left: 0;
+}
+
+.corp-list li::before {
+  content: '✓  ';
+  font-weight: 700;
+  color: var(--ink);
+}
+
 .about-values > div > span {
   color: var(--bronze);
   background: var(--white);
@@ -1894,7 +1912,7 @@ html.motion-ready [data-reveal-delay='4'] { transition-delay: 0.24s; }
 }
 
 .dispatch-badge span {
-  background: #2f9b63;
+  background: #111315;
 }
 
 /* Mobile sticky bottom conversion bar (Call + Book) */
@@ -1914,7 +1932,7 @@ html.motion-ready [data-reveal-delay='4'] { transition-delay: 0.24s; }
     gap: 8px;
     padding: 8px;
     border-radius: 999px;
-    background: rgba(10, 11, 12, 0.92);
+    background: rgba(10, 11, 12, 0.97);
     border: 1px solid rgba(255, 255, 255, 0.14);
     box-shadow: 0 18px 44px rgba(0, 0, 0, 0.48);
     backdrop-filter: blur(18px);
@@ -2033,13 +2051,35 @@ html.motion-ready [data-reveal-delay='4'] { transition-delay: 0.24s; }
 }
 
 .map-info {
-  background: rgba(10, 11, 12, 0.88);
+  background: rgba(10, 11, 12, 0.92);
   color: #f6f3ed;
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.16);
   border-radius: 20px;
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
   box-shadow: 0 18px 46px rgba(0, 0, 0, 0.34);
+}
+
+.map-info .button.primary {
+  background: #ffffff;
+  color: #111315;
+  border-color: #ffffff;
+}
+
+.map-info .button.primary:hover {
+  background: #e5e7eb;
+  color: #111315;
+}
+
+.map-info .text-link {
+  color: #e5e7eb;
+}
+
+.contact-review-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
 }
 
 .map-info .eyebrow {
@@ -2542,19 +2582,50 @@ html.motion-ready [data-reveal-delay='4'] { transition-delay: 0.24s; }
   .faq-list details {
     padding: 0 18px;
   }
-  .directory-tools .pill-set, .trip-type-pills {
+  .corporate-landing .eyebrow {
+    display: block;
+    text-align: center;
+  }
+  .corporate-landing .eyebrow::before {
+    display: none;
+  }
+  .directory-tools .pill-set {
     flex-wrap: nowrap;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
     padding-bottom: 6px;
     scrollbar-width: none;
   }
-  .directory-tools .pill-set::-webkit-scrollbar, .trip-type-pills::-webkit-scrollbar {
+  .directory-tools .pill-set::-webkit-scrollbar {
     display: none;
   }
-  .directory-tools .pill-set button, .trip-type-pills button {
+  .directory-tools .pill-set button {
     flex: 0 0 auto;
     min-height: 44px;
+  }
+  .trip-type-pills {
+    flex-wrap: wrap;
+    overflow: visible;
+    gap: 8px;
+  }
+  .trip-type-pills button {
+    min-height: 44px;
+  }
+  .comparison-table {
+    min-width: 500px;
+  }
+  .comparison-table thead th:first-child,
+  .comparison-table tbody th:first-child,
+  .comparison-table tfoot th:first-child {
+    position: sticky;
+    left: 0;
+    z-index: 2;
+    box-shadow: 1px 0 0 rgba(17, 19, 21, 0.1);
+  }
+  .compare-bar {
+    position: sticky;
+    top: calc(var(--header-h) + 8px);
+    z-index: 60;
   }
   .site-footer.unified-footer {
     padding: 0 18px 24px;
@@ -2720,8 +2791,5 @@ html.motion-ready .eyebrow.is-visible::before {
     opacity: 1 !important;
     transform: none !important;
     transition: none !important;
-  }
-  ::view-transition-old(root), ::view-transition-new(root) {
-    animation: none !important;
   }
 }

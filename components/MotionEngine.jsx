@@ -88,10 +88,10 @@ export default function MotionEngine(){
             io.unobserve(entry.target);
           }
         });
-      },{threshold:0.06,rootMargin:'0px 0px -30px 0px'});
+      },{threshold:0.01,rootMargin:'80px 0px 80px 0px'});
       revealEls.forEach(el=>{
         const r=el.getBoundingClientRect();
-        if(r.top<window.innerHeight*0.98){
+        if(r.top<window.innerHeight*1.05){
           el.classList.add('is-visible');
           if(el.classList.contains('heritage-item'))countUp(el);
         }else{

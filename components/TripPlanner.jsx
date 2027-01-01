@@ -1,6 +1,6 @@
 'use client';
 import {useEffect,useRef,useState} from 'react';
-import {vehicles,getVehicle,seatText,money,hourlyEstimate,bookingURL,dispatchEmail} from '../lib/vehicles.js';
+import {vehicles,getVehicle,seatText,money,hourlyEstimate,bookingURL,dispatchEmail,whatsappURL} from '../lib/vehicles.js';
 const tripTypes=[['point-to-point','One-way / point-to-point'],['hourly','Hourly chauffeur'],['airport','Airport transfer'],['corporate','Corporate travel'],['event','Wedding or special event']];
 const blank={type:'point-to-point',pickup:'',dropoff:'',date:'',time:'',hours:'2',passengers:'2',bags:'0',flight:'',childSeat:false,starlight:false,vehicle:'',name:'',email:'',phone:'',preferred:'Email',notes:'',ack:false};
 const fieldLabels={
@@ -76,6 +76,7 @@ export default function TripPlanner(){
   function back(){setStep(s=>Math.max(0,s-1));setFieldErrors({});setError('')}
   const errKeys=Object.keys(fieldErrors);
   const draft='mailto:'+dispatchEmail+'?subject='+encodeURIComponent('All Comfort ride quote request')+'&body='+encodeURIComponent('Hello All Comfort dispatch,\n\nCould you please confirm vehicle availability and the final quote for this trip?\n\n'+summary+'\n\nThank you.');
+  const waDraft=whatsappURL+'?text='+encodeURIComponent('Hello All Comfort dispatch,\n\nCould you please confirm vehicle availability and the final quote for this trip?\n\n'+summary);
   return <div className="planner-shell">
     <ol className="stepper" aria-label="Trip planning progress">
       {['Trip','Vehicle','Contact','Review'].map((label,i)=><li key={label} className={step===i?'current':step>i?'done':''} aria-current={step===i?'step':undefined}><span>{step>i?'✓':i+1}</span><b>{label}</b></li>)}
@@ -218,6 +219,7 @@ export default function TripPlanner(){
         <div className="planner-actions">
           <button type="button" className="button outline" onClick={back}>Edit contact details</button>
           <a className="button primary" href={draft}>Open email draft</a>
+          <a className="button outline" href={waDraft} target="_blank" rel="noopener noreferrer">Send via WhatsApp</a>
           <a className="button outline" href={bookingURL}>Official online booking</a>
           <button type="button" className="text-link" onClick={async()=>{try{await navigator.clipboard.writeText(summary);setCopied(true);setCopyStatus('Trip details copied to clipboard.');setError('')}catch{setCopied(false);setCopyStatus('');setError('Copy unavailable; select the text in the draft preview.')}}}>{copied?'Copied':'Copy trip details'}</button>
         </div>

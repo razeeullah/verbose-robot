@@ -78,11 +78,11 @@ export default function SiteHeader(){
           <a className="header-icon-btn" href="tel:+16468399790" aria-label="Call dispatch at (646) 839-9790">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M6 3H3C2 13 11 22 21 21V16L16 14L13 16Q9 14 8 11L10 8L8 3Z"/></svg>
           </a>
-          <a className="header-icon-btn header-fav-btn" href="/cars/?saved=1" aria-label={count+' saved vehicles'}>
+          <a className="header-icon-btn header-fav-btn" href="/cars/?saved=1" aria-label={count===1?'1 saved vehicle':count+' saved vehicles'}>
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 20.5s-7.5-4.7-9.5-9.5a5.5 5.5 0 0 1 9.5-4.2 5.5 5.5 0 0 1 9.5 4.2c-2 4.8-9.5 9.5-9.5 9.5z"/></svg>
-            <span className="header-fav-badge" aria-hidden="true">{count}</span>
+            {count>0&&<span className="header-fav-badge" aria-hidden="true">{count}</span>}
           </a>
-          <a className="header-whatsapp" href={whatsappURL} target="_blank" rel="noreferrer">
+          <a className="header-whatsapp" href={whatsappURL} target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
             <span>WhatsApp</span>
           </a>
