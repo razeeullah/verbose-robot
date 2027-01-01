@@ -7,7 +7,7 @@ export default function HomeMarkup(){
     <>
       <a className="skip" href="#main">Skip to content</a>
 
-      <SiteHeader variant="luxe"/>
+      <SiteHeader/>
 
       <main id="main">
         {/* ============================================================
@@ -768,7 +768,7 @@ export default function HomeMarkup(){
         </dialog>
       </main>
 
-      <SiteFooter variant="luxe"/>
+      <SiteFooter/>
     </>
   );
 }

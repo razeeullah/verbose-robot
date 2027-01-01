@@ -12,7 +12,6 @@ export default function MotionEngine(){
     let raf=0;
     const bar=document.querySelector('.scroll-progress-bar');
     const header=document.querySelector('.site-header.sticky-header');
-    const heroImg=document.querySelector('.hero-clean-media img');
     const corpVisual=document.querySelector('.corporate-visual');
     const numerals=[...document.querySelectorAll('.section-numeral')];
 
@@ -29,11 +28,6 @@ export default function MotionEngine(){
       if(hero){
         const r=hero.getBoundingClientRect();
         document.body.classList.toggle('past-hero',r.bottom<120);
-        if(!reduced&&heroImg&&r.bottom>0&&window.innerWidth>860){
-          heroImg.style.transform='scale(1.06) translate3d(0,'+Math.min(48,y*0.12).toFixed(1)+'px,0)';
-        }else if(heroImg){
-          heroImg.style.transform='';
-        }
       }else{
         document.body.classList.add('past-hero');
       }

@@ -107,12 +107,6 @@ export function mountMotion(){
 
   function setPause(v){
     paused=v;
-    const t=$('#motionToggle');
-    if(t){
-      t.textContent=v?'Play motion':'Pause motion';
-      t.setAttribute('aria-pressed',v);
-      t.setAttribute('aria-label',v?'Play motion for automatic carousel':'Pause motion for automatic carousel');
-    }
     autoplay();
   }
 
@@ -189,7 +183,6 @@ export function mountMotion(){
     $('#prevSlide').onclick=()=>show(current-1,-1);
     $('#nextSlide').onclick=()=>show(current+1,1);
     btns.forEach((b,i)=>b.onclick=()=>show(i,i>=current?1:-1));
-    const mt=$('#motionToggle');if(mt)mt.onclick=()=>setPause(!paused);
     if(reduced.matches)setPause(true);
     reduced.addEventListener?.('change',onReducedChange);
     document.addEventListener('visibilitychange',autoplay);

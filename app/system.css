@@ -13,8 +13,7 @@
   navigation: auto;
 }
 
-::view-transition-old(root),
-::view-transition-new(root) {
+::view-transition-old(root), ::view-transition-new(root) {
   animation-duration: 0.28s;
   animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -107,12 +106,7 @@ h1 em, h2 em, h3 em {
   color: var(--bronze);
 }
 
-[data-surface='dark'] h1 em,
-[data-surface='dark'] h2 em,
-[data-surface='dark'] h3 em,
-.action-dark h3 em,
-.detail-cabin h2 em,
-.site-footer h2 em {
+[data-surface='dark'] h1 em, [data-surface='dark'] h2 em, [data-surface='dark'] h3 em, .action-dark h3 em, .detail-cabin h2 em, .site-footer h2 em {
   color: var(--gold-bright);
 }
 
@@ -201,15 +195,8 @@ h1 em, h2 em, h3 em {
   transition: opacity 0.4s var(--ease-luxe);
 }
 
-.beam-card:hover::before,
-.beam-card:focus-within::before {
+.beam-card:hover::before, .beam-card:focus-within::before {
   opacity: 1;
-}
-
-@keyframes beam-spin {
-  to {
-    --beam-angle: 360deg;
-  }
 }
 
 .beam-card--ambient::before {
@@ -231,8 +218,11 @@ html.motion-ready [data-reveal].is-visible {
 }
 
 html.motion-ready [data-reveal-delay='1'] { transition-delay: 0.06s; }
+
 html.motion-ready [data-reveal-delay='2'] { transition-delay: 0.12s; }
+
 html.motion-ready [data-reveal-delay='3'] { transition-delay: 0.18s; }
+
 html.motion-ready [data-reveal-delay='4'] { transition-delay: 0.24s; }
 
 /* Eyebrow typography */
@@ -292,8 +282,7 @@ html.motion-ready [data-reveal-delay='4'] { transition-delay: 0.24s; }
   transform: translateX(4px);
 }
 
-.button.primary,
-.fields .primary {
+.button.primary, .fields .primary {
   position: relative;
   overflow: hidden;
   background: var(--gold);
@@ -316,8 +305,7 @@ html.motion-ready [data-reveal-delay='4'] { transition-delay: 0.24s; }
   transform: translateX(120%);
 }
 
-.button.primary:hover,
-.fields .primary:hover {
+.button.primary:hover, .fields .primary:hover {
   background: var(--gold-bright);
   border-color: var(--gold-bright);
   box-shadow: 0 14px 32px rgba(255, 255, 255, 0.3);
@@ -527,54 +515,6 @@ html.motion-ready [data-reveal-delay='4'] { transition-delay: 0.24s; }
   flex-shrink: 0;
 }
 
-.header-phone {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  padding: 0 4px;
-  font-family: var(--font-sans);
-  font-size: 14.5px;
-  font-weight: 600;
-  color: var(--light-ink);
-  white-space: nowrap;
-  transition: color 0.18s ease;
-}
-
-.header-phone:hover {
-  color: var(--gold-bright);
-}
-
-.header-call-icon {
-  display: none;
-  width: 44px;
-  height: 44px;
-  border-radius: 999px;
-  align-items: center;
-  justify-content: center;
-  border: 1px solid rgba(250, 249, 245, 0.24);
-  color: var(--gold-bright);
-}
-
-.header-book {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 44px;
-  padding: 0 22px;
-  border-radius: 999px;
-  background: var(--gold);
-  color: var(--obs-950);
-  font-family: var(--font-sans);
-  font-size: 14.5px;
-  font-weight: 700;
-  white-space: nowrap;
-  transition: background-color 0.2s ease, transform 0.2s ease;
-}
-
-.header-book:hover {
-  background: var(--gold-bright);
-}
-
 .header-menu-btn {
   display: none;
   width: 44px;
@@ -596,8 +536,7 @@ html.motion-ready [data-reveal-delay='4'] { transition-delay: 0.24s; }
   padding: 8px var(--pad) 20px;
 }
 
-.mobile-drawer-link,
-.mobile-drawer-phone {
+.mobile-drawer-link, .mobile-drawer-phone {
   display: flex;
   align-items: center;
   min-height: 52px;
@@ -625,24 +564,17 @@ html.motion-ready [data-reveal-delay='4'] { transition-delay: 0.24s; }
   .desktop-nav {
     display: none;
   }
-  .header-phone {
-    display: none;
-  }
-  .header-call-icon,
-  .header-menu-btn,
-  .mobile-drawer {
+  .header-menu-btn {
     display: flex;
   }
-  .header-call-icon,
+  .site-header.sticky-header .mobile-drawer {
+    display: flex;
+  }
   .header-menu-btn {
     display: inline-flex;
   }
   .sticky-header .brand-logo {
     height: 26px;
-  }
-  .header-book {
-    padding: 0 16px;
-    font-size: 13.5px;
   }
   .header-actions {
     gap: 8px;
@@ -681,8 +613,7 @@ html.motion-ready [data-reveal-delay='4'] { transition-delay: 0.24s; }
   text-transform: uppercase;
 }
 
-.north-header .desktop-nav-link:hover,
-.north-header .desktop-nav-link.is-active {
+.north-header .desktop-nav-link:hover, .north-header .desktop-nav-link.is-active {
   color: #111315;
   background: rgba(17, 19, 21, 0.04);
 }
@@ -930,15 +861,6 @@ html.motion-ready [data-reveal-delay='4'] { transition-delay: 0.24s; }
   padding: 48px 0 38px;
 }
 
-.site-footer.unified-footer .monogram {
-  font-family: var(--font-display);
-  font-weight: 700;
-  color: var(--gold);
-  border: 1px solid rgba(255, 255, 255, 0.55);
-  font-size: 22px;
-  padding: 6px 8px;
-}
-
 .site-footer.unified-footer .brand {
   display: inline-flex;
   align-items: center;
@@ -946,13 +868,6 @@ html.motion-ready [data-reveal-delay='4'] { transition-delay: 0.24s; }
   font-size: 11.5px;
   letter-spacing: 0.2em;
   color: var(--light-ink);
-}
-
-.site-footer.unified-footer .brand-sub {
-  display: block;
-  font-size: 8px;
-  letter-spacing: 0.28em;
-  color: #9e9990;
 }
 
 .site-footer.unified-footer .footer-links p:not(.eyebrow) {
@@ -996,56 +911,6 @@ html.motion-ready [data-reveal-delay='4'] { transition-delay: 0.24s; }
   color: #8f8a81;
   font-size: 12px;
   letter-spacing: 0.04em;
-}
-
-/* Floating dispatch pill with subtle live pulse */
-.floating-call {
-  position: fixed;
-  right: 20px;
-  bottom: 20px;
-  z-index: 70;
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
-  padding: 12px 18px;
-  border-radius: var(--radius-pill);
-  background: rgba(11, 13, 17, 0.94);
-  border: 1px solid rgba(255, 255, 255, 0.56);
-  color: var(--gold-bright);
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  backdrop-filter: blur(18px);
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
-  transition: opacity 0.3s ease, transform 0.3s var(--ease-luxe), background-color 0.25s ease, color 0.25s ease;
-}
-
-body:not(.past-hero) .floating-call {
-  opacity: 0;
-  pointer-events: none;
-  transform: translateY(10px);
-}
-
-.floating-call:hover {
-  background: var(--gold);
-  color: #110f0b;
-  transform: translateY(-2px);
-}
-
-.dispatch-pulse {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: #47d18c;
-  box-shadow: 0 0 0 0 rgba(71, 209, 140, 0.65);
-  animation: live-pulse 2.4s ease-out infinite;
-}
-
-@keyframes live-pulse {
-  0% { box-shadow: 0 0 0 0 rgba(71, 209, 140, 0.65); }
-  70% { box-shadow: 0 0 0 7px rgba(71, 209, 140, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(71, 209, 140, 0); }
 }
 
 /* ==========================================================================
@@ -1186,9 +1051,7 @@ body:not(.past-hero) .floating-call {
   color: var(--bronze);
 }
 
-.catalog-aside input[type='checkbox'],
-.catalog-aside input[type='range'],
-.estimate-form input {
+.catalog-aside input[type='checkbox'], .catalog-aside input[type='range'], .estimate-form input {
   accent-color: var(--bronze);
 }
 
@@ -1211,12 +1074,7 @@ body:not(.past-hero) .floating-call {
   color: var(--bronze);
 }
 
-.toolbar-controls select,
-.catalog-aside select,
-.compare-selects select,
-.select-car select,
-.planner-fields select,
-.contact-form-card select {
+.toolbar-controls select, .catalog-aside select, .compare-selects select, .select-car select, .planner-fields select, .contact-form-card select {
   -webkit-appearance: none;
   appearance: none;
   padding-right: 36px !important;
@@ -1234,8 +1092,7 @@ body:not(.past-hero) .floating-call {
   color: var(--gold-bright);
 }
 
-.fleet-grid article.vehicle-card,
-.core-car {
+.fleet-grid article.vehicle-card, .core-car {
   background: var(--white);
   border: 1px solid var(--line-light);
   border-radius: 20px;
@@ -1243,22 +1100,19 @@ body:not(.past-hero) .floating-call {
   transition: transform 0.34s var(--ease-luxe), box-shadow 0.34s var(--ease-luxe), border-color 0.3s ease;
 }
 
-.fleet-grid article.vehicle-card:hover,
-.core-car:hover {
+.fleet-grid article.vehicle-card:hover, .core-car:hover {
   transform: translateY(-5px);
   border-color: rgba(17, 19, 21, 0.36);
   box-shadow: 0 24px 48px rgba(20, 18, 14, 0.09);
 }
 
-.vehicle-photo,
-.core-car-image {
+.vehicle-photo, .core-car-image {
   background: var(--pedestal-a);
   aspect-ratio: 16 / 9;
   overflow: hidden;
 }
 
-.vehicle-photo img,
-.core-car-image img {
+.vehicle-photo img, .core-car-image img {
   display: block;
   width: 100%;
   height: 100%;
@@ -1269,8 +1123,7 @@ body:not(.past-hero) .floating-call {
   transition: transform 0.6s var(--ease-luxe);
 }
 
-.vehicle-card:hover .vehicle-photo img,
-.core-car:hover .core-car-image img {
+.vehicle-card:hover .vehicle-photo img, .core-car:hover .core-car-image img {
   transform: scale(1.055);
 }
 
@@ -1298,8 +1151,7 @@ body:not(.past-hero) .floating-call {
   transform: scale(1.08);
 }
 
-.vehicle-card h3,
-.core-car-body h3 {
+.vehicle-card h3, .core-car-body h3 {
   font-family: var(--font-display);
   font-size: 19px;
   font-weight: 700;
@@ -1314,8 +1166,7 @@ body:not(.past-hero) .floating-call {
   padding: 4px 10px;
 }
 
-.vehicle-card .price,
-.core-car-body b {
+.vehicle-card .price, .core-car-body b {
   font-family: var(--font-display);
   font-size: 25px;
   font-weight: 700;
@@ -1332,9 +1183,7 @@ body:not(.past-hero) .floating-call {
   text-transform: uppercase;
 }
 
-.price-pick,
-.vehicle-book,
-.core-car-body a {
+.price-pick, .vehicle-book, .core-car-body a {
   color: var(--bronze);
 }
 
@@ -1366,10 +1215,7 @@ body:not(.past-hero) .floating-call {
   color: var(--gold);
 }
 
-.estimate-panel p:not(.eyebrow),
-.estimate-panel label,
-.estimate-total > span,
-.estimate-total small {
+.estimate-panel p:not(.eyebrow), .estimate-panel label, .estimate-total > span, .estimate-total small {
   color: var(--light-muted);
 }
 
@@ -1518,8 +1364,7 @@ body:not(.past-hero) .floating-call {
   background: var(--obs-900);
 }
 
-.breakdown-total dt,
-.breakdown-total dd {
+.breakdown-total dt, .breakdown-total dd {
   color: var(--gold-bright);
 }
 
@@ -1615,16 +1460,11 @@ body:not(.past-hero) .floating-call {
   min-height: 44px;
 }
 
-.planner-vehicle-img,
-.comparison-car img,
-.gallery-card img {
+.planner-vehicle-img, .comparison-car img, .gallery-card img {
   background: var(--pedestal-a);
 }
 
-.planner-vehicle-img img,
-.comparison-car img,
-.gallery-card img,
-.review-vehicle img {
+.planner-vehicle-img img, .comparison-car img, .gallery-card img, .review-vehicle img {
   display: block;
   width: 100%;
   aspect-ratio: 16 / 9;
@@ -1647,8 +1487,7 @@ body:not(.past-hero) .floating-call {
   border: 1px solid rgba(255, 255, 255, 0.25);
 }
 
-.comparison-car strong,
-.review-vehicle strong {
+.comparison-car strong, .review-vehicle strong {
   font-family: var(--font-display);
   font-weight: 700;
   letter-spacing: -0.03em;
@@ -1737,8 +1576,7 @@ body:not(.past-hero) .floating-call {
   font-variant-numeric: lining-nums tabular-nums;
 }
 
-.option-card.option-featured strong,
-.option-card.option-featured .eyebrow {
+.option-card.option-featured strong, .option-card.option-featured .eyebrow {
   color: var(--gold-bright);
 }
 
@@ -1835,10 +1673,6 @@ body:not(.past-hero) .floating-call {
 }
 
 @media (max-width: 760px) {
-  .floating-call {
-    display: none !important;
-  }
-
   .mobile-cta-bar {
     position: fixed;
     left: 12px;
@@ -1857,15 +1691,12 @@ body:not(.past-hero) .floating-call {
     -webkit-backdrop-filter: blur(18px);
     transition: opacity 0.28s ease, transform 0.34s cubic-bezier(0.22, 1, 0.36, 1);
   }
-
   body:not(.past-hero) .mobile-cta-bar {
     opacity: 0;
     transform: translateY(20px);
     pointer-events: none;
   }
-
-  .mobile-cta-call,
-  .mobile-cta-book {
+  .mobile-cta-call, .mobile-cta-book {
     min-height: 44px;
     border-radius: 999px;
     display: inline-flex;
@@ -1878,13 +1709,11 @@ body:not(.past-hero) .floating-call {
     letter-spacing: -0.01em;
     white-space: nowrap;
   }
-
   .mobile-cta-call {
     color: #fcfaf6;
     background: rgba(255, 255, 255, 0.1);
     border: 1px solid rgba(255, 255, 255, 0.12);
   }
-
   .mobile-cta-book {
     color: #110f0b;
     background: var(--gold);
@@ -1974,39 +1803,6 @@ body:not(.past-hero) .floating-call {
   :root {
     --header-h: 72px;
   }
-  .site-header.unified-header {
-    padding: 10px 12px 0;
-  }
-  .site-header.unified-header .nav-bar {
-    min-height: 54px;
-    padding: 8px 8px 8px 18px;
-    gap: 10px;
-  }
-  .site-header.unified-header .brand-logo {
-    height: 21px;
-  }
-  .site-header.unified-header .nav-phone {
-    display: none;
-  }
-  .site-header.unified-header .nav-book {
-    min-height: 36px;
-    padding: 0 14px;
-    font-size: 12px;
-  }
-  .site-header.unified-header .nav-toggle {
-    min-height: 36px;
-    padding: 0 13px;
-    font-size: 12px;
-  }
-  .site-header.unified-header .nav-toggle-label {
-    display: none;
-  }
-  .site-header.unified-header .nav-panel-pad {
-    padding: 40px 26px 32px;
-  }
-  .site-header.unified-header .nav-links-list a {
-    font-size: clamp(30px, 8.8vw, 44px);
-  }
   .site-footer.unified-footer .footer-hero {
     grid-template-columns: 1fr;
     min-height: 0;
@@ -2018,33 +1814,13 @@ body:not(.past-hero) .floating-call {
     gap: 24px 16px;
     padding: 36px 0 28px;
   }
-  .site-footer.unified-footer .footer-brand-col,
-  .site-footer.unified-footer .footer-dispatch-col {
+  .site-footer.unified-footer .footer-brand-col, .site-footer.unified-footer .footer-dispatch-col {
     grid-column: 1 / -1;
   }
   .site-footer.unified-footer .footer-base {
     flex-direction: column;
     padding-right: 0;
     padding-bottom: 66px;
-  }
-  .floating-call {
-    right: 14px;
-    bottom: 14px;
-    width: 46px;
-    height: 46px;
-    padding: 0;
-    justify-content: center;
-  }
-  .floating-call > span:not(.dispatch-pulse) {
-    display: none;
-  }
-  .floating-call .dispatch-pulse {
-    position: absolute;
-    top: 4px;
-    right: 4px;
-    width: 8px;
-    height: 8px;
-    border: 1.5px solid #0b0d11;
   }
 }
 
@@ -2402,8 +2178,7 @@ body:not(.past-hero) .floating-call {
     padding: 20px;
     text-align: center;
   }
-  .aviation-stop,
-  .aviation-stop--right {
+  .aviation-stop, .aviation-stop--right {
     text-align: center;
   }
   .aviation-arc-svg {
@@ -2458,8 +2233,7 @@ body:not(.past-hero) .floating-call {
   .aviation-desk-actions .button {
     width: 100%;
   }
-  .core-fleet,
-  .inner-links {
+  .core-fleet, .inner-links {
     grid-template-columns: 1fr;
     gap: 12px;
   }
@@ -2470,20 +2244,17 @@ body:not(.past-hero) .floating-call {
   .faq-list details {
     padding: 0 18px;
   }
-  .directory-tools .pill-set,
-  .trip-type-pills {
+  .directory-tools .pill-set, .trip-type-pills {
     flex-wrap: nowrap;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
     padding-bottom: 6px;
     scrollbar-width: none;
   }
-  .directory-tools .pill-set::-webkit-scrollbar,
-  .trip-type-pills::-webkit-scrollbar {
+  .directory-tools .pill-set::-webkit-scrollbar, .trip-type-pills::-webkit-scrollbar {
     display: none;
   }
-  .directory-tools .pill-set button,
-  .trip-type-pills button {
+  .directory-tools .pill-set button, .trip-type-pills button {
     flex: 0 0 auto;
     min-height: 44px;
   }
@@ -2496,12 +2267,7 @@ body:not(.past-hero) .floating-call {
   .mobile-filter {
     min-height: 48px;
   }
-  .catalog-search input,
-  .catalog-aside select,
-  .toolbar-controls select,
-  .select-car select,
-  .compare-selects select,
-  .contact-form-card :is(input, select, textarea) {
+  .catalog-search input, .catalog-aside select, .toolbar-controls select, .select-car select, .compare-selects select, .contact-form-card :is(input, select, textarea) {
     font-size: 16px;
   }
   .map-preview {
@@ -2520,29 +2286,20 @@ body:not(.past-hero) .floating-call {
 }
 
 @media (max-width: 460px) {
-  .planner-vehicle-grid,
-  .detail-specs {
+  .planner-vehicle-grid, .detail-specs {
     grid-template-columns: 1fr;
   }
-  .detail-actions .button,
-  .calculator-cta .button,
-  .planner-actions .button {
+  .detail-actions .button, .calculator-cta .button, .planner-actions .button {
     width: 100%;
     min-height: 46px;
   }
 }
 
-.review-card,
-.city,
-.pc-card,
-.service-link {
+.review-card, .city, .pc-card, .service-link {
   transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.38s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease;
 }
 
-.review-card:hover,
-.city:hover,
-.pc-card:hover,
-.service-link:hover {
+.review-card:hover, .city:hover, .pc-card:hover, .service-link:hover {
   transform: translateY(-5px);
 }
 
@@ -2591,8 +2348,7 @@ html.motion-ready .eyebrow.is-visible::before {
   transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.desktop-nav-link:hover::after,
-.desktop-nav-link.is-active::after {
+.desktop-nav-link:hover::after, .desktop-nav-link.is-active::after {
   transform: scaleX(1);
 }
 
@@ -2652,30 +2408,14 @@ html.motion-ready .eyebrow.is-visible::before {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .footer-wordmark,
-  .flight-marquee-track {
+  .footer-wordmark, .flight-marquee-track {
     animation: none !important;
   }
-  .button.primary::after,
-  .acl-home .hero-type,
-  .acl-home .hero-bottom,
-  .acl-home .hero-index,
-  .acl-home .hero-tag,
-  .acl-home .console-panel {
+  .button.primary::after, .acl-home .hero-index, .acl-home .hero-tag, .acl-home .console-panel {
     animation: none !important;
     transition: none !important;
   }
-  .aviation-hero-media img,
-  .aviation-hero-arc-pulse,
-  .aviation-jet-dot,
-  .site-header.unified-header .nav-shell,
-  .site-header.unified-header .nav-panel-collapse,
-  .site-header.unified-header .nav-links-list a,
-  .site-header.unified-header .nav-toggle-lines span,
-  .beam-card--ambient::before,
-  .dispatch-pulse,
-  .aviation-runway::after,
-  .aviation-arc-pulse {
+  .aviation-hero-media img, .aviation-hero-arc-pulse, .aviation-jet-dot, .beam-card--ambient::before, .aviation-runway::after, .aviation-arc-pulse {
     animation: none !important;
   }
   html.motion-ready [data-reveal] {
@@ -2683,8 +2423,7 @@ html.motion-ready .eyebrow.is-visible::before {
     transform: none !important;
     transition: none !important;
   }
-  ::view-transition-old(root),
-  ::view-transition-new(root) {
+  ::view-transition-old(root), ::view-transition-new(root) {
     animation: none !important;
   }
 }
