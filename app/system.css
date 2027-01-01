@@ -1720,6 +1720,52 @@ html.motion-ready [data-reveal-delay='4'] { transition-delay: 0.24s; }
   }
 }
 
+/* Floating WhatsApp quick-chat button */
+.floating-whatsapp {
+  position: fixed;
+  right: 20px;
+  bottom: 14px;
+  z-index: 76;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 16px 0 13px;
+  border-radius: 999px;
+  background: #15803d;
+  color: #ffffff;
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: -0.005em;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  box-shadow: 0 14px 34px rgba(10, 11, 12, 0.28);
+  transition: bottom 0.3s cubic-bezier(0.22, 1, 0.36, 1), transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.floating-whatsapp:hover {
+  background: #166534;
+  transform: translateY(-2px);
+  box-shadow: 0 18px 40px rgba(10, 11, 12, 0.34);
+}
+
+@media (max-width: 760px) {
+  .floating-whatsapp {
+    right: 14px;
+    bottom: max(14px, env(safe-area-inset-bottom));
+    width: 50px;
+    min-height: 50px;
+    padding: 0;
+  }
+  .floating-whatsapp span {
+    display: none;
+  }
+  body.past-hero .floating-whatsapp {
+    bottom: calc(max(12px, env(safe-area-inset-bottom)) + 74px);
+  }
+}
+
 .map-preview {
   border-radius: 24px;
   border: 1px solid rgba(17, 19, 22, 0.12);
@@ -2262,7 +2308,7 @@ html.motion-ready [data-reveal-delay='4'] { transition-delay: 0.24s; }
     padding: 0 18px 24px;
   }
   .site-footer.unified-footer .footer-base {
-    padding-bottom: 72px;
+    padding-bottom: 132px;
   }
   .mobile-filter {
     min-height: 48px;
@@ -2411,7 +2457,7 @@ html.motion-ready .eyebrow.is-visible::before {
   .footer-wordmark, .flight-marquee-track {
     animation: none !important;
   }
-  .button.primary::after, .acl-home .hero-index, .acl-home .hero-tag, .acl-home .console-panel {
+  .button.primary::after, .acl-home .hero-index, .acl-home .hero-tag, .acl-home .console-panel, .floating-whatsapp {
     animation: none !important;
     transition: none !important;
   }

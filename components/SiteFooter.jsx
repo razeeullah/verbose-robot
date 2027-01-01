@@ -1,4 +1,4 @@
-import {bookingURL,reservationsURL} from '../lib/vehicles.js';
+import {bookingURL,reservationsURL,whatsappURL} from '../lib/vehicles.js';
 
 export default function SiteFooter(){
   return (
@@ -85,6 +85,19 @@ export default function SiteFooter(){
         </a>
         <a className="mobile-cta-book" href={bookingURL}>Book a ride</a>
       </div>
+
+      <a
+        className="floating-whatsapp"
+        href={whatsappURL}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Chat on WhatsApp"
+      >
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12.04 2C6.51 2 2 6.46 2 11.96c0 1.93.55 3.79 1.6 5.4L2.5 22l4.78-1.24a10.07 10.07 0 0 0 4.76 1.2h.01c5.53 0 10.04-4.46 10.04-9.96A9.93 9.93 0 0 0 19.16 4.9 10.01 10.01 0 0 0 12.04 2Zm5.86 14.12c-.25.69-1.44 1.32-1.99 1.4-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.03-1.3-5-4.33-5.15-4.53-.15-.2-1.23-1.62-1.23-3.1 0-1.47.78-2.2 1.05-2.5.28-.3.6-.37.8-.37h.58c.18 0 .44-.07.68.52.25.6.86 2.08.93 2.23.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.3.31-.13.6.18.3.78 1.28 1.68 2.08 1.15 1.02 2.13 1.34 2.43 1.49.3.15.48.13.66-.07.18-.2.75-.87.95-1.17.2-.3.4-.25.68-.15.28.1 1.77.83 2.07.98.3.15.5.23.58.35.07.13.07.72-.18 1.42Z"/>
+        </svg>
+        <span>WhatsApp</span>
+      </a>
     </>
   );
 }

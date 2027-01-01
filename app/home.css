@@ -298,10 +298,10 @@ body:has(.acl-home) {
 .acl-home .north-light-hero {
   position: relative;
   isolation: isolate;
-  height: calc(100svh - var(--header-h));
-  min-height: 660px;
-  max-height: 880px;
-  padding: 24px max(var(--pad), 28px) 28px;
+  height: calc(100svh - var(--header-h) - 56px);
+  min-height: 580px;
+  max-height: 830px;
+  padding: 24px max(var(--pad), 28px) 24px;
   display: flex;
   flex-direction: column;
   background: #e9e7e1;
@@ -452,13 +452,13 @@ body:has(.acl-home) {
 .acl-home .north-car-deck .hero-car {
   position: absolute;
   left: 50%;
-  top: 60%;
+  top: 57%;
   right: auto;
   bottom: auto;
   transform: translate(-50%, -50%);
   width: min(84vw, 1040px);
   height: auto;
-  max-height: 56%;
+  max-height: 52%;
   object-fit: contain;
   object-position: center bottom;
   border-radius: 0;

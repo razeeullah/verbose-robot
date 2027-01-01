@@ -1,7 +1,7 @@
 'use client';
 import {useState,useEffect,useRef} from 'react';
 import {usePathname} from 'next/navigation';
-import {bookingURL,readFavorites} from '../lib/vehicles.js';
+import {bookingURL,readFavorites,whatsappURL} from '../lib/vehicles.js';
 
 const navLinks=[
   ['Fleet','/cars/'],
@@ -11,8 +11,6 @@ const navLinks=[
   ['FAQ','/faq/'],
   ['Contact','/contact-us/']
 ];
-
-const whatsappURL='https://wa.me/16468399790';
 
 export default function SiteHeader(){
   const pathname=usePathname()||'/';
