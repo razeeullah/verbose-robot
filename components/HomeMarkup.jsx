@@ -31,11 +31,11 @@ export default function HomeMarkup(){
               <span className="faint"> / 05</span>
             </div>
             <div className="indicators" aria-label="Choose featured vehicle">
-              <button type="button" className="indicator active" data-slide="0" aria-label="Rolls-Royce Ghost"><span/></button>
-              <button type="button" className="indicator" data-slide="1" aria-label="Mercedes-Benz S-Class"><span/></button>
-              <button type="button" className="indicator" data-slide="2" aria-label="Cadillac Escalade"><span/></button>
-              <button type="button" className="indicator" data-slide="3" aria-label="Black stretch limousine"><span/></button>
-              <button type="button" className="indicator" data-slide="4" aria-label="Mercedes Sprinter"><span/></button>
+              <button type="button" className="indicator active" data-slide="0" aria-pressed="true" aria-label="Rolls-Royce Ghost"><span/></button>
+              <button type="button" className="indicator" data-slide="1" aria-pressed="false" aria-label="Mercedes-Benz S-Class"><span/></button>
+              <button type="button" className="indicator" data-slide="2" aria-pressed="false" aria-label="Cadillac Escalade"><span/></button>
+              <button type="button" className="indicator" data-slide="3" aria-pressed="false" aria-label="Black stretch limousine"><span/></button>
+              <button type="button" className="indicator" data-slide="4" aria-pressed="false" aria-label="Mercedes Sprinter"><span/></button>
             </div>
           </div>
 

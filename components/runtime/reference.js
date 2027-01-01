@@ -150,8 +150,9 @@ export function mountMotion(){
         [{transform:inPos,opacity:0},{transform:base,opacity:1}],
         {duration:680,easing:'cubic-bezier(.22,1,.36,1)',fill:'forwards'}
       );
+      const typeX=isMobile?'0':'-50%';
       type.animate(
-        [{opacity:0.22,transform:'translate(-50%,14px)'},{opacity:0.96,transform:'translate(-50%,0)'}],
+        [{opacity:0.22,transform:`translate(${typeX},14px)`},{opacity:0.96,transform:`translate(${typeX},0)`}],
         {duration:650,easing:'cubic-bezier(.22,1,.36,1)'}
       );
       current=next;
@@ -166,9 +167,23 @@ export function mountMotion(){
         else autoplay();
       });
     };
-    if(back.complete)run();
+    if(back.complete&&back.naturalWidth>0)run();
     else{back.onload=run;back.onerror=()=>{busy=false;autoplay()}}
   }
+
+  let io,sx=null,sy=null;
+  const onKey=e=>{
+    if(e.key==='ArrowLeft'){e.preventDefault();show(current-1,-1)}
+    if(e.key==='ArrowRight'){e.preventDefault();show(current+1,1)}
+  };
+  const onTouchStart=e=>{sx=e.changedTouches[0].clientX;sy=e.changedTouches[0].clientY};
+  const onTouchEnd=e=>{
+    if(sx===null||sy===null)return;
+    const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;
+    sx=null;sy=null;
+    if(Math.abs(dx)>48&&Math.abs(dx)>Math.abs(dy)*1.4)show(current+(dx<0?1:-1),dx<0?1:-1);
+  };
+  const onReducedChange=()=>{if(reduced.matches)setPause(true);else autoplay()};
 
   if(hero&&$('#prevSlide')&&$('#nextSlide')){
     $('#prevSlide').onclick=()=>show(current-1,-1);
@@ -176,21 +191,14 @@ export function mountMotion(){
     btns.forEach((b,i)=>b.onclick=()=>show(i,i>=current?1:-1));
     const mt=$('#motionToggle');if(mt)mt.onclick=()=>setPause(!paused);
     if(reduced.matches)setPause(true);
-    reduced.addEventListener?.('change',()=>{if(reduced.matches)setPause(true);else autoplay()});
+    reduced.addEventListener?.('change',onReducedChange);
     document.addEventListener('visibilitychange',autoplay);
-    new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;autoplay()},{threshold:.25}).observe(hero);
+    io=new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;autoplay()},{threshold:.25});
+    io.observe(hero);
 
-    hero.addEventListener('keydown',e=>{
-      if(e.key==='ArrowLeft'){e.preventDefault();show(current-1,-1)}
-      if(e.key==='ArrowRight'){e.preventDefault();show(current+1,1)}
-    });
-    let sx=null;
-    hero.addEventListener('touchstart',e=>sx=e.changedTouches[0].clientX,{passive:true});
-    hero.addEventListener('touchend',e=>{
-      if(sx===null)return;
-      const dx=e.changedTouches[0].clientX-sx;sx=null;
-      if(Math.abs(dx)>55)show(current+(dx<0?1:-1),dx<0?1:-1);
-    },{passive:true});
+    hero.addEventListener('keydown',onKey);
+    hero.addEventListener('touchstart',onTouchStart,{passive:true});
+    hero.addEventListener('touchend',onTouchEnd,{passive:true});
   }
 
   // Favorites wiring on hero + featured cards
@@ -302,5 +310,20 @@ export function mountMotion(){
       visibleCount+=n;
     });
     $('#noServices').hidden=visibleCount>0;
+  };
+
+  return()=>{
+    clearTimeout(timer);
+    cancelAnimationFrame(scrambleRaf);
+    io?.disconnect();
+    reduced.removeEventListener?.('change',onReducedChange);
+    document.removeEventListener('visibilitychange',autoplay);
+    window.removeEventListener('acl:favorites',syncFavUI);
+    window.removeEventListener('storage',syncFavUI);
+    if(hero){
+      hero.removeEventListener('keydown',onKey);
+      hero.removeEventListener('touchstart',onTouchStart);
+      hero.removeEventListener('touchend',onTouchEnd);
+    }
   };
 }

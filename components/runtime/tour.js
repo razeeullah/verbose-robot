@@ -38,6 +38,12 @@ screen.onpointermove=e=>{if(!active)return;let dx=e.clientX-last[0],dy=e.clientY
 screen.onlostpointercapture=()=>active=false
 for(let k of [-1,1])q(k>0?'#closer':'#wider').onclick=()=>{fov=clamp(fov-k*12,36,94);refresh()}
 q('#restore').onclick=()=>{pan=tilt=0;fov=78;refresh()}
-new ResizeObserver(refresh).observe(screen)
-refresh()
+const ro=new ResizeObserver(refresh);
+ro.observe(screen);
+refresh();
+return()=>{
+  if(request)cancelAnimationFrame(request);
+  ro.disconnect();
+  renderer?.dispose();
+};
 }
