@@ -3,11 +3,11 @@ import {vehicles,vehicleURL,readFavorites,writeFavorites} from '../../lib/vehicl
 export function mountMotion(){
   const $=s=>document.querySelector(s);
   const slides=[
-    {idx:6,maker:'ROLLS-ROYCE',model:'GHOST',title:'Rolls-Royce Ghost.',tag:'First Class',type:'THE CEREMONIAL FLAGSHIP',sub:'Chauffeur included · 4-hour minimum · inquiry',rate:450,accent:'#e5e7eb'},
-    {idx:7,maker:'MERCEDES-BENZ',model:'S-CLASS',title:'Mercedes-Benz S-Class.',tag:'Executive Sedan',type:'QUIET FIRST-CLASS CABIN',sub:'Chauffeur included · up to 3 passengers',rate:160,accent:'#ffffff'},
-    {idx:0,maker:'CADILLAC',model:'ESCALADE',title:'Cadillac Escalade.',tag:'Executive SUV',type:'THE SIGNATURE SUV',sub:'Chauffeur included · up to 6 passengers',rate:135,accent:'#ffffff'},
-    {idx:3,maker:'ALL COMFORT',model:'STRETCH LIMO',title:'Black stretch limousine.',tag:'Special occasions',type:'MAKE AN ENTRANCE',sub:'Chauffeur included · 8–9 passengers',rate:250,accent:'#d1d5db'},
-    {idx:8,maker:'MERCEDES-BENZ',model:'SPRINTER',title:'Mercedes Sprinter van.',tag:'Private Aviation',type:'TARMAC TO DESTINATION',sub:'Chauffeur included · up to 12 passengers',rate:250,accent:'#b9c0ba'}
+    {idx:6,maker:'ROLLS-ROYCE',model:'GHOST',title:'Rolls-Royce Ghost.',cta:'Ghost details',tag:'First Class',type:'THE CEREMONIAL FLAGSHIP',sub:'Chauffeur included · 4-hour minimum · inquiry',rate:450,accent:'#e5e7eb'},
+    {idx:7,maker:'MERCEDES-BENZ',model:'S-CLASS',title:'Mercedes-Benz S-Class.',cta:'S-Class details',tag:'Executive Sedan',type:'QUIET FIRST-CLASS CABIN',sub:'Chauffeur included · up to 3 passengers',rate:160,accent:'#ffffff'},
+    {idx:0,maker:'CADILLAC',model:'ESCALADE',title:'Cadillac Escalade.',cta:'Escalade details',tag:'Executive SUV',type:'THE SIGNATURE SUV',sub:'Chauffeur included · up to 6 passengers',rate:135,accent:'#ffffff'},
+    {idx:3,maker:'ALL COMFORT',model:'STRETCH LIMO',title:'Black stretch limousine.',cta:'Stretch limo details',tag:'Special occasions',type:'MAKE AN ENTRANCE',sub:'Chauffeur included · 8–9 passengers',rate:250,accent:'#d1d5db'},
+    {idx:8,maker:'MERCEDES-BENZ',model:'SPRINTER',title:'Mercedes Sprinter van.',cta:'Sprinter details',tag:'Private Aviation',type:'TARMAC TO DESTINATION',sub:'Chauffeur included · up to 12 passengers',rate:250,accent:'#b9c0ba'}
   ];
 
   let current=0,front=$('#carA'),back=$('#carB'),busy=false,paused=false,visible=true,timer=0,requested=null,scrambleRaf=0;
@@ -17,7 +17,6 @@ export function mountMotion(){
   const heroFav=$('#heroFav');
   const url=i=>'/images/hero-cutouts/slide-'+i+'.webp';
 
-  // Signature Northlane cipher/glyph micro-scramble on eyebrow text
   const glyphs='ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
   function scrambleTo(el,target){
     if(!el)return;
@@ -40,7 +39,6 @@ export function mountMotion(){
     scrambleRaf=requestAnimationFrame(tick);
   }
 
-  // Signature Northlane vertical odometer digit roll on #slideNum
   function rollNumber(numStr){
     const el=$('#slideNum');
     if(!el)return;
@@ -88,7 +86,11 @@ export function mountMotion(){
     $('#slideRate').innerHTML='from $'+a.rate+' <span>/hr</span>';
     $('#heroMaker').textContent=a.maker;
     $('#heroModel').textContent=a.model;
-    $('#heroFind').href=vehicleURL(vehicles[a.idx]);
+    const heroFind=$('#heroFind');
+    if(heroFind){
+      heroFind.href=vehicleURL(vehicles[a.idx]);
+      heroFind.textContent=a.cta;
+    }
     hero.style.setProperty('--model-color',a.accent);
     btns.forEach((b,j)=>{
       b.classList.toggle('active',j===i);
@@ -194,7 +196,6 @@ export function mountMotion(){
     hero.addEventListener('touchend',onTouchEnd,{passive:true});
   }
 
-  // Favorites wiring on hero + featured cards
   const toggleFavIdx=k=>{
     const favs=readFavorites();
     writeFavorites(favs.includes(k)?favs.filter(x=>x!==k):[...favs,k]);
@@ -214,39 +215,6 @@ export function mountMotion(){
   }else{
     syncFavUI();
   }
-
-  // Quick Finder synced segmented pills
-  const segBtns=[...document.querySelectorAll('.finder-seg')];
-  const typeSel=$('#quickType');
-  const quick=()=>({type:typeSel.value,seats:Number($('#quickSeats').value),rate:Number($('#quickRate').value)});
-  function syncSegs(){
-    const val=typeSel.value;
-    segBtns.forEach(b=>{
-      const match=b.dataset.quickSeg===val;
-      b.classList.toggle('active',match);
-      b.setAttribute('aria-pressed',match);
-    });
-  }
-  function quickCount(){
-    const a=quick();
-    const n=vehicles.filter(c=>(!a.type||c.group===a.type)&&c.hourly_usd<=a.rate&&(!a.seats||c.max_seats!==null&&c.max_seats>=a.seats)).length;
-    $('#quickCount').textContent='Show '+n+' '+(n===1?'vehicle':'vehicles');
-    syncSegs();
-  }
-  segBtns.forEach(b=>b.onclick=()=>{
-    typeSel.value=b.dataset.quickSeg;
-    quickCount();
-  });
-  $('#finderForm').addEventListener('change',quickCount);
-  $('#finderForm').onsubmit=e=>{
-    e.preventDefault();
-    const a=quick(),p=new URLSearchParams();
-    if(a.type)p.set('type',a.type);
-    if(a.seats)p.set('seats',a.seats);
-    if(a.rate<450)p.set('max',a.rate);
-    window.location.assign('/cars/'+(p.size?'?'+p.toString():''));
-  };
-  quickCount();
 
   // Featured collection category pills
   const featGrid=document.querySelector('.featured-grid');
@@ -268,12 +236,6 @@ export function mountMotion(){
     if(featGrid)featGrid.dataset.count=String(shown);
   });
 
-  // Quick airport pickup presets in booking folio
-  document.querySelectorAll('[data-airport]').forEach(btn=>btn.onclick=()=>{
-    const inp=$('#pickup');
-    if(inp){inp.value=btn.dataset.airport;inp.focus()}
-  });
-
   // Concierge services search with dynamic match counts
   const search=$('#serviceSearch');
   const cats=[...document.querySelectorAll('.category')];
@@ -281,29 +243,32 @@ export function mountMotion(){
     const s=g.querySelector('summary span');
     return{text:s?s.textContent:'',open:g.open};
   });
-  search.oninput=()=>{
-    const term=search.value.trim().toLowerCase();
-    let visibleCount=0;
-    cats.forEach((g,idx)=>{
-      let n=0;
-      g.querySelectorAll('.service-link').forEach(card=>{
-        const match=card.textContent.toLowerCase().includes(term);
-        card.hidden=!match;
-        if(match)n++;
+  if(search){
+    search.oninput=()=>{
+      const term=search.value.trim().toLowerCase();
+      let visibleCount=0;
+      cats.forEach((g,idx)=>{
+        let n=0;
+        g.querySelectorAll('.service-link').forEach(card=>{
+          const match=card.textContent.toLowerCase().includes(term);
+          card.hidden=!match;
+          if(match)n++;
+        });
+        const badge=g.querySelector('summary span');
+        g.hidden=!n;
+        if(term){
+          if(badge)badge.textContent=n+(n===1?' match':' matches');
+          if(n)g.open=true;
+        }else{
+          if(badge)badge.textContent=origMeta[idx].text;
+          g.open=origMeta[idx].open;
+        }
+        visibleCount+=n;
       });
-      const badge=g.querySelector('summary span');
-      g.hidden=!n;
-      if(term){
-        if(badge)badge.textContent=n+(n===1?' match':' matches');
-        if(n)g.open=true;
-      }else{
-        if(badge)badge.textContent=origMeta[idx].text;
-        g.open=origMeta[idx].open;
-      }
-      visibleCount+=n;
-    });
-    $('#noServices').hidden=visibleCount>0;
-  };
+      const noSrv=$('#noServices');
+      if(noSrv)noSrv.hidden=visibleCount>0;
+    };
+  }
 
   return()=>{
     clearTimeout(timer);

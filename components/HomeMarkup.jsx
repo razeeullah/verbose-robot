@@ -1,6 +1,7 @@
 import SiteHeader from './SiteHeader.jsx';
 import SiteFooter from './SiteFooter.jsx';
 import FAQ from './FAQ.jsx';
+import HomeBookingConsole from './HomeBookingConsole.jsx';
 
 export default function HomeMarkup(){
   return (
@@ -80,7 +81,7 @@ export default function HomeMarkup(){
             </div>
 
             <div className="north-right-cta">
-              <a className="north-btn-light" id="heroFind" href="/cars/">See fleet &amp; rates</a>
+              <a className="north-btn-light" id="heroFind" href="/cars/rolls-royce-ghost-series-ii/">Ghost details</a>
               <button type="button" className="north-heart-btn" id="heroFav" aria-pressed="false" aria-label="Save Rolls-Royce Ghost">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 20.5s-7.5-4.7-9.5-9.5a5.5 5.5 0 0 1 9.5-4.2 5.5 5.5 0 0 1 9.5 4.2c-2 4.8-9.5 9.5-9.5 9.5z"/></svg>
               </button>
@@ -220,122 +221,7 @@ export default function HomeMarkup(){
         {/* ============================================================
             UNIFIED CONSOLE — REQUEST QUOTE & BROWSE FLEET (TABBED)
            ============================================================ */}
-        <section className="quick-finder grain-surface dot-matrix" id="quickFinder" data-surface="dark">
-          <div className="finder-inner" data-reveal="">
-            <div className="finder-head">
-              <div>
-                <p className="eyebrow">Plan &amp; reserve</p>
-                <h2>Where are we <em>going</em>?</h2>
-              </div>
-              <div className="console-tabs" role="tablist" aria-label="Booking and fleet search">
-                <button type="button" role="tab" id="tabQuote" className="console-tab is-active" aria-selected="true" aria-controls="panelQuote" data-console-tab="quote">Request a confirmed quote</button>
-                <button type="button" role="tab" id="tabFleet" className="console-tab" aria-selected="false" aria-controls="panelFleet" data-console-tab="fleet">Browse fleet</button>
-              </div>
-            </div>
-
-            <div className="finder-card beam-card">
-              <div id="panelQuote" role="tabpanel" aria-labelledby="tabQuote" className="console-panel">
-                <form id="ride">
-                  <div className="booking-controls-row">
-                    <div className="tabs">
-                      <button type="button" aria-pressed="true">One way</button>
-                      <button type="button" aria-pressed="false">Hourly</button>
-                    </div>
-                    <div className="airport-presets" aria-label="Quick airport pickup presets">
-                      <span>Quick pickup</span>
-                      <button type="button" data-airport="JFK International Airport">JFK</button>
-                      <button type="button" data-airport="LaGuardia Airport">LGA</button>
-                      <button type="button" data-airport="Newark Liberty International Airport">EWR</button>
-                      <button type="button" data-airport="Teterboro Airport">TEB</button>
-                    </div>
-                  </div>
-
-                  <div className="fields">
-                    <label htmlFor="pickup">
-                      Pick-up
-                      <input id="pickup" name="pickup" required placeholder="Address or airport" list="airports"/>
-                    </label>
-                    <label id="end" htmlFor="dropoff">
-                      Drop-off
-                      <input id="dropoff" name="dropoff" required placeholder="Address or airport" list="airports"/>
-                    </label>
-                    <label htmlFor="day">
-                      Pickup date
-                      <input id="day" name="day" type="date" required/>
-                    </label>
-                    <label htmlFor="hour">
-                      Time (New York)
-                      <input id="hour" name="hour" type="time" required/>
-                    </label>
-                    <button className="button primary" type="submit">Review quote <span className="btn-arrow" aria-hidden="true">→</span></button>
-                  </div>
-                  <p className="form-note">Plan your ride here, then review an email quote request. For live pricing and reservations, use Book a ride.</p>
-                </form>
-                <datalist id="airports">
-                  <option>JFK International Airport</option>
-                  <option>LaGuardia Airport</option>
-                  <option>Newark Liberty International Airport</option>
-                  <option>Teterboro Airport</option>
-                </datalist>
-              </div>
-
-              <div id="panelFleet" role="tabpanel" aria-labelledby="tabFleet" className="console-panel" hidden>
-                <div className="finder-segments" role="group" aria-label="Quick category filter">
-                  <button type="button" className="finder-seg active" data-quick-seg="" aria-pressed="true">All fleet</button>
-                  <button type="button" className="finder-seg" data-quick-seg="SUV" aria-pressed="false">SUVs</button>
-                  <button type="button" className="finder-seg" data-quick-seg="Sedan" aria-pressed="false">Luxury sedans</button>
-                  <button type="button" className="finder-seg" data-quick-seg="Stretch" aria-pressed="false">Stretch limos</button>
-                  <button type="button" className="finder-seg" data-quick-seg="Group" aria-pressed="false">Group &amp; vans</button>
-                </div>
-
-                <form id="finderForm">
-                  <label htmlFor="quickType">
-                    Vehicle type
-                    <select id="quickType" name="type">
-                      <option value="">Any type</option>
-                      <option value="SUV">SUV</option>
-                      <option value="Sedan">Luxury sedan</option>
-                      <option value="Stretch">Stretch limo</option>
-                      <option value="Group">Group &amp; specialty</option>
-                    </select>
-                  </label>
-                  <label htmlFor="quickSeats">
-                    Passengers
-                    <select id="quickSeats" name="seats">
-                      <option value="0">Any group size</option>
-                      <option value="3">3+ passengers</option>
-                      <option value="6">6+ passengers</option>
-                      <option value="8">8+ passengers</option>
-                      <option value="12">12+ passengers</option>
-                      <option value="20">20+ passengers</option>
-                    </select>
-                  </label>
-                  <label htmlFor="quickRate">
-                    Hourly budget
-                    <select id="quickRate" name="rate">
-                      <option value="450">Any budget</option>
-                      <option value="100">Up to $100 / hr</option>
-                      <option value="150">Up to $150 / hr</option>
-                      <option value="250">Up to $250 / hr</option>
-                      <option value="350">Up to $350 / hr</option>
-                    </select>
-                  </label>
-                  <button className="button primary" type="submit" id="quickCount">Show 12 vehicles</button>
-                </form>
-
-                <div className="finder-chips" aria-label="Popular fleet shortcuts">
-                  <span>Quick filters</span>
-                  <a href="/cars/?max=100">Under $100 / hr</a>
-                  <a href="/cars/?type=SUV">Executive SUVs</a>
-                  <a href="/cars/?seats=6">6+ passengers</a>
-                  <a href="/cars/?type=Stretch">Stretch limos</a>
-                  <a href="/cars/?seats=12">12+ group travel</a>
-                  <a href="/cars/?type=Sedan">Rolls-Royce &amp; S-Class</a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
+        <HomeBookingConsole/>
 
         {/* ============================================================
             FEATURED COLLECTION — NORTHLANE STUDIO PEDESTAL SHOWCASE
@@ -352,10 +238,11 @@ export default function HomeMarkup(){
           <div className="featured-filter-row" role="group" aria-label="Filter featured vehicles" data-reveal="">
             <button type="button" className="featured-pill active" data-feat-filter="All" aria-pressed="true">Featured</button>
             <button type="button" className="featured-pill" data-feat-filter="SUV" aria-pressed="false">SUVs</button>
-            <button type="button" className="featured-pill" data-feat-filter="Group" aria-pressed="false">Group vans</button>
+            <button type="button" className="featured-pill" data-feat-filter="Sedan" aria-pressed="false">Luxury sedans</button>
+            <button type="button" className="featured-pill" data-feat-filter="Group" aria-pressed="false">Group travel</button>
           </div>
 
-          <div className="featured-grid">
+          <div className="featured-grid" data-count="6">
             <article className="featured-card beam-card" data-feat-group="SUV" data-reveal="">
               <div className="featured-photo">
                 <span className="featured-tag">Executive SUV</span>
@@ -380,27 +267,6 @@ export default function HomeMarkup(){
             <article className="featured-card beam-card" data-feat-group="SUV" data-reveal="" data-reveal-delay="1">
               <div className="featured-photo">
                 <span className="featured-tag">SUV</span>
-                <button type="button" className="featured-fav" data-fav-idx="1" aria-pressed="false" aria-label="Save Chevrolet Suburban">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 20.5s-7.5-4.7-9.5-9.5a5.5 5.5 0 0 1 9.5-4.2 5.5 5.5 0 0 1 9.5 4.2c-2 4.8-9.5 9.5-9.5 9.5z"/></svg>
-                </button>
-                <a href="/cars/chevrolet-suburban/" className="featured-img-link" aria-label="View Chevrolet Suburban">
-                  <img src="/images/fleet-assets/photo-1.webp" alt="Chevrolet Suburban" width="1344" height="756" loading="lazy" decoding="async"/>
-                </a>
-              </div>
-              <div className="featured-body">
-                <h3>Chevrolet Suburban</h3>
-                <div className="featured-chips">
-                  <span>6 passengers</span>
-                  <span>Airport ready</span>
-                </div>
-                <strong>$95 <small>/ hour</small></strong>
-                <a className="featured-view" href="/cars/chevrolet-suburban/">View vehicle</a>
-              </div>
-            </article>
-
-            <article className="featured-card beam-card" data-feat-group="SUV" data-reveal="" data-reveal-delay="2">
-              <div className="featured-photo">
-                <span className="featured-tag">SUV</span>
                 <button type="button" className="featured-fav" data-fav-idx="2" aria-pressed="false" aria-label="Save GMC Denali">
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 20.5s-7.5-4.7-9.5-9.5a5.5 5.5 0 0 1 9.5-4.2 5.5 5.5 0 0 1 9.5 4.2c-2 4.8-9.5 9.5-9.5 9.5z"/></svg>
                 </button>
@@ -419,7 +285,49 @@ export default function HomeMarkup(){
               </div>
             </article>
 
-            <article className="featured-card beam-card" data-feat-group="Group" data-reveal="" data-reveal-delay="3">
+            <article className="featured-card beam-card" data-feat-group="Sedan" data-reveal="" data-reveal-delay="2">
+              <div className="featured-photo">
+                <span className="featured-tag">Luxury sedan</span>
+                <button type="button" className="featured-fav" data-fav-idx="7" aria-pressed="false" aria-label="Save Mercedes-Benz S-Class">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 20.5s-7.5-4.7-9.5-9.5a5.5 5.5 0 0 1 9.5-4.2 5.5 5.5 0 0 1 9.5 4.2c-2 4.8-9.5 9.5-9.5 9.5z"/></svg>
+                </button>
+                <a href="/cars/mercedes-benz-s-class/" className="featured-img-link" aria-label="View Mercedes-Benz S-Class">
+                  <img src="/images/fleet-assets/photo-7.webp" alt="Mercedes-Benz S-Class" width="1344" height="756" loading="lazy" decoding="async"/>
+                </a>
+              </div>
+              <div className="featured-body">
+                <h3>Mercedes-Benz S-Class</h3>
+                <div className="featured-chips">
+                  <span>3 passengers</span>
+                  <span>Executive sedan</span>
+                </div>
+                <strong>$160 <small>/ hour</small></strong>
+                <a className="featured-view" href="/cars/mercedes-benz-s-class/">View vehicle</a>
+              </div>
+            </article>
+
+            <article className="featured-card beam-card" data-feat-group="Sedan" data-reveal="">
+              <div className="featured-photo">
+                <span className="featured-tag">Flagship</span>
+                <button type="button" className="featured-fav" data-fav-idx="6" aria-pressed="false" aria-label="Save Rolls-Royce Ghost Series II">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 20.5s-7.5-4.7-9.5-9.5a5.5 5.5 0 0 1 9.5-4.2 5.5 5.5 0 0 1 9.5 4.2c-2 4.8-9.5 9.5-9.5 9.5z"/></svg>
+                </button>
+                <a href="/cars/rolls-royce-ghost-series-ii/" className="featured-img-link" aria-label="View Rolls-Royce Ghost Series II">
+                  <img src="/images/fleet-assets/photo-6.webp" alt="Rolls-Royce Ghost Series II" width="1344" height="756" loading="lazy" decoding="async"/>
+                </a>
+              </div>
+              <div className="featured-body">
+                <h3>Rolls-Royce Ghost Series II</h3>
+                <div className="featured-chips">
+                  <span>Capacity by inquiry</span>
+                  <span>4h minimum</span>
+                </div>
+                <strong>$450 <small>/ hour</small></strong>
+                <a className="featured-view" href="/cars/rolls-royce-ghost-series-ii/">View vehicle</a>
+              </div>
+            </article>
+
+            <article className="featured-card beam-card" data-feat-group="Group" data-reveal="" data-reveal-delay="1">
               <div className="featured-photo">
                 <span className="featured-tag">Group van</span>
                 <button type="button" className="featured-fav" data-fav-idx="8" aria-pressed="false" aria-label="Save Mercedes Sprinter van with washroom">
@@ -439,6 +347,27 @@ export default function HomeMarkup(){
                 <a className="featured-view" href="/cars/mercedes-sprinter-van-with-washroom/">View vehicle</a>
               </div>
             </article>
+
+            <article className="featured-card beam-card" data-feat-group="Group" data-reveal="" data-reveal-delay="2">
+              <div className="featured-photo">
+                <span className="featured-tag">Bus</span>
+                <button type="button" className="featured-fav" data-fav-idx="9" aria-pressed="false" aria-label="Save Limo bus">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 20.5s-7.5-4.7-9.5-9.5a5.5 5.5 0 0 1 9.5-4.2 5.5 5.5 0 0 1 9.5 4.2c-2 4.8-9.5 9.5-9.5 9.5z"/></svg>
+                </button>
+                <a href="/cars/limo-bus/" className="featured-img-link" aria-label="View Limo bus">
+                  <img src="/images/fleet-assets/photo-9.webp" alt="Limo bus" width="1344" height="756" loading="lazy" decoding="async"/>
+                </a>
+              </div>
+              <div className="featured-body">
+                <h3>Limo bus</h3>
+                <div className="featured-chips">
+                  <span>25–30 passengers</span>
+                  <span>4h minimum</span>
+                </div>
+                <strong>$450 <small>/ hour</small></strong>
+                <a className="featured-view" href="/cars/limo-bus/">View vehicle</a>
+              </div>
+            </article>
           </div>
         </section>
 
@@ -456,18 +385,24 @@ export default function HomeMarkup(){
 
           <div className="reviews-grid">
             <article className="review-card beam-card" data-reveal="">
+              <span className="review-card-num" aria-hidden="true">01</span>
               <h3>Family-run since 2013</h3>
               <p>Private chauffeur service based in Floral Park, New York. Ask dispatch directly for references or recent feedback on your trip type.</p>
+              <a className="text-link review-card-link" href="/who-we-are/">About our team</a>
             </article>
 
             <article className="review-card beam-card" data-reveal="" data-reveal-delay="1">
+              <span className="review-card-num" aria-hidden="true">02</span>
               <h3>24/7 live dispatch</h3>
               <p>Call (646) 839-9790 day or night for airport changes, private FBO tail-number updates, corporate schedules, or last-minute reservations.</p>
+              <a className="text-link review-card-link" href="tel:+16468399790">Call (646) 839-9790</a>
             </article>
 
             <article className="review-card beam-card" data-reveal="" data-reveal-delay="2">
+              <span className="review-card-num" aria-hidden="true">03</span>
               <h3>Published fleet pricing</h3>
               <p>Twelve vehicles ranging from $80/hr to $450/hr before taxes, tolls, gratuity, and congestion charges. GMC Denali is listed at $105/hr.</p>
+              <a className="text-link review-card-link" href="/cars/">View all 12 rates</a>
             </article>
           </div>
         </section>
@@ -756,17 +691,6 @@ export default function HomeMarkup(){
         <section className="home-faq-wrap" data-surface="light">
           <FAQ title="Frequently asked questions"/>
         </section>
-
-        <dialog>
-          <button type="button" className="dialog-close" aria-label="Close">×</button>
-          <p className="eyebrow">Trip summary</p>
-          <h3>Review your trip</h3>
-          <p id="summary"/>
-          <p>This opens your email app with a draft for dispatch. No ride is booked until confirmed.</p>
-          <a className="button primary" id="email">Open email draft</a>
-          <a className="button outline" id="whatsappQuote" target="_blank" rel="noopener noreferrer">Send via WhatsApp</a>
-          <a className="text-link" href="https://allcomfortlimo.com/book-now/">Use live booking instead</a>
-        </dialog>
       </main>
 
       <SiteFooter/>

@@ -1,19 +1,22 @@
 'use client';
 import {useEffect} from 'react';
+import {usePathname} from 'next/navigation';
 
 export default function MotionEngine(){
+  const pathname=usePathname();
+
   useEffect(()=>{
     const root=document.documentElement;
     const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const canHover=window.matchMedia('(hover: hover) and (pointer: fine)').matches;
     root.classList.add('motion-ready');
 
-    // 1. Scroll progress line, header shrink/blur & gentle parallax
     let raf=0;
     const bar=document.querySelector('.scroll-progress-bar');
     const header=document.querySelector('.site-header.sticky-header');
     const corpVisual=document.querySelector('.corporate-visual');
     const numerals=[...document.querySelectorAll('.section-numeral')];
+    const surfaceEls=[...document.querySelectorAll('[data-surface], .site-footer, .corporate-landing, .aviation-hero')];
 
     const updateScroll=()=>{
       raf=0;
@@ -22,7 +25,18 @@ export default function MotionEngine(){
       const max=Math.max(1,doc.scrollHeight-window.innerHeight);
       const progress=Math.min(1,Math.max(0,y/max));
       if(bar)bar.style.transform='scaleX('+progress.toFixed(4)+')';
-      if(header)header.classList.toggle('is-scrolled',y>28);
+      if(header){
+        header.classList.toggle('is-scrolled',y>28);
+        const probeY=Math.round((header.getBoundingClientRect().height||76)*0.55);
+        let overDark=false;
+        for(const el of surfaceEls){
+          const r=el.getBoundingClientRect();
+          if(r.top<=probeY&&r.bottom>=probeY){
+            overDark=el.dataset.surface?el.dataset.surface==='dark':true;
+          }
+        }
+        header.classList.toggle('is-over-dark',overDark);
+      }
 
       const hero=document.querySelector('#home');
       if(hero){
@@ -57,7 +71,6 @@ export default function MotionEngine(){
     window.addEventListener('scroll',onScroll,{passive:true});
     window.addEventListener('resize',onScroll,{passive:true});
 
-    // 2. Scroll-triggered reveals + factual counter roll-up
     const revealEls=[...document.querySelectorAll('[data-reveal], .eyebrow, .inner-section > h2, .inner-block')];
     const countUp=el=>{
       const strong=el.querySelector?.('strong');
@@ -77,6 +90,17 @@ export default function MotionEngine(){
       requestAnimationFrame(step);
     };
     let io;
+    const revealVisibleInView=()=>{
+      revealEls.forEach(el=>{
+        if(el.classList.contains('is-visible'))return;
+        const r=el.getBoundingClientRect();
+        if(r.top<window.innerHeight*1.15){
+          el.classList.add('is-visible');
+          if(el.classList.contains('heritage-item'))countUp(el);
+          io?.unobserve(el);
+        }
+      });
+    };
     if(reduced||!('IntersectionObserver' in window)){
       revealEls.forEach(el=>el.classList.add('is-visible'));
     }else{
@@ -88,10 +112,10 @@ export default function MotionEngine(){
             io.unobserve(entry.target);
           }
         });
-      },{threshold:0.01,rootMargin:'80px 0px 80px 0px'});
+      },{threshold:0.01,rootMargin:'200px 0px 200px 0px'});
       revealEls.forEach(el=>{
         const r=el.getBoundingClientRect();
-        if(r.top<window.innerHeight*1.05){
+        if(r.top<window.innerHeight*1.15){
           el.classList.add('is-visible');
           if(el.classList.contains('heritage-item'))countUp(el);
         }else{
@@ -99,8 +123,8 @@ export default function MotionEngine(){
         }
       });
     }
+    window.addEventListener('hashchange',revealVisibleInView,{passive:true});
 
-    // 3. Desktop pointer glow + subtle 3D tilt on fleet cards
     const onMove=e=>{
       const card=e.target.closest?.('.beam-card, .featured-card, .pc-card, .airport-code-card');
       if(card){
@@ -130,10 +154,11 @@ export default function MotionEngine(){
       if(raf)window.cancelAnimationFrame(raf);
       window.removeEventListener('scroll',onScroll);
       window.removeEventListener('resize',onScroll);
+      window.removeEventListener('hashchange',revealVisibleInView);
       io?.disconnect();
       document.removeEventListener('pointermove',onMove);
       document.removeEventListener('pointerout',onLeave);
     };
-  },[]);
+  },[pathname]);
   return null;
 }
